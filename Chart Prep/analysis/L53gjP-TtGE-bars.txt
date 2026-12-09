@@ -1,0 +1,42 @@
+Kanye West - POWER | 77.0 BPM | anchor 0.181s | beat 0.77922s | bar 3.1169s | audio 102.342s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars    0-  15 (   0.18s):  +22.8 ms  IQR  66.4  n=27
+  bars   16-  31 (  50.05s):   +6.9 ms  IQR  66.9  n=54
+  bars   32-  47 (  99.92s): not enough kick peaks
+
+bar    0    0.181s |SvS.|S.S.|S.S.|s.S.| / Sv. S.. S.. s..  0.16 ####
+bar    1    3.298s |SvS.|S.s.|S.S.|s.S.| / Sv. S.. S.. s..  0.16 ####
+bar    2    6.415s |SvS.|S.s.|S.S.|s.S.| / Sv. S.. S.. s..  0.16 ####
+bar    3    9.532s |S.S.|s...|SS..|ssss| / S.s s.. Sss ss.  0.31 #########
+bar    4   12.649s |Sss.|ShSS|S.Ss|S.S.| / Sss Sss Ssv S..  0.37 ###########
+bar    5   15.765s |SvS.|SsS.|SsSS|ssSv| / Sv. SS. SSv s..  0.39 ###########
+bar    6   18.882s |KvS.|SsKk|ksSS|Ssk.| / Kv. Ssh kss S..  0.55 ################
+bar    7   21.999s |Ssss|Svs.|KskS|SsSs| / SSs Ss. Ks. Ss.  0.54 ################
+bar    8   25.116s |KKKK|SSSK|KKKK|SSSK| / KKK SKk KKk SkK  0.77 #######################
+bar    9   28.233s |KKKK|KSSK|KKKK|SSSK| / KkK Kks KKk Skk  0.76 ######################
+bar   10   31.350s |KKKK|SSSK|KKKK|KSKK| / KKK SK. KKK Kkk  0.75 ######################
+bar   11   34.467s |Kss.|ssss|ksKs|Ks.s| / KKs sss kss KsS  0.34 ##########
+bar   12   37.584s |KKSK|KSSK|KKKK|KSSK| / KKK Kkk KKk KkK  0.77 #######################
+bar   13   40.700s |KKKK|KSSK|KKKK|KSSK| / KkK Kk. KKk Kks  0.78 #######################
+bar   14   43.817s |KKKK|SSSK|KKKK|KSKK| / KKK Sss KKK Kks  0.76 ######################
+bar   15   46.934s |KKKK|SSKK|KKKK|KKKK| / KKK Sk. KKK KKK  0.80 ########################
+bar   16   50.051s |KKKK|SSKK|KKKK|KSSK| / KKK Sk. KKS KkK  0.78 #######################
+bar   17   53.168s |KKKK|KSSK|KKSK|SKSK| / KkK Kk. KKS SKv  0.78 #######################
+bar   18   56.285s |KKSK|SSSk|KKSk|SSKK| / KkK Skk KKK Sks  0.83 ########################
+bar   19   59.402s |KKSK|SSSK|SsSs|SsSs| / KkK Skv SSs Svs  0.74 ######################
+bar   20   62.519s |KKKK|SSSK|KKSK|SSSK| / KKK Skk KKK SkK  0.77 #######################
+bar   21   65.636s |KKKK|KSSK|KKKK|SKSK| / KkK Kkk KKK Skk  0.76 ######################
+bar   22   68.752s |KKKK|SKSK|KKKK|KSKK| / KKK Sk. KKK Kk.  0.76 ######################
+bar   23   71.869s |KkKK|SSSK|SKKK|KKKK| / KKK Sk. SKk KKs  0.79 #######################
+bar   24   74.986s |KKKK|SKSK|KKKK|KSSK| / KSK SSs KKS KSK  0.75 ######################
+bar   25   78.103s |KKKK|KSSK|KKKK|KSSK| / KSK KSk KKK KKs  0.76 ######################
+bar   26   81.220s |KKKK|SSKK|KKSK|SSSK| / KkK SSS KKK Sks  0.82 ########################
+bar   27   84.337s |Kss.|.sss|k.ks|ks.s| / KKs .ss ksS ksS  0.42 ############
+bar   28   87.454s |Ks.s|....|....|....| / Kk. ... ... ...  0.19 #####
+bar   29   90.571s |....|....|....|....| / ... ... ... ...  0.01 
+bar   30   93.687s |....|....|....|....| / ... ... ... ...  0.00 
+bar   31   96.804s |....|....|....|....| / ... ... ... ...  0.00 
+bar   32   99.921s |....|....|....|.   | / ... ... ... .    0.00 

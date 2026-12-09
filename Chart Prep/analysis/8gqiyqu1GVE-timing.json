@@ -1,0 +1,3906 @@
+{
+  "formatVersion": 1,
+  "videoId": "8gqiyqu1GVE",
+  "audioSha256": "c9ddbacf4afb8e06ee6730737039a1a5f68dbb418ba9d31966e33a594fc8da0a",
+  "durationSeconds": 200.039932,
+  "timebase": "Absolute seconds from the prepared Ogg.",
+  "beatsPerBar": 4,
+  "meterNotes": "Opening kick sets provisional bar phase",
+  "beatUnit": "Quarter notes with measured eighths.",
+  "evidence": "Window estimates constrain the local tempo. The beat path follows nearby spectral attacks at the subdivisions with hand-picked phase anchors. Nearby attacks are evidence for the pulse. Entries between attacks preserve elapsed timing. Bar numbers restart at independently anchored sections.",
+  "segments": [
+    {
+      "label": "Disco groove",
+      "startSeconds": 0.3888,
+      "endSeconds": 188.2265,
+      "medianBpm": 109.71,
+      "reviewWindows": [
+        {
+          "startSeconds": 0.3888,
+          "endSeconds": 17.3709,
+          "medianBpm": 109.43,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 17.9184,
+          "endSeconds": 35.0258,
+          "medianBpm": 108.87,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 35.5593,
+          "endSeconds": 52.5493,
+          "medianBpm": 109.39,
+          "beatsWithNearbyAttack": 31,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 53.097,
+          "endSeconds": 70.0406,
+          "medianBpm": 109.65,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 70.5812,
+          "endSeconds": 87.4721,
+          "medianBpm": 110.23,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 88.0211,
+          "endSeconds": 105.0001,
+          "medianBpm": 109.51,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 105.5491,
+          "endSeconds": 122.3823,
+          "medianBpm": 110.5,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 122.9356,
+          "endSeconds": 139.9719,
+          "medianBpm": 109.19,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 140.5206,
+          "endSeconds": 157.4471,
+          "medianBpm": 109.77,
+          "beatsWithNearbyAttack": 31,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 157.9788,
+          "endSeconds": 174.7492,
+          "medianBpm": 111.11,
+          "beatsWithNearbyAttack": 29,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 175.2911,
+          "endSeconds": 188.2265,
+          "medianBpm": 111.39,
+          "beatsWithNearbyAttack": 25,
+          "beatCount": 25
+        }
+      ],
+      "beats": [
+        {
+          "index": 0,
+          "time": 0.3888,
+          "subdivisions": [
+            0.3888,
+            0.6633
+          ],
+          "bar": 1,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 0.3492
+        },
+        {
+          "index": 1,
+          "time": 0.9383,
+          "subdivisions": [
+            0.9383,
+            1.2139
+          ],
+          "bar": 1,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 0.9429
+        },
+        {
+          "index": 2,
+          "time": 1.4912,
+          "subdivisions": [
+            1.4912,
+            1.7691
+          ],
+          "bar": 1,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 1.4966
+        },
+        {
+          "index": 3,
+          "time": 2.0467,
+          "subdivisions": [
+            2.0467,
+            2.3257
+          ],
+          "bar": 1,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 2.0404
+        },
+        {
+          "index": 4,
+          "time": 2.6039,
+          "subdivisions": [
+            2.6039,
+            2.8816
+          ],
+          "bar": 2,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 2.5991
+        },
+        {
+          "index": 5,
+          "time": 3.1581,
+          "subdivisions": [
+            3.1581,
+            3.4328
+          ],
+          "bar": 2,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 3.1528
+        },
+        {
+          "index": 6,
+          "time": 3.7067,
+          "subdivisions": [
+            3.7067,
+            3.9797
+          ],
+          "bar": 2,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 3.7066
+        },
+        {
+          "index": 7,
+          "time": 4.2516,
+          "subdivisions": [
+            4.2516,
+            4.5243
+          ],
+          "bar": 2,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 4.2404
+        },
+        {
+          "index": 8,
+          "time": 4.7953,
+          "subdivisions": [
+            4.7953,
+            5.0672
+          ],
+          "bar": 3,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 4.7891
+        },
+        {
+          "index": 9,
+          "time": 5.3377,
+          "subdivisions": [
+            5.3377,
+            5.6067
+          ],
+          "bar": 3,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 5.3379
+        },
+        {
+          "index": 10,
+          "time": 5.8764,
+          "subdivisions": [
+            5.8764,
+            6.147
+          ],
+          "bar": 3,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 5.8816
+        },
+        {
+          "index": 11,
+          "time": 6.4184,
+          "subdivisions": [
+            6.4184,
+            6.6929
+          ],
+          "bar": 3,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 6.4104
+        },
+        {
+          "index": 12,
+          "time": 6.9671,
+          "subdivisions": [
+            6.9671,
+            7.2398
+          ],
+          "bar": 4,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 6.9791
+        },
+        {
+          "index": 13,
+          "time": 7.5136,
+          "subdivisions": [
+            7.5136,
+            7.7859
+          ],
+          "bar": 4,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 7.5079
+        },
+        {
+          "index": 14,
+          "time": 8.0572,
+          "subdivisions": [
+            8.0572,
+            8.3302
+          ],
+          "bar": 4,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 8.0567
+        },
+        {
+          "index": 15,
+          "time": 8.6017,
+          "subdivisions": [
+            8.6017,
+            8.875
+          ],
+          "bar": 4,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 8.5955
+        },
+        {
+          "index": 16,
+          "time": 9.1491,
+          "subdivisions": [
+            9.1491,
+            9.4229
+          ],
+          "bar": 5,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 9.1542
+        },
+        {
+          "index": 17,
+          "time": 9.6975,
+          "subdivisions": [
+            9.6975,
+            9.9724
+          ],
+          "bar": 5,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 9.693
+        },
+        {
+          "index": 18,
+          "time": 10.2482,
+          "subdivisions": [
+            10.2482,
+            10.5268
+          ],
+          "bar": 5,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 10.2417
+        },
+        {
+          "index": 19,
+          "time": 10.8056,
+          "subdivisions": [
+            10.8056,
+            11.0839
+          ],
+          "bar": 5,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 10.8054
+        },
+        {
+          "index": 20,
+          "time": 11.3613,
+          "subdivisions": [
+            11.3613,
+            11.6349
+          ],
+          "bar": 6,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 11.3741
+        },
+        {
+          "index": 21,
+          "time": 11.9089,
+          "subdivisions": [
+            11.9089,
+            12.1825
+          ],
+          "bar": 6,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 11.9029
+        },
+        {
+          "index": 22,
+          "time": 12.4563,
+          "subdivisions": [
+            12.4563,
+            12.7311
+          ],
+          "bar": 6,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 12.4567
+        },
+        {
+          "index": 23,
+          "time": 13.0058,
+          "subdivisions": [
+            13.0058,
+            13.2803
+          ],
+          "bar": 6,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 13.0104
+        },
+        {
+          "index": 24,
+          "time": 13.5541,
+          "subdivisions": [
+            13.5541,
+            13.8271
+          ],
+          "bar": 7,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 13.5592
+        },
+        {
+          "index": 25,
+          "time": 14.0979,
+          "subdivisions": [
+            14.0979,
+            14.3671
+          ],
+          "bar": 7,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 14.098
+        },
+        {
+          "index": 26,
+          "time": 14.6368,
+          "subdivisions": [
+            14.6368,
+            14.9068
+          ],
+          "bar": 7,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 14.6268
+        },
+        {
+          "index": 27,
+          "time": 15.1778,
+          "subdivisions": [
+            15.1778,
+            15.4522
+          ],
+          "bar": 7,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 15.1705
+        },
+        {
+          "index": 28,
+          "time": 15.7247,
+          "subdivisions": [
+            15.7247,
+            15.9989
+          ],
+          "bar": 8,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 15.7193
+        },
+        {
+          "index": 29,
+          "time": 16.2732,
+          "subdivisions": [
+            16.2732,
+            16.5471
+          ],
+          "bar": 8,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 16.263
+        },
+        {
+          "index": 30,
+          "time": 16.8218,
+          "subdivisions": [
+            16.8218,
+            17.0961
+          ],
+          "bar": 8,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 16.8218
+        },
+        {
+          "index": 31,
+          "time": 17.3709,
+          "subdivisions": [
+            17.3709,
+            17.645
+          ],
+          "bar": 8,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 17.3655
+        },
+        {
+          "index": 32,
+          "time": 17.9184,
+          "subdivisions": [
+            17.9184,
+            18.1918
+          ],
+          "bar": 9,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 17.9143
+        },
+        {
+          "index": 33,
+          "time": 18.4648,
+          "subdivisions": [
+            18.4648,
+            18.7395
+          ],
+          "bar": 9,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 18.463
+        },
+        {
+          "index": 34,
+          "time": 19.0166,
+          "subdivisions": [
+            19.0166,
+            19.2944
+          ],
+          "bar": 9,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 19.0118
+        },
+        {
+          "index": 35,
+          "time": 19.5715,
+          "subdivisions": [
+            19.5715,
+            19.8489
+          ],
+          "bar": 9,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 19.5705
+        },
+        {
+          "index": 36,
+          "time": 20.1241,
+          "subdivisions": [
+            20.1241,
+            20.3984
+          ],
+          "bar": 10,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 20.1143
+        },
+        {
+          "index": 37,
+          "time": 20.6729,
+          "subdivisions": [
+            20.6729,
+            20.9475
+          ],
+          "bar": 10,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 20.678
+        },
+        {
+          "index": 38,
+          "time": 21.2236,
+          "subdivisions": [
+            21.2236,
+            21.5017
+          ],
+          "bar": 10,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 21.2168
+        },
+        {
+          "index": 39,
+          "time": 21.78,
+          "subdivisions": [
+            21.78,
+            22.0581
+          ],
+          "bar": 10,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 21.7855
+        },
+        {
+          "index": 40,
+          "time": 22.3342,
+          "subdivisions": [
+            22.3342,
+            22.6091
+          ],
+          "bar": 11,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 22.3342
+        },
+        {
+          "index": 41,
+          "time": 22.8833,
+          "subdivisions": [
+            22.8833,
+            23.157
+          ],
+          "bar": 11,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 22.883
+        },
+        {
+          "index": 42,
+          "time": 23.4313,
+          "subdivisions": [
+            23.4313,
+            23.7062
+          ],
+          "bar": 11,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 23.4317
+        },
+        {
+          "index": 43,
+          "time": 23.9823,
+          "subdivisions": [
+            23.9823,
+            24.26
+          ],
+          "bar": 11,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 23.9705
+        },
+        {
+          "index": 44,
+          "time": 24.5386,
+          "subdivisions": [
+            24.5386,
+            24.817
+          ],
+          "bar": 12,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 24.5342
+        },
+        {
+          "index": 45,
+          "time": 25.0938,
+          "subdivisions": [
+            25.0938,
+            25.3718
+          ],
+          "bar": 12,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 25.088
+        },
+        {
+          "index": 46,
+          "time": 25.6484,
+          "subdivisions": [
+            25.6484,
+            25.9262
+          ],
+          "bar": 12,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 25.6467
+        },
+        {
+          "index": 47,
+          "time": 26.2039,
+          "subdivisions": [
+            26.2039,
+            26.4791
+          ],
+          "bar": 12,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 26.2104
+        },
+        {
+          "index": 48,
+          "time": 26.7542,
+          "subdivisions": [
+            26.7542,
+            27.029
+          ],
+          "bar": 13,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 26.7542
+        },
+        {
+          "index": 49,
+          "time": 27.3047,
+          "subdivisions": [
+            27.3047,
+            27.5828
+          ],
+          "bar": 13,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 27.298
+        },
+        {
+          "index": 50,
+          "time": 27.8612,
+          "subdivisions": [
+            27.8612,
+            28.1392
+          ],
+          "bar": 13,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 27.8567
+        },
+        {
+          "index": 51,
+          "time": 28.4154,
+          "subdivisions": [
+            28.4154,
+            28.6902
+          ],
+          "bar": 13,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 28.4154
+        },
+        {
+          "index": 52,
+          "time": 28.9645,
+          "subdivisions": [
+            28.9645,
+            29.2382
+          ],
+          "bar": 14,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 28.9592
+        },
+        {
+          "index": 53,
+          "time": 29.5125,
+          "subdivisions": [
+            29.5125,
+            29.7874
+          ],
+          "bar": 14,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 29.5079
+        },
+        {
+          "index": 54,
+          "time": 30.0631,
+          "subdivisions": [
+            30.0631,
+            30.3414
+          ],
+          "bar": 14,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 30.0567
+        },
+        {
+          "index": 55,
+          "time": 30.6204,
+          "subdivisions": [
+            30.6204,
+            30.8994
+          ],
+          "bar": 14,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 30.6154
+        },
+        {
+          "index": 56,
+          "time": 31.1777,
+          "subdivisions": [
+            31.1777,
+            31.4534
+          ],
+          "bar": 15,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 31.1841
+        },
+        {
+          "index": 57,
+          "time": 31.7283,
+          "subdivisions": [
+            31.7283,
+            32.0023
+          ],
+          "bar": 15,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 31.7329
+        },
+        {
+          "index": 58,
+          "time": 32.2762,
+          "subdivisions": [
+            32.2762,
+            32.5514
+          ],
+          "bar": 15,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 32.2667
+        },
+        {
+          "index": 59,
+          "time": 32.8273,
+          "subdivisions": [
+            32.8273,
+            33.1044
+          ],
+          "bar": 15,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 32.8204
+        },
+        {
+          "index": 60,
+          "time": 33.3821,
+          "subdivisions": [
+            33.3821,
+            33.659
+          ],
+          "bar": 16,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 33.3791
+        },
+        {
+          "index": 61,
+          "time": 33.9352,
+          "subdivisions": [
+            33.9352,
+            34.2111
+          ],
+          "bar": 16,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 33.9329
+        },
+        {
+          "index": 62,
+          "time": 34.485,
+          "subdivisions": [
+            34.485,
+            34.7565
+          ],
+          "bar": 16,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 34.4916
+        },
+        {
+          "index": 63,
+          "time": 35.0258,
+          "subdivisions": [
+            35.0258,
+            35.2936
+          ],
+          "bar": 16,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 35.0304
+        },
+        {
+          "index": 64,
+          "time": 35.5593,
+          "subdivisions": [
+            35.5593,
+            35.8246
+          ],
+          "bar": 17,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 35.5592
+        },
+        {
+          "index": 65,
+          "time": 36.0919,
+          "subdivisions": [
+            36.0919,
+            36.3581
+          ],
+          "bar": 17,
+          "beatInBar": 2
+        },
+        {
+          "index": 66,
+          "time": 36.6278,
+          "subdivisions": [
+            36.6278,
+            36.9002
+          ],
+          "bar": 17,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 36.6317
+        },
+        {
+          "index": 67,
+          "time": 37.1729,
+          "subdivisions": [
+            37.1729,
+            37.4484
+          ],
+          "bar": 17,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 37.1655
+        },
+        {
+          "index": 68,
+          "time": 37.7227,
+          "subdivisions": [
+            37.7227,
+            37.9971
+          ],
+          "bar": 18,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 37.7193
+        },
+        {
+          "index": 69,
+          "time": 38.2712,
+          "subdivisions": [
+            38.2712,
+            38.548
+          ],
+          "bar": 18,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 38.263
+        },
+        {
+          "index": 70,
+          "time": 38.8265,
+          "subdivisions": [
+            38.8265,
+            39.1059
+          ],
+          "bar": 18,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 38.8218
+        },
+        {
+          "index": 71,
+          "time": 39.3854,
+          "subdivisions": [
+            39.3854,
+            39.6634
+          ],
+          "bar": 18,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 39.3805
+        },
+        {
+          "index": 72,
+          "time": 39.9392,
+          "subdivisions": [
+            39.9392,
+            40.2141
+          ],
+          "bar": 19,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 39.9342
+        },
+        {
+          "index": 73,
+          "time": 40.4883,
+          "subdivisions": [
+            40.4883,
+            40.7624
+          ],
+          "bar": 19,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 40.483
+        },
+        {
+          "index": 74,
+          "time": 41.0367,
+          "subdivisions": [
+            41.0367,
+            41.3111
+          ],
+          "bar": 19,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 41.0317
+        },
+        {
+          "index": 75,
+          "time": 41.5858,
+          "subdivisions": [
+            41.5858,
+            41.86
+          ],
+          "bar": 19,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 41.5755
+        },
+        {
+          "index": 76,
+          "time": 42.1341,
+          "subdivisions": [
+            42.1341,
+            42.4073
+          ],
+          "bar": 20,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 42.1293
+        },
+        {
+          "index": 77,
+          "time": 42.6789,
+          "subdivisions": [
+            42.6789,
+            42.9515
+          ],
+          "bar": 20,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 42.668
+        },
+        {
+          "index": 78,
+          "time": 43.223,
+          "subdivisions": [
+            43.223,
+            43.4967
+          ],
+          "bar": 20,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 43.2168
+        },
+        {
+          "index": 79,
+          "time": 43.7705,
+          "subdivisions": [
+            43.7705,
+            44.0444
+          ],
+          "bar": 20,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 43.7655
+        },
+        {
+          "index": 80,
+          "time": 44.318,
+          "subdivisions": [
+            44.318,
+            44.5895
+          ],
+          "bar": 21,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 44.3243
+        },
+        {
+          "index": 81,
+          "time": 44.8622,
+          "subdivisions": [
+            44.8622,
+            45.1337
+          ],
+          "bar": 21,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 44.858
+        },
+        {
+          "index": 82,
+          "time": 45.407,
+          "subdivisions": [
+            45.407,
+            45.6811
+          ],
+          "bar": 21,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 45.4018
+        },
+        {
+          "index": 83,
+          "time": 45.9552,
+          "subdivisions": [
+            45.9552,
+            46.2299
+          ],
+          "bar": 21,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 45.9506
+        },
+        {
+          "index": 84,
+          "time": 46.504,
+          "subdivisions": [
+            46.504,
+            46.7782
+          ],
+          "bar": 22,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 46.5043
+        },
+        {
+          "index": 85,
+          "time": 47.0535,
+          "subdivisions": [
+            47.0535,
+            47.3293
+          ],
+          "bar": 22,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 47.058
+        },
+        {
+          "index": 86,
+          "time": 47.6068,
+          "subdivisions": [
+            47.6068,
+            47.8843
+          ],
+          "bar": 22,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 47.6118
+        },
+        {
+          "index": 87,
+          "time": 48.1605,
+          "subdivisions": [
+            48.1605,
+            48.4355
+          ],
+          "bar": 22,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 48.1556
+        },
+        {
+          "index": 88,
+          "time": 48.7091,
+          "subdivisions": [
+            48.7091,
+            48.9819
+          ],
+          "bar": 23,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 48.7143
+        },
+        {
+          "index": 89,
+          "time": 49.2543,
+          "subdivisions": [
+            49.2543,
+            49.5285
+          ],
+          "bar": 23,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 49.2481
+        },
+        {
+          "index": 90,
+          "time": 49.8031,
+          "subdivisions": [
+            49.8031,
+            50.0794
+          ],
+          "bar": 23,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 49.7918
+        },
+        {
+          "index": 91,
+          "time": 50.355,
+          "subdivisions": [
+            50.355,
+            50.6304
+          ],
+          "bar": 23,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 50.3506
+        },
+        {
+          "index": 92,
+          "time": 50.9048,
+          "subdivisions": [
+            50.9048,
+            51.1782
+          ],
+          "bar": 24,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 50.9043
+        },
+        {
+          "index": 93,
+          "time": 51.4513,
+          "subdivisions": [
+            51.4513,
+            51.7237
+          ],
+          "bar": 24,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 51.4481
+        },
+        {
+          "index": 94,
+          "time": 51.9979,
+          "subdivisions": [
+            51.9979,
+            52.2728
+          ],
+          "bar": 24,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 51.9918
+        },
+        {
+          "index": 95,
+          "time": 52.5493,
+          "subdivisions": [
+            52.5493,
+            52.8244
+          ],
+          "bar": 24,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 52.5456
+        },
+        {
+          "index": 96,
+          "time": 53.097,
+          "subdivisions": [
+            53.097,
+            53.3683
+          ],
+          "bar": 25,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 53.1043
+        },
+        {
+          "index": 97,
+          "time": 53.6397,
+          "subdivisions": [
+            53.6397,
+            53.9121
+          ],
+          "bar": 25,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 53.6431
+        },
+        {
+          "index": 98,
+          "time": 54.1891,
+          "subdivisions": [
+            54.1891,
+            54.4647
+          ],
+          "bar": 25,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 54.1968
+        },
+        {
+          "index": 99,
+          "time": 54.7408,
+          "subdivisions": [
+            54.7408,
+            55.0161
+          ],
+          "bar": 25,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 54.7356
+        },
+        {
+          "index": 100,
+          "time": 55.2886,
+          "subdivisions": [
+            55.2886,
+            55.5617
+          ],
+          "bar": 26,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 55.2893
+        },
+        {
+          "index": 101,
+          "time": 55.8336,
+          "subdivisions": [
+            55.8336,
+            56.1058
+          ],
+          "bar": 26,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 55.8331
+        },
+        {
+          "index": 102,
+          "time": 56.3809,
+          "subdivisions": [
+            56.3809,
+            56.6553
+          ],
+          "bar": 26,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 56.3819
+        },
+        {
+          "index": 103,
+          "time": 56.9304,
+          "subdivisions": [
+            56.9304,
+            57.2057
+          ],
+          "bar": 26,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 56.9356
+        },
+        {
+          "index": 104,
+          "time": 57.4795,
+          "subdivisions": [
+            57.4795,
+            57.7532
+          ],
+          "bar": 27,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 57.4744
+        },
+        {
+          "index": 105,
+          "time": 58.0267,
+          "subdivisions": [
+            58.0267,
+            58.2989
+          ],
+          "bar": 27,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 58.0231
+        },
+        {
+          "index": 106,
+          "time": 58.5724,
+          "subdivisions": [
+            58.5724,
+            58.8461
+          ],
+          "bar": 27,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 58.5669
+        },
+        {
+          "index": 107,
+          "time": 59.1203,
+          "subdivisions": [
+            59.1203,
+            59.395
+          ],
+          "bar": 27,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 59.1206
+        },
+        {
+          "index": 108,
+          "time": 59.6694,
+          "subdivisions": [
+            59.6694,
+            59.9438
+          ],
+          "bar": 28,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 59.6694
+        },
+        {
+          "index": 109,
+          "time": 60.2185,
+          "subdivisions": [
+            60.2185,
+            60.4926
+          ],
+          "bar": 28,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 60.2231
+        },
+        {
+          "index": 110,
+          "time": 60.7664,
+          "subdivisions": [
+            60.7664,
+            61.0402
+          ],
+          "bar": 28,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 60.7719
+        },
+        {
+          "index": 111,
+          "time": 61.3125,
+          "subdivisions": [
+            61.3125,
+            61.5855
+          ],
+          "bar": 28,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 61.3057
+        },
+        {
+          "index": 112,
+          "time": 61.8578,
+          "subdivisions": [
+            61.8578,
+            62.1284
+          ],
+          "bar": 29,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 61.8544
+        },
+        {
+          "index": 113,
+          "time": 62.3986,
+          "subdivisions": [
+            62.3986,
+            62.6672
+          ],
+          "bar": 29,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 62.3932
+        },
+        {
+          "index": 114,
+          "time": 62.9367,
+          "subdivisions": [
+            62.9367,
+            63.207
+          ],
+          "bar": 29,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 62.942
+        },
+        {
+          "index": 115,
+          "time": 63.4781,
+          "subdivisions": [
+            63.4781,
+            63.7524
+          ],
+          "bar": 29,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 63.4707
+        },
+        {
+          "index": 116,
+          "time": 64.0249,
+          "subdivisions": [
+            64.0249,
+            64.2995
+          ],
+          "bar": 30,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 64.0195
+        },
+        {
+          "index": 117,
+          "time": 64.5736,
+          "subdivisions": [
+            64.5736,
+            64.8468
+          ],
+          "bar": 30,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 64.5732
+        },
+        {
+          "index": 118,
+          "time": 65.1206,
+          "subdivisions": [
+            65.1206,
+            65.3928
+          ],
+          "bar": 30,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 65.132
+        },
+        {
+          "index": 119,
+          "time": 65.667,
+          "subdivisions": [
+            65.667,
+            65.9402
+          ],
+          "bar": 30,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 65.6707
+        },
+        {
+          "index": 120,
+          "time": 66.2131,
+          "subdivisions": [
+            66.2131,
+            66.4861
+          ],
+          "bar": 31,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 66.2145
+        },
+        {
+          "index": 121,
+          "time": 66.7561,
+          "subdivisions": [
+            66.7561,
+            67.0287
+          ],
+          "bar": 31,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 66.7483
+        },
+        {
+          "index": 122,
+          "time": 67.3018,
+          "subdivisions": [
+            67.3018,
+            67.5757
+          ],
+          "bar": 31,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 67.2971
+        },
+        {
+          "index": 123,
+          "time": 67.8508,
+          "subdivisions": [
+            67.8508,
+            68.1252
+          ],
+          "bar": 31,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 67.8508
+        },
+        {
+          "index": 124,
+          "time": 68.3995,
+          "subdivisions": [
+            68.3995,
+            68.6739
+          ],
+          "bar": 32,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 68.3995
+        },
+        {
+          "index": 125,
+          "time": 68.9486,
+          "subdivisions": [
+            68.9486,
+            69.2231
+          ],
+          "bar": 32,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 68.9433
+        },
+        {
+          "index": 126,
+          "time": 69.497,
+          "subdivisions": [
+            69.497,
+            69.7696
+          ],
+          "bar": 32,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 69.4921
+        },
+        {
+          "index": 127,
+          "time": 70.0406,
+          "subdivisions": [
+            70.0406,
+            70.3108
+          ],
+          "bar": 32,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 70.0408
+        },
+        {
+          "index": 128,
+          "time": 70.5812,
+          "subdivisions": [
+            70.5812,
+            70.8531
+          ],
+          "bar": 33,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 70.5796
+        },
+        {
+          "index": 129,
+          "time": 71.1242,
+          "subdivisions": [
+            71.1242,
+            71.3965
+          ],
+          "bar": 33,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 71.1283
+        },
+        {
+          "index": 130,
+          "time": 71.6669,
+          "subdivisions": [
+            71.6669,
+            71.9366
+          ],
+          "bar": 33,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 71.6721
+        },
+        {
+          "index": 131,
+          "time": 72.2062,
+          "subdivisions": [
+            72.2062,
+            72.4753
+          ],
+          "bar": 33,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 72.2059
+        },
+        {
+          "index": 132,
+          "time": 72.7447,
+          "subdivisions": [
+            72.7447,
+            73.0141
+          ],
+          "bar": 34,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 72.7397
+        },
+        {
+          "index": 133,
+          "time": 73.2834,
+          "subdivisions": [
+            73.2834,
+            73.5528
+          ],
+          "bar": 34,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 73.2834
+        },
+        {
+          "index": 134,
+          "time": 73.8222,
+          "subdivisions": [
+            73.8222,
+            74.0916
+          ],
+          "bar": 34,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 73.8172
+        },
+        {
+          "index": 135,
+          "time": 74.361,
+          "subdivisions": [
+            74.361,
+            74.6297
+          ],
+          "bar": 34,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 74.351
+        },
+        {
+          "index": 136,
+          "time": 74.8992,
+          "subdivisions": [
+            74.8992,
+            75.1697
+          ],
+          "bar": 35,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 74.9048
+        },
+        {
+          "index": 137,
+          "time": 75.4414,
+          "subdivisions": [
+            75.4414,
+            75.7166
+          ],
+          "bar": 35,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 75.4336
+        },
+        {
+          "index": 138,
+          "time": 75.9913,
+          "subdivisions": [
+            75.9913,
+            76.2664
+          ],
+          "bar": 35,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 75.9973
+        },
+        {
+          "index": 139,
+          "time": 76.5417,
+          "subdivisions": [
+            76.5417,
+            76.8152
+          ],
+          "bar": 35,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 76.5361
+        },
+        {
+          "index": 140,
+          "time": 77.0892,
+          "subdivisions": [
+            77.0892,
+            77.3633
+          ],
+          "bar": 36,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 77.0948
+        },
+        {
+          "index": 141,
+          "time": 77.6363,
+          "subdivisions": [
+            77.6363,
+            77.9117
+          ],
+          "bar": 36,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 77.6286
+        },
+        {
+          "index": 142,
+          "time": 78.1862,
+          "subdivisions": [
+            78.1862,
+            78.4622
+          ],
+          "bar": 36,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 78.1823
+        },
+        {
+          "index": 143,
+          "time": 78.7388,
+          "subdivisions": [
+            78.7388,
+            79.0154
+          ],
+          "bar": 36,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 78.7311
+        },
+        {
+          "index": 144,
+          "time": 79.2918,
+          "subdivisions": [
+            79.2918,
+            79.5635
+          ],
+          "bar": 37,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 79.2998
+        },
+        {
+          "index": 145,
+          "time": 79.8335,
+          "subdivisions": [
+            79.8335,
+            80.102
+          ],
+          "bar": 37,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 79.8336
+        },
+        {
+          "index": 146,
+          "time": 80.3701,
+          "subdivisions": [
+            80.3701,
+            80.6432
+          ],
+          "bar": 37,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 80.3574
+        },
+        {
+          "index": 147,
+          "time": 80.9177,
+          "subdivisions": [
+            80.9177,
+            81.1934
+          ],
+          "bar": 37,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 80.9161
+        },
+        {
+          "index": 148,
+          "time": 81.4673,
+          "subdivisions": [
+            81.4673,
+            81.7379
+          ],
+          "bar": 38,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 81.4748
+        },
+        {
+          "index": 149,
+          "time": 82.0055,
+          "subdivisions": [
+            82.0055,
+            82.2734
+          ],
+          "bar": 38,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 82.0036
+        },
+        {
+          "index": 150,
+          "time": 82.5427,
+          "subdivisions": [
+            82.5427,
+            82.813
+          ],
+          "bar": 38,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 82.5474
+        },
+        {
+          "index": 151,
+          "time": 83.0861,
+          "subdivisions": [
+            83.0861,
+            83.3592
+          ],
+          "bar": 38,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 83.0862
+        },
+        {
+          "index": 152,
+          "time": 83.6306,
+          "subdivisions": [
+            83.6306,
+            83.9029
+          ],
+          "bar": 39,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 83.6299
+        },
+        {
+          "index": 153,
+          "time": 84.1736,
+          "subdivisions": [
+            84.1736,
+            84.4447
+          ],
+          "bar": 39,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 84.1687
+        },
+        {
+          "index": 154,
+          "time": 84.7179,
+          "subdivisions": [
+            84.7179,
+            84.991
+          ],
+          "bar": 39,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 84.7175
+        },
+        {
+          "index": 155,
+          "time": 85.2658,
+          "subdivisions": [
+            85.2658,
+            85.5411
+          ],
+          "bar": 39,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 85.2612
+        },
+        {
+          "index": 156,
+          "time": 85.8164,
+          "subdivisions": [
+            85.8164,
+            86.0929
+          ],
+          "bar": 40,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 85.82
+        },
+        {
+          "index": 157,
+          "time": 86.3678,
+          "subdivisions": [
+            86.3678,
+            86.6427
+          ],
+          "bar": 40,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 86.3687
+        },
+        {
+          "index": 158,
+          "time": 86.9182,
+          "subdivisions": [
+            86.9182,
+            87.1944
+          ],
+          "bar": 40,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 86.9125
+        },
+        {
+          "index": 159,
+          "time": 87.4721,
+          "subdivisions": [
+            87.4721,
+            87.7478
+          ],
+          "bar": 40,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 87.4712
+        },
+        {
+          "index": 160,
+          "time": 88.0211,
+          "subdivisions": [
+            88.0211,
+            88.2896
+          ],
+          "bar": 41,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 88.0299
+        },
+        {
+          "index": 161,
+          "time": 88.5569,
+          "subdivisions": [
+            88.5569,
+            88.8279
+          ],
+          "bar": 41,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 88.5488
+        },
+        {
+          "index": 162,
+          "time": 89.0999,
+          "subdivisions": [
+            89.0999,
+            89.3767
+          ],
+          "bar": 41,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 89.0925
+        },
+        {
+          "index": 163,
+          "time": 89.6546,
+          "subdivisions": [
+            89.6546,
+            89.93
+          ],
+          "bar": 41,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 89.6612
+        },
+        {
+          "index": 164,
+          "time": 90.2049,
+          "subdivisions": [
+            90.2049,
+            90.4783
+          ],
+          "bar": 42,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 90.21
+        },
+        {
+          "index": 165,
+          "time": 90.7505,
+          "subdivisions": [
+            90.7505,
+            91.0238
+          ],
+          "bar": 42,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 90.7537
+        },
+        {
+          "index": 166,
+          "time": 91.2969,
+          "subdivisions": [
+            91.2969,
+            91.5701
+          ],
+          "bar": 42,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 91.2925
+        },
+        {
+          "index": 167,
+          "time": 91.8427,
+          "subdivisions": [
+            91.8427,
+            92.1162
+          ],
+          "bar": 42,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 91.8413
+        },
+        {
+          "index": 168,
+          "time": 92.3899,
+          "subdivisions": [
+            92.3899,
+            92.6637
+          ],
+          "bar": 43,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 92.385
+        },
+        {
+          "index": 169,
+          "time": 92.9387,
+          "subdivisions": [
+            92.9387,
+            93.2137
+          ],
+          "bar": 43,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 92.9338
+        },
+        {
+          "index": 170,
+          "time": 93.4889,
+          "subdivisions": [
+            93.4889,
+            93.7655
+          ],
+          "bar": 43,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 93.4925
+        },
+        {
+          "index": 171,
+          "time": 94.0408,
+          "subdivisions": [
+            94.0408,
+            94.3158
+          ],
+          "bar": 43,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 94.0463
+        },
+        {
+          "index": 172,
+          "time": 94.5907,
+          "subdivisions": [
+            94.5907,
+            94.8645
+          ],
+          "bar": 44,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 94.585
+        },
+        {
+          "index": 173,
+          "time": 95.1383,
+          "subdivisions": [
+            95.1383,
+            95.4118
+          ],
+          "bar": 44,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 95.1338
+        },
+        {
+          "index": 174,
+          "time": 95.6836,
+          "subdivisions": [
+            95.6836,
+            95.957
+          ],
+          "bar": 44,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 95.6776
+        },
+        {
+          "index": 175,
+          "time": 96.2319,
+          "subdivisions": [
+            96.2319,
+            96.5074
+          ],
+          "bar": 44,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 96.2363
+        },
+        {
+          "index": 176,
+          "time": 96.7849,
+          "subdivisions": [
+            96.7849,
+            97.0615
+          ],
+          "bar": 45,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 96.78
+        },
+        {
+          "index": 177,
+          "time": 97.3347,
+          "subdivisions": [
+            97.3347,
+            97.6073
+          ],
+          "bar": 45,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 97.3288
+        },
+        {
+          "index": 178,
+          "time": 97.8773,
+          "subdivisions": [
+            97.8773,
+            98.1471
+          ],
+          "bar": 45,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 97.8726
+        },
+        {
+          "index": 179,
+          "time": 98.4181,
+          "subdivisions": [
+            98.4181,
+            98.6908
+          ],
+          "bar": 45,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 98.4063
+        },
+        {
+          "index": 180,
+          "time": 98.9646,
+          "subdivisions": [
+            98.9646,
+            99.2395
+          ],
+          "bar": 46,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 98.9701
+        },
+        {
+          "index": 181,
+          "time": 99.5143,
+          "subdivisions": [
+            99.5143,
+            99.7878
+          ],
+          "bar": 46,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 99.5188
+        },
+        {
+          "index": 182,
+          "time": 100.0603,
+          "subdivisions": [
+            100.0603,
+            100.3322
+          ],
+          "bar": 46,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 100.0676
+        },
+        {
+          "index": 183,
+          "time": 100.6036,
+          "subdivisions": [
+            100.6036,
+            100.8769
+          ],
+          "bar": 46,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 100.5964
+        },
+        {
+          "index": 184,
+          "time": 101.152,
+          "subdivisions": [
+            101.152,
+            101.426
+          ],
+          "bar": 47,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 101.1601
+        },
+        {
+          "index": 185,
+          "time": 101.7035,
+          "subdivisions": [
+            101.7035,
+            101.9799
+          ],
+          "bar": 47,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 101.6989
+        },
+        {
+          "index": 186,
+          "time": 102.2574,
+          "subdivisions": [
+            102.2574,
+            102.5354
+          ],
+          "bar": 47,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 102.2626
+        },
+        {
+          "index": 187,
+          "time": 102.8113,
+          "subdivisions": [
+            102.8113,
+            103.0863
+          ],
+          "bar": 47,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 102.8113
+        },
+        {
+          "index": 188,
+          "time": 103.3596,
+          "subdivisions": [
+            103.3596,
+            103.6333
+          ],
+          "bar": 48,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 103.3651
+        },
+        {
+          "index": 189,
+          "time": 103.9062,
+          "subdivisions": [
+            103.9062,
+            104.1794
+          ],
+          "bar": 48,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 103.8989
+        },
+        {
+          "index": 190,
+          "time": 104.4541,
+          "subdivisions": [
+            104.4541,
+            104.7266
+          ],
+          "bar": 48,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 104.4626
+        },
+        {
+          "index": 191,
+          "time": 105.0001,
+          "subdivisions": [
+            105.0001,
+            105.2755
+          ],
+          "bar": 48,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 104.9914
+        },
+        {
+          "index": 192,
+          "time": 105.5491,
+          "subdivisions": [
+            105.5491,
+            105.8225
+          ],
+          "bar": 49,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 105.5551
+        },
+        {
+          "index": 193,
+          "time": 106.094,
+          "subdivisions": [
+            106.094,
+            106.3642
+          ],
+          "bar": 49,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 106.0989
+        },
+        {
+          "index": 194,
+          "time": 106.6344,
+          "subdivisions": [
+            106.6344,
+            106.9053
+          ],
+          "bar": 49,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 106.6277
+        },
+        {
+          "index": 195,
+          "time": 107.1754,
+          "subdivisions": [
+            107.1754,
+            107.446
+          ],
+          "bar": 49,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 107.1714
+        },
+        {
+          "index": 196,
+          "time": 107.717,
+          "subdivisions": [
+            107.717,
+            107.9896
+          ],
+          "bar": 50,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 107.7052
+        },
+        {
+          "index": 197,
+          "time": 108.2635,
+          "subdivisions": [
+            108.2635,
+            108.538
+          ],
+          "bar": 50,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 108.2689
+        },
+        {
+          "index": 198,
+          "time": 108.8127,
+          "subdivisions": [
+            108.8127,
+            109.0874
+          ],
+          "bar": 50,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 108.8227
+        },
+        {
+          "index": 199,
+          "time": 109.3619,
+          "subdivisions": [
+            109.3619,
+            109.6358
+          ],
+          "bar": 50,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 109.3615
+        },
+        {
+          "index": 200,
+          "time": 109.9087,
+          "subdivisions": [
+            109.9087,
+            110.1792
+          ],
+          "bar": 51,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 109.9152
+        },
+        {
+          "index": 201,
+          "time": 110.449,
+          "subdivisions": [
+            110.449,
+            110.7188
+          ],
+          "bar": 51,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 110.444
+        },
+        {
+          "index": 202,
+          "time": 110.9896,
+          "subdivisions": [
+            110.9896,
+            111.2626
+          ],
+          "bar": 51,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 110.9927
+        },
+        {
+          "index": 203,
+          "time": 111.5363,
+          "subdivisions": [
+            111.5363,
+            111.8092
+          ],
+          "bar": 51,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 111.5365
+        },
+        {
+          "index": 204,
+          "time": 112.0797,
+          "subdivisions": [
+            112.0797,
+            112.3487
+          ],
+          "bar": 52,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 112.0753
+        },
+        {
+          "index": 205,
+          "time": 112.6155,
+          "subdivisions": [
+            112.6155,
+            112.8835
+          ],
+          "bar": 52,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 112.6041
+        },
+        {
+          "index": 206,
+          "time": 113.1528,
+          "subdivisions": [
+            113.1528,
+            113.424
+          ],
+          "bar": 52,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 113.1528
+        },
+        {
+          "index": 207,
+          "time": 113.6972,
+          "subdivisions": [
+            113.6972,
+            113.9699
+          ],
+          "bar": 52,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 113.6966
+        },
+        {
+          "index": 208,
+          "time": 114.2422,
+          "subdivisions": [
+            114.2422,
+            114.5111
+          ],
+          "bar": 53,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 114.2553
+        },
+        {
+          "index": 209,
+          "time": 114.7801,
+          "subdivisions": [
+            114.7801,
+            115.0484
+          ],
+          "bar": 53,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 114.7692
+        },
+        {
+          "index": 210,
+          "time": 115.3171,
+          "subdivisions": [
+            115.3171,
+            115.5877
+          ],
+          "bar": 53,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 115.3129
+        },
+        {
+          "index": 211,
+          "time": 115.8583,
+          "subdivisions": [
+            115.8583,
+            116.1313
+          ],
+          "bar": 53,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 115.8517
+        },
+        {
+          "index": 212,
+          "time": 116.4038,
+          "subdivisions": [
+            116.4038,
+            116.6748
+          ],
+          "bar": 54,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 116.4104
+        },
+        {
+          "index": 213,
+          "time": 116.9476,
+          "subdivisions": [
+            116.9476,
+            117.2168
+          ],
+          "bar": 54,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 116.9542
+        },
+        {
+          "index": 214,
+          "time": 117.4874,
+          "subdivisions": [
+            117.4874,
+            117.7587
+          ],
+          "bar": 54,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 117.483
+        },
+        {
+          "index": 215,
+          "time": 118.0283,
+          "subdivisions": [
+            118.0283,
+            118.3004
+          ],
+          "bar": 54,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 118.0118
+        },
+        {
+          "index": 216,
+          "time": 118.5743,
+          "subdivisions": [
+            118.5743,
+            118.8471
+          ],
+          "bar": 55,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 118.5805
+        },
+        {
+          "index": 217,
+          "time": 119.1186,
+          "subdivisions": [
+            119.1186,
+            119.389
+          ],
+          "bar": 55,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 119.1193
+        },
+        {
+          "index": 218,
+          "time": 119.6588,
+          "subdivisions": [
+            119.6588,
+            119.9293
+          ],
+          "bar": 55,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 119.663
+        },
+        {
+          "index": 219,
+          "time": 120.2018,
+          "subdivisions": [
+            120.2018,
+            120.4739
+          ],
+          "bar": 55,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 120.2018
+        },
+        {
+          "index": 220,
+          "time": 120.7447,
+          "subdivisions": [
+            120.7447,
+            121.0155
+          ],
+          "bar": 56,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 120.7506
+        },
+        {
+          "index": 221,
+          "time": 121.2862,
+          "subdivisions": [
+            121.2862,
+            121.5588
+          ],
+          "bar": 56,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 121.2794
+        },
+        {
+          "index": 222,
+          "time": 121.8323,
+          "subdivisions": [
+            121.8323,
+            122.1067
+          ],
+          "bar": 56,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 121.8381
+        },
+        {
+          "index": 223,
+          "time": 122.3823,
+          "subdivisions": [
+            122.3823,
+            122.6581
+          ],
+          "bar": 56,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 122.3868
+        },
+        {
+          "index": 224,
+          "time": 122.9356,
+          "subdivisions": [
+            122.9356,
+            123.2131
+          ],
+          "bar": 57,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 122.9406
+        },
+        {
+          "index": 225,
+          "time": 123.4889,
+          "subdivisions": [
+            123.4889,
+            123.7642
+          ],
+          "bar": 57,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 123.4844
+        },
+        {
+          "index": 226,
+          "time": 124.0384,
+          "subdivisions": [
+            124.0384,
+            124.3125
+          ],
+          "bar": 57,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 124.0331
+        },
+        {
+          "index": 227,
+          "time": 124.5868,
+          "subdivisions": [
+            124.5868,
+            124.8616
+          ],
+          "bar": 57,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 124.5918
+        },
+        {
+          "index": 228,
+          "time": 125.1357,
+          "subdivisions": [
+            125.1357,
+            125.4095
+          ],
+          "bar": 58,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 125.1356
+        },
+        {
+          "index": 229,
+          "time": 125.6826,
+          "subdivisions": [
+            125.6826,
+            125.9547
+          ],
+          "bar": 58,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 125.6893
+        },
+        {
+          "index": 230,
+          "time": 126.229,
+          "subdivisions": [
+            126.229,
+            126.5046
+          ],
+          "bar": 58,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 126.2231
+        },
+        {
+          "index": 231,
+          "time": 126.782,
+          "subdivisions": [
+            126.782,
+            127.0592
+          ],
+          "bar": 58,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 126.7769
+        },
+        {
+          "index": 232,
+          "time": 127.3341,
+          "subdivisions": [
+            127.3341,
+            127.6055
+          ],
+          "bar": 59,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 127.3406
+        },
+        {
+          "index": 233,
+          "time": 127.8747,
+          "subdivisions": [
+            127.8747,
+            128.1424
+          ],
+          "bar": 59,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 127.8694
+        },
+        {
+          "index": 234,
+          "time": 128.4094,
+          "subdivisions": [
+            128.4094,
+            128.6782
+          ],
+          "bar": 59,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 128.4132
+        },
+        {
+          "index": 235,
+          "time": 128.9478,
+          "subdivisions": [
+            128.9478,
+            129.2196
+          ],
+          "bar": 59,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 128.942
+        },
+        {
+          "index": 236,
+          "time": 129.4916,
+          "subdivisions": [
+            129.4916,
+            129.7653
+          ],
+          "bar": 60,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 129.4857
+        },
+        {
+          "index": 237,
+          "time": 130.0393,
+          "subdivisions": [
+            130.0393,
+            130.3135
+          ],
+          "bar": 60,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 130.0345
+        },
+        {
+          "index": 238,
+          "time": 130.5882,
+          "subdivisions": [
+            130.5882,
+            130.8626
+          ],
+          "bar": 60,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 130.5882
+        },
+        {
+          "index": 239,
+          "time": 131.137,
+          "subdivisions": [
+            131.137,
+            131.411
+          ],
+          "bar": 60,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 131.132
+        },
+        {
+          "index": 240,
+          "time": 131.6856,
+          "subdivisions": [
+            131.6856,
+            131.9606
+          ],
+          "bar": 61,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 131.6857
+        },
+        {
+          "index": 241,
+          "time": 132.2355,
+          "subdivisions": [
+            132.2355,
+            132.5116
+          ],
+          "bar": 61,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 132.2245
+        },
+        {
+          "index": 242,
+          "time": 132.7876,
+          "subdivisions": [
+            132.7876,
+            133.065
+          ],
+          "bar": 61,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 132.7832
+        },
+        {
+          "index": 243,
+          "time": 133.3442,
+          "subdivisions": [
+            133.3442,
+            133.6244
+          ],
+          "bar": 61,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 133.337
+        },
+        {
+          "index": 244,
+          "time": 133.9034,
+          "subdivisions": [
+            133.9034,
+            134.1798
+          ],
+          "bar": 62,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 133.9107
+        },
+        {
+          "index": 245,
+          "time": 134.4548,
+          "subdivisions": [
+            134.4548,
+            134.7292
+          ],
+          "bar": 62,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 134.4494
+        },
+        {
+          "index": 246,
+          "time": 135.005,
+          "subdivisions": [
+            135.005,
+            135.2834
+          ],
+          "bar": 62,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 135.0082
+        },
+        {
+          "index": 247,
+          "time": 135.5615,
+          "subdivisions": [
+            135.5615,
+            135.839
+          ],
+          "bar": 62,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 135.5619
+        },
+        {
+          "index": 248,
+          "time": 136.1138,
+          "subdivisions": [
+            136.1138,
+            136.3868
+          ],
+          "bar": 63,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 136.1206
+        },
+        {
+          "index": 249,
+          "time": 136.6604,
+          "subdivisions": [
+            136.6604,
+            136.9346
+          ],
+          "bar": 63,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 136.6644
+        },
+        {
+          "index": 250,
+          "time": 137.2115,
+          "subdivisions": [
+            137.2115,
+            137.4888
+          ],
+          "bar": 63,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 137.2082
+        },
+        {
+          "index": 251,
+          "time": 137.7675,
+          "subdivisions": [
+            137.7675,
+            138.0461
+          ],
+          "bar": 63,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 137.7719
+        },
+        {
+          "index": 252,
+          "time": 138.3238,
+          "subdivisions": [
+            138.3238,
+            138.5999
+          ],
+          "bar": 64,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 138.3356
+        },
+        {
+          "index": 253,
+          "time": 138.8748,
+          "subdivisions": [
+            138.8748,
+            139.1491
+          ],
+          "bar": 64,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 138.8744
+        },
+        {
+          "index": 254,
+          "time": 139.4231,
+          "subdivisions": [
+            139.4231,
+            139.6975
+          ],
+          "bar": 64,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 139.4231
+        },
+        {
+          "index": 255,
+          "time": 139.9719,
+          "subdivisions": [
+            139.9719,
+            140.2463
+          ],
+          "bar": 64,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 139.9719
+        },
+        {
+          "index": 256,
+          "time": 140.5206,
+          "subdivisions": [
+            140.5206,
+            140.795
+          ],
+          "bar": 65,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 140.5256
+        },
+        {
+          "index": 257,
+          "time": 141.0697,
+          "subdivisions": [
+            141.0697,
+            141.3439
+          ],
+          "bar": 65,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 141.0694
+        },
+        {
+          "index": 258,
+          "time": 141.6176,
+          "subdivisions": [
+            141.6176,
+            141.8911
+          ],
+          "bar": 65,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 141.6231
+        },
+        {
+          "index": 259,
+          "time": 142.1633,
+          "subdivisions": [
+            142.1633,
+            142.4368
+          ],
+          "bar": 65,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 142.1569
+        },
+        {
+          "index": 260,
+          "time": 142.7109,
+          "subdivisions": [
+            142.7109,
+            142.9851
+          ],
+          "bar": 66,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 142.7206
+        },
+        {
+          "index": 261,
+          "time": 143.2597,
+          "subdivisions": [
+            143.2597,
+            143.5321
+          ],
+          "bar": 66,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 143.2594
+        },
+        {
+          "index": 262,
+          "time": 143.8021,
+          "subdivisions": [
+            143.8021,
+            144.072
+          ],
+          "bar": 66,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 143.8082
+        },
+        {
+          "index": 263,
+          "time": 144.3406,
+          "subdivisions": [
+            144.3406,
+            144.6119
+          ],
+          "bar": 66,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 144.332
+        },
+        {
+          "index": 264,
+          "time": 144.883,
+          "subdivisions": [
+            144.883,
+            145.1538
+          ],
+          "bar": 67,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 144.8857
+        },
+        {
+          "index": 265,
+          "time": 145.4259,
+          "subdivisions": [
+            145.4259,
+            145.6972
+          ],
+          "bar": 67,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 145.4245
+        },
+        {
+          "index": 266,
+          "time": 145.9711,
+          "subdivisions": [
+            145.9711,
+            146.2448
+          ],
+          "bar": 67,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 145.9782
+        },
+        {
+          "index": 267,
+          "time": 146.5182,
+          "subdivisions": [
+            146.5182,
+            146.7937
+          ],
+          "bar": 67,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 146.512
+        },
+        {
+          "index": 268,
+          "time": 147.0707,
+          "subdivisions": [
+            147.0707,
+            147.3497
+          ],
+          "bar": 68,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 147.0757
+        },
+        {
+          "index": 269,
+          "time": 147.6296,
+          "subdivisions": [
+            147.6296,
+            147.9088
+          ],
+          "bar": 68,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 147.6295
+        },
+        {
+          "index": 270,
+          "time": 148.1868,
+          "subdivisions": [
+            148.1868,
+            148.4625
+          ],
+          "bar": 68,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 148.1932
+        },
+        {
+          "index": 271,
+          "time": 148.7378,
+          "subdivisions": [
+            148.7378,
+            149.0118
+          ],
+          "bar": 68,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 148.737
+        },
+        {
+          "index": 272,
+          "time": 149.2852,
+          "subdivisions": [
+            149.2852,
+            149.559
+          ],
+          "bar": 69,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 149.2807
+        },
+        {
+          "index": 273,
+          "time": 149.8313,
+          "subdivisions": [
+            149.8313,
+            150.1036
+          ],
+          "bar": 69,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 149.8245
+        },
+        {
+          "index": 274,
+          "time": 150.3761,
+          "subdivisions": [
+            150.3761,
+            150.6478
+          ],
+          "bar": 69,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 150.3832
+        },
+        {
+          "index": 275,
+          "time": 150.9207,
+          "subdivisions": [
+            150.9207,
+            151.1955
+          ],
+          "bar": 69,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 150.912
+        },
+        {
+          "index": 276,
+          "time": 151.4693,
+          "subdivisions": [
+            151.4693,
+            151.7435
+          ],
+          "bar": 70,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 151.4608
+        },
+        {
+          "index": 277,
+          "time": 152.0159,
+          "subdivisions": [
+            152.0159,
+            152.2896
+          ],
+          "bar": 70,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 152.0095
+        },
+        {
+          "index": 278,
+          "time": 152.5638,
+          "subdivisions": [
+            152.5638,
+            152.8385
+          ],
+          "bar": 70,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 152.5583
+        },
+        {
+          "index": 279,
+          "time": 153.1147,
+          "subdivisions": [
+            153.1147,
+            153.3869
+          ],
+          "bar": 70,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 153.122
+        },
+        {
+          "index": 280,
+          "time": 153.6592,
+          "subdivisions": [
+            153.6592,
+            153.9299
+          ],
+          "bar": 71,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 153.6558
+        },
+        {
+          "index": 281,
+          "time": 154.2015,
+          "subdivisions": [
+            154.2015,
+            154.4762
+          ],
+          "bar": 71,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 154.1946
+        },
+        {
+          "index": 282,
+          "time": 154.7532,
+          "subdivisions": [
+            154.7532,
+            155.0312
+          ],
+          "bar": 71,
+          "beatInBar": 3
+        },
+        {
+          "index": 283,
+          "time": 155.307,
+          "subdivisions": [
+            155.307,
+            155.58
+          ],
+          "bar": 71,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 155.307
+        },
+        {
+          "index": 284,
+          "time": 155.8492,
+          "subdivisions": [
+            155.8492,
+            156.116
+          ],
+          "bar": 72,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 155.8608
+        },
+        {
+          "index": 285,
+          "time": 156.3823,
+          "subdivisions": [
+            156.3823,
+            156.6493
+          ],
+          "bar": 72,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 156.3746
+        },
+        {
+          "index": 286,
+          "time": 156.9165,
+          "subdivisions": [
+            156.9165,
+            157.1817
+          ],
+          "bar": 72,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 156.9134
+        },
+        {
+          "index": 287,
+          "time": 157.4471,
+          "subdivisions": [
+            157.4471,
+            157.7125
+          ],
+          "bar": 72,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 157.4472
+        },
+        {
+          "index": 288,
+          "time": 157.9788,
+          "subdivisions": [
+            157.9788,
+            158.249
+          ],
+          "bar": 73,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 157.971
+        },
+        {
+          "index": 289,
+          "time": 158.5188,
+          "subdivisions": [
+            158.5188,
+            158.7889
+          ],
+          "bar": 73,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 158.5147
+        },
+        {
+          "index": 290,
+          "time": 159.0588,
+          "subdivisions": [
+            159.0588,
+            159.3279
+          ],
+          "bar": 73,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 159.0535
+        },
+        {
+          "index": 291,
+          "time": 159.5973,
+          "subdivisions": [
+            159.5973,
+            159.8667
+          ],
+          "bar": 73,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 159.5973
+        },
+        {
+          "index": 292,
+          "time": 160.1361,
+          "subdivisions": [
+            160.1361,
+            160.4054
+          ],
+          "bar": 74,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 160.1361
+        },
+        {
+          "index": 293,
+          "time": 160.6748,
+          "subdivisions": [
+            160.6748,
+            160.9442
+          ],
+          "bar": 74,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 160.6649
+        },
+        {
+          "index": 294,
+          "time": 161.2136,
+          "subdivisions": [
+            161.2136,
+            161.483
+          ],
+          "bar": 74,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 161.2186
+        },
+        {
+          "index": 295,
+          "time": 161.7524,
+          "subdivisions": [
+            161.7524,
+            162.0214
+          ],
+          "bar": 74,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 161.7524
+        },
+        {
+          "index": 296,
+          "time": 162.291,
+          "subdivisions": [
+            162.291,
+            162.5611
+          ],
+          "bar": 75,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 162.2912
+        },
+        {
+          "index": 297,
+          "time": 162.8313,
+          "subdivisions": [
+            162.8313,
+            163.1029
+          ],
+          "bar": 75,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 162.82
+        },
+        {
+          "index": 298,
+          "time": 163.3735,
+          "subdivisions": [
+            163.3735,
+            163.6433
+          ],
+          "bar": 75,
+          "beatInBar": 3
+        },
+        {
+          "index": 299,
+          "time": 163.9123,
+          "subdivisions": [
+            163.9123,
+            164.1801
+          ],
+          "bar": 75,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 163.9125
+        },
+        {
+          "index": 300,
+          "time": 164.4472,
+          "subdivisions": [
+            164.4472,
+            164.7166
+          ],
+          "bar": 76,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 164.4512
+        },
+        {
+          "index": 301,
+          "time": 164.9865,
+          "subdivisions": [
+            164.9865,
+            165.2586
+          ],
+          "bar": 76,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 164.98
+        },
+        {
+          "index": 302,
+          "time": 165.5323,
+          "subdivisions": [
+            165.5323,
+            165.8047
+          ],
+          "bar": 76,
+          "beatInBar": 3
+        },
+        {
+          "index": 303,
+          "time": 166.078,
+          "subdivisions": [
+            166.078,
+            166.3504
+          ],
+          "bar": 76,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 166.0726
+        },
+        {
+          "index": 304,
+          "time": 166.6209,
+          "subdivisions": [
+            166.6209,
+            166.8912
+          ],
+          "bar": 77,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 166.6263
+        },
+        {
+          "index": 305,
+          "time": 167.1604,
+          "subdivisions": [
+            167.1604,
+            167.4295
+          ],
+          "bar": 77,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 167.1601
+        },
+        {
+          "index": 306,
+          "time": 167.6989,
+          "subdivisions": [
+            167.6989,
+            167.9679
+          ],
+          "bar": 77,
+          "beatInBar": 3
+        },
+        {
+          "index": 307,
+          "time": 168.2375,
+          "subdivisions": [
+            168.2375,
+            168.5075
+          ],
+          "bar": 77,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 168.2426
+        },
+        {
+          "index": 308,
+          "time": 168.7775,
+          "subdivisions": [
+            168.7775,
+            169.0493
+          ],
+          "bar": 78,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 168.7714
+        },
+        {
+          "index": 309,
+          "time": 169.3198,
+          "subdivisions": [
+            169.3198,
+            169.5906
+          ],
+          "bar": 78,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 169.3152
+        },
+        {
+          "index": 310,
+          "time": 169.863,
+          "subdivisions": [
+            169.863,
+            170.1346
+          ],
+          "bar": 78,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 169.8689
+        },
+        {
+          "index": 311,
+          "time": 170.408,
+          "subdivisions": [
+            170.408,
+            170.6818
+          ],
+          "bar": 78,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 170.4127
+        },
+        {
+          "index": 312,
+          "time": 170.9552,
+          "subdivisions": [
+            170.9552,
+            171.2272
+          ],
+          "bar": 79,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 170.9664
+        },
+        {
+          "index": 313,
+          "time": 171.4993,
+          "subdivisions": [
+            171.4993,
+            171.7694
+          ],
+          "bar": 79,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 171.5052
+        },
+        {
+          "index": 314,
+          "time": 172.0388,
+          "subdivisions": [
+            172.0388,
+            172.3083
+          ],
+          "bar": 79,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 172.034
+        },
+        {
+          "index": 315,
+          "time": 172.5778,
+          "subdivisions": [
+            172.5778,
+            172.849
+          ],
+          "bar": 79,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 172.5828
+        },
+        {
+          "index": 316,
+          "time": 173.1221,
+          "subdivisions": [
+            173.1221,
+            173.3954
+          ],
+          "bar": 80,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 173.1265
+        },
+        {
+          "index": 317,
+          "time": 173.6685,
+          "subdivisions": [
+            173.6685,
+            173.9393
+          ],
+          "bar": 80,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 173.6653
+        },
+        {
+          "index": 318,
+          "time": 174.2094,
+          "subdivisions": [
+            174.2094,
+            174.4793
+          ],
+          "bar": 80,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 174.2141
+        },
+        {
+          "index": 319,
+          "time": 174.7492,
+          "subdivisions": [
+            174.7492,
+            175.0208
+          ],
+          "bar": 80,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 174.7429
+        },
+        {
+          "index": 320,
+          "time": 175.2911,
+          "subdivisions": [
+            175.2911,
+            175.5611
+          ],
+          "bar": 81,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 175.2916
+        },
+        {
+          "index": 321,
+          "time": 175.8311,
+          "subdivisions": [
+            175.8311,
+            176.1002
+          ],
+          "bar": 81,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 175.8254
+        },
+        {
+          "index": 322,
+          "time": 176.3684,
+          "subdivisions": [
+            176.3684,
+            176.6362
+          ],
+          "bar": 81,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 176.3642
+        },
+        {
+          "index": 323,
+          "time": 176.9034,
+          "subdivisions": [
+            176.9034,
+            177.1708
+          ],
+          "bar": 81,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 176.898
+        },
+        {
+          "index": 324,
+          "time": 177.4417,
+          "subdivisions": [
+            177.4417,
+            177.7138
+          ],
+          "bar": 82,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 177.4367
+        },
+        {
+          "index": 325,
+          "time": 177.9859,
+          "subdivisions": [
+            177.9859,
+            178.2603
+          ],
+          "bar": 82,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 177.9805
+        },
+        {
+          "index": 326,
+          "time": 178.5343,
+          "subdivisions": [
+            178.5343,
+            178.8099
+          ],
+          "bar": 82,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 178.5342
+        },
+        {
+          "index": 327,
+          "time": 179.0876,
+          "subdivisions": [
+            179.0876,
+            179.3632
+          ],
+          "bar": 82,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 179.083
+        },
+        {
+          "index": 328,
+          "time": 179.639,
+          "subdivisions": [
+            179.639,
+            179.9105
+          ],
+          "bar": 83,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 179.6467
+        },
+        {
+          "index": 329,
+          "time": 180.181,
+          "subdivisions": [
+            180.181,
+            180.4514
+          ],
+          "bar": 83,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 180.1805
+        },
+        {
+          "index": 330,
+          "time": 180.7208,
+          "subdivisions": [
+            180.7208,
+            180.9914
+          ],
+          "bar": 83,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 180.7143
+        },
+        {
+          "index": 331,
+          "time": 181.2607,
+          "subdivisions": [
+            181.2607,
+            181.529
+          ],
+          "bar": 83,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 181.258
+        },
+        {
+          "index": 332,
+          "time": 181.7988,
+          "subdivisions": [
+            181.7988,
+            182.0714
+          ],
+          "bar": 84,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 181.7918
+        },
+        {
+          "index": 333,
+          "time": 182.3454,
+          "subdivisions": [
+            182.3454,
+            182.6208
+          ],
+          "bar": 84,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 182.3556
+        },
+        {
+          "index": 334,
+          "time": 182.897,
+          "subdivisions": [
+            182.897,
+            183.1695
+          ],
+          "bar": 84,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 182.9043
+        },
+        {
+          "index": 335,
+          "time": 183.4426,
+          "subdivisions": [
+            183.4426,
+            183.7131
+          ],
+          "bar": 84,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 183.4481
+        },
+        {
+          "index": 336,
+          "time": 183.9816,
+          "subdivisions": [
+            183.9816,
+            184.2497
+          ],
+          "bar": 85,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 183.9819
+        },
+        {
+          "index": 337,
+          "time": 184.516,
+          "subdivisions": [
+            184.516,
+            184.7824
+          ],
+          "bar": 85,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 184.5107
+        },
+        {
+          "index": 338,
+          "time": 185.0498,
+          "subdivisions": [
+            185.0498,
+            185.3169
+          ],
+          "bar": 85,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 185.0494
+        },
+        {
+          "index": 339,
+          "time": 185.5825,
+          "subdivisions": [
+            185.5825,
+            185.848
+          ],
+          "bar": 85,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 185.5782
+        },
+        {
+          "index": 340,
+          "time": 186.1132,
+          "subdivisions": [
+            186.1132,
+            186.3783
+          ],
+          "bar": 86,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 186.117
+        },
+        {
+          "index": 341,
+          "time": 186.644,
+          "subdivisions": [
+            186.644,
+            186.9078
+          ],
+          "bar": 86,
+          "beatInBar": 2,
+          "nearbyAttackSeconds": 186.6508
+        },
+        {
+          "index": 342,
+          "time": 187.1694,
+          "subdivisions": [
+            187.1694,
+            187.4308
+          ],
+          "bar": 86,
+          "beatInBar": 3,
+          "nearbyAttackSeconds": 187.1596
+        },
+        {
+          "index": 343,
+          "time": 187.6942,
+          "subdivisions": [
+            187.6942,
+            187.9593
+          ],
+          "bar": 86,
+          "beatInBar": 4,
+          "nearbyAttackSeconds": 187.6884
+        },
+        {
+          "index": 344,
+          "time": 188.2265,
+          "subdivisions": [
+            188.2265
+          ],
+          "bar": 87,
+          "beatInBar": 1,
+          "nearbyAttackSeconds": 188.2222
+        }
+      ]
+    }
+  ],
+  "freeTiming": [
+    {
+      "startSeconds": 188.4,
+      "endSeconds": 200.039932,
+      "label": "Fade and upload tail",
+      "attacks": [
+        {
+          "time": 189.863,
+          "cue": "Quiet tail accent"
+        },
+        {
+          "time": 190.233,
+          "cue": "Final measurable accent candidate"
+        }
+      ]
+    }
+  ]
+}

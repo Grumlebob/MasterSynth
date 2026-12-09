@@ -1,0 +1,3457 @@
+{
+  "status": "Prepared for future Master charts",
+  "timebase": "Seconds from each untrimmed prepared Ogg. Landmarks are audition points from waveform changes or upload captions.",
+  "audioFormat": "Ogg Vorbis, 44.1 kHz stereo",
+  "waveformVerification": "Full FFmpeg decode. Three two-second waveform comparisons with each requested upload, sampled at 12 kHz before and after Ogg encoding.",
+  "gridVerification": "Eleven provisional constant-tempo grids. Four more recordings have variable timing guides with absolute beat and subdivision times, hand-picked phase anchors and free-time cues. The audition player can click either grid. Listen to uncertain passages and check bar numbering before authoring.",
+  "coverPreparation": "300 × 300 PNG from each requested upload’s thumbnail. Annie’s Song uses a fit that keeps its title legible.",
+  "nextMappingPass": "Audition the timing guide or grid near the opening, middle, and end. For fixed-tempo tracks, add the row to timing.json tracks once the Master timeline is ready. Run song_analysis.py with the timeline’s exact BPM and anchor. For variable recordings, use absolute Ogg timestamps from the timing guides when placing or converting notes. The current generator uses a fixed four-beat tick grid.",
+  "tracks": [
+    {
+      "videoId": "kc7WnIPIMsw",
+      "source": "https://www.youtube.com/watch?v=kc7WnIPIMsw",
+      "uploadTitle": "Charli XCX - Move Me (Gravagerz REMIX)",
+      "uploadedBy": "Gravagerz",
+      "artist": "Charli XCX",
+      "title": "Move Me (Gravagerz Remix)",
+      "audio": "audio/kc7WnIPIMsw.ogg",
+      "cover": "covers/kc7WnIPIMsw.png",
+      "coverSource": "https://i.ytimg.com/vi/kc7WnIPIMsw/maxresdefault.jpg",
+      "output": "Songs/Charli XCX - Move Me (Gravagerz Remix) (Master).synth",
+      "durationSeconds": 127.175714,
+      "sourceDurationSeconds": 127.175714,
+      "sourceStartCutSeconds": 0,
+      "sha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
+      "coverSha256": "1bbd595c51b07a019bd777058d005cc19aa9569089ba7ba6d6bb3ec021cf9b53",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 13.989,
+          "correlation": 0.99962,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 66.131,
+          "correlation": 0.999425,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 110.643,
+          "correlation": 0.999634,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 145,
+      "beatAnchorSeconds": 1.89,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 24.56,
+          "endSeconds": 40.56,
+          "matches": 27,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 5.9
+        },
+        {
+          "startSeconds": 62.0,
+          "endSeconds": 78.0,
+          "matches": 37,
+          "medianOffsetMs": 1.3,
+          "iqrMs": 4.0
+        },
+        {
+          "startSeconds": 99.44,
+          "endSeconds": 115.44,
+          "matches": 38,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 3.3
+        }
+      ],
+      "gridNotes": "The main bass groove holds this phase. The short lead-in and final decay have fewer comparable attacks.",
+      "mappingFocus": "Start the hard opening on the first strong kick at 1.891 s. Carry the pair through a full-size side-to-side figure in the first phrase and use the quicker accents for staggered hand changes. Compare the bass re-entry near 0:57 with the return near 1:37.",
+      "analysis": {
+        "beats": "analysis/kc7WnIPIMsw-beats.json",
+        "bars": "analysis/kc7WnIPIMsw-bars.txt",
+        "peaks": "analysis/kc7WnIPIMsw-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.08,
+          "cue": "Opening pickup"
+        },
+        {
+          "seconds": 1.891,
+          "cue": "First strong low attack"
+        },
+        {
+          "seconds": 25.4,
+          "cue": "Low-end thins"
+        },
+        {
+          "seconds": 53.2,
+          "cue": "Break"
+        },
+        {
+          "seconds": 57.3,
+          "cue": "Bass re-entry"
+        },
+        {
+          "seconds": 81.3,
+          "cue": "Top percussion thins"
+        },
+        {
+          "seconds": 97,
+          "cue": "Later bass lift"
+        },
+        {
+          "seconds": 121.3,
+          "cue": "Outro release"
+        }
+      ],
+      "standoutPeakTimes": [
+        1.891,
+        28.371,
+        61.889,
+        68.095,
+        71.822,
+        75.543,
+        78.856,
+        101.614,
+        107.82,
+        112.375,
+        116.51
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Main bass phrase",
+          "note": "Use the same traveling rhythm on the later pass and vary its exit.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 60.88,
+              "endSeconds": 64.88
+            },
+            {
+              "label": "Later",
+              "startSeconds": 100.6,
+              "endSeconds": 104.6
+            }
+          ],
+          "recordingSimilarity": 0.986
+        },
+        {
+          "label": "Early groove",
+          "note": "Compare the early instrumental motion with the fuller pass.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 2.0,
+              "endSeconds": 10.0
+            },
+            {
+              "label": "Later",
+              "startSeconds": 15.24,
+              "endSeconds": 23.24
+            }
+          ],
+          "recordingSimilarity": 0.732
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening hook into first kick",
+          "startSeconds": 0,
+          "endSeconds": 5,
+          "candidateTimes": [
+            1.891
+          ],
+          "evidence": "The upload captions identify the title vocal during the opening. The low hit is a measured standout.",
+          "movement": "Use the vocal as a pickup and land a wide paired sweep on the kick. Catch the following accents on the other side."
+        },
+        {
+          "label": "Repeated title cadence",
+          "startSeconds": 5.8,
+          "endSeconds": 15.2,
+          "candidateTimes": [
+            6.68,
+            13.28
+          ],
+          "evidence": "Automatic captions locate the two calls. Check their actual attacks in the Ogg.",
+          "movement": "Keep the same short switch in hand height on the repeated vocal rhythm."
+        },
+        {
+          "label": "Bass return after the break",
+          "startSeconds": 52,
+          "endSeconds": 64,
+          "candidateTimes": [
+            57.3,
+            61.889
+          ],
+          "evidence": "The low envelope rises around 57.3 s. The later transient is a standout peak.",
+          "movement": "Fold low in the break, open into a fast pendulum on the return, and lift into the exposed hit."
+        },
+        {
+          "label": "Main bass phrase returns",
+          "startSeconds": 97.5,
+          "endSeconds": 105,
+          "candidateTimes": [
+            100.6,
+            101.614
+          ],
+          "evidence": "Pitch and transient matching place the earlier comparable phrase at 60.88 s.",
+          "movement": "Keep the step and send the opposite hand through the upper crossing on the return."
+        }
+      ]
+    },
+    {
+      "videoId": "JntPGNh-6kI",
+      "source": "https://www.youtube.com/watch?v=JntPGNh-6kI",
+      "uploadTitle": "Your Lips Are My Cigarette",
+      "uploadedBy": "cursedcry - Topic",
+      "artist": "cursedcry",
+      "title": "Your Lips Are My Cigarette",
+      "audio": "audio/JntPGNh-6kI.ogg",
+      "cover": "covers/JntPGNh-6kI.png",
+      "coverSource": "https://i.ytimg.com/vi/JntPGNh-6kI/maxresdefault.jpg",
+      "output": "Songs/cursedcry - Your Lips Are My Cigarette (Master).synth",
+      "durationSeconds": 100.96,
+      "sourceDurationSeconds": 100.96,
+      "sourceStartCutSeconds": 0,
+      "sha256": "c8f650ec78ae76d413272538b8296e974ea7cff5f8df7f21f2ee052924b853d0",
+      "coverSha256": "79c7a0b05612b10b77d8d37b6e0d4c8bf04396f575ba0847674346952c887f5c",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 11.106,
+          "correlation": 0.998456,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 52.499,
+          "correlation": 0.998421,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 87.835,
+          "correlation": 0.998227,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": null,
+      "beatAnchorSeconds": null,
+      "beatsPerBar": 4,
+      "gridStatus": "variable timing guide",
+      "localTempoEstimate": 87.8,
+      "phaseCheckBand": "voice",
+      "tempoWindows": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 15,
+          "estimatedBpm": 172.715,
+          "beatPhaseSeconds": 0.0833,
+          "strength": 0.852
+        },
+        {
+          "startSeconds": 12,
+          "endSeconds": 27,
+          "estimatedBpm": 173.88,
+          "beatPhaseSeconds": 0.1675,
+          "strength": 0.632
+        },
+        {
+          "startSeconds": 24,
+          "endSeconds": 39,
+          "estimatedBpm": 174.33,
+          "beatPhaseSeconds": 0.2407,
+          "strength": 0.837
+        },
+        {
+          "startSeconds": 36,
+          "endSeconds": 51,
+          "estimatedBpm": 175.29,
+          "beatPhaseSeconds": 0.0993,
+          "strength": 0.765
+        },
+        {
+          "startSeconds": 48,
+          "endSeconds": 63,
+          "estimatedBpm": 175.9,
+          "beatPhaseSeconds": 0.2571,
+          "strength": 0.611
+        },
+        {
+          "startSeconds": 60,
+          "endSeconds": 75,
+          "estimatedBpm": 176.66,
+          "beatPhaseSeconds": 0.1953,
+          "strength": 0.75
+        },
+        {
+          "startSeconds": 72,
+          "endSeconds": 87,
+          "estimatedBpm": 178.1,
+          "beatPhaseSeconds": 0.1196,
+          "strength": 0.908
+        },
+        {
+          "startSeconds": 84,
+          "endSeconds": 99,
+          "estimatedBpm": 179.3,
+          "beatPhaseSeconds": 0.0022,
+          "strength": 0.668
+        }
+      ],
+      "gridNotes": "The timing map follows the acceleration in a four-beat, half-time count. Use its recorded subdivisions for the quicker drum replies. The first low groove reinforces that count near 2.873 s.",
+      "mappingFocus": "Follow the opening tonal attacks with staggered high and low contacts from the first count near 0.065 s. Bring in a traveling crossover on the first bass entrance at 2.873 s. Use the same shape when the groove returns and re-time the hand changes for the faster ending.",
+      "analysis": {
+        "onsets": "analysis/JntPGNh-6kI-onsets.csv",
+        "peaks": "analysis/JntPGNh-6kI-peaks.json",
+        "timing": "analysis/JntPGNh-6kI-timing.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 3.6,
+          "cue": "Low layer comes forward"
+        },
+        {
+          "seconds": 10.5,
+          "cue": "Percussion brightens"
+        },
+        {
+          "seconds": 22.2,
+          "cue": "Upper percussion thins"
+        },
+        {
+          "seconds": 33.2,
+          "cue": "Lower-energy break"
+        },
+        {
+          "seconds": 43,
+          "cue": "Bright percussion returns"
+        },
+        {
+          "seconds": 66.4,
+          "cue": "Second break"
+        },
+        {
+          "seconds": 86.4,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 95.9,
+          "cue": "Final release"
+        }
+      ],
+      "standoutPeakTimes": [
+        2.873,
+        7.039,
+        25.013,
+        30.526,
+        36.038,
+        41.521,
+        67.447,
+        79.634,
+        85.012
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Accelerating return",
+          "note": "Compare how much faster the pulse moves in the return before copying any timings.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 4.2,
+              "endSeconds": 8.2
+            },
+            {
+              "label": "Later",
+              "startSeconds": 26.32,
+              "endSeconds": 30.32
+            }
+          ],
+          "recordingSimilarity": 0.806
+        },
+        {
+          "label": "Percussion return",
+          "note": "The repeated texture fits a shared move. Re-time the motion to each excerpt.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 43.04,
+              "endSeconds": 47.04
+            },
+            {
+              "label": "Later",
+              "startSeconds": 86.44,
+              "endSeconds": 90.44
+            }
+          ],
+          "recordingSimilarity": 0.794
+        }
+      ],
+      "timingReview": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 12,
+          "label": "Opening and first bass entrance"
+        },
+        {
+          "startSeconds": 42,
+          "endSeconds": 57,
+          "label": "Middle groove and softer layer"
+        },
+        {
+          "startSeconds": 76,
+          "endSeconds": 92,
+          "label": "Faster return"
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening tonal attacks and first bass hit",
+          "startSeconds": 0,
+          "endSeconds": 7.8,
+          "candidateTimes": [
+            0.065,
+            2.873,
+            7.039
+          ],
+          "evidence": "The variable grid starts on the opening attack. Both low hits are selected peaks.",
+          "movement": "Use quick high-low contacts from the first tonal figure and let the first bass hit start a traveling crossover."
+        },
+        {
+          "label": "Title vocal in the first break",
+          "startSeconds": 30,
+          "endSeconds": 36.8,
+          "candidateTimes": [
+            30.526,
+            31.47,
+            36.038
+          ],
+          "evidence": "The synced lyric reference places the title near 31.47 s. Adjacent standout attacks are measured on the Ogg.",
+          "movement": "Give the title a short curl with a held ending, then open out on the louder reply."
+        },
+        {
+          "label": "Three short vocal sounds",
+          "startSeconds": 51.6,
+          "endSeconds": 56,
+          "candidateTimes": [],
+          "evidence": "The synced lyric reference marks the short vocal group near 52.65 s. Confirm the number and spacing of audible accents.",
+          "movement": "Try three quick contacts that climb in height, with the player’s weight already on the landing side."
+        },
+        {
+          "label": "Faster title return",
+          "startSeconds": 74,
+          "endSeconds": 81,
+          "candidateTimes": [
+            75.22,
+            79.634
+          ],
+          "evidence": "The lyric reference locates the return near 75.22 s. The beat guide measures a faster local pulse.",
+          "movement": "Repeat the early curl with the other lead and set each accent against the later timing guide."
+        }
+      ]
+    },
+    {
+      "videoId": "r2QlrxIkwjw",
+      "source": "https://www.youtube.com/watch?v=r2QlrxIkwjw",
+      "uploadTitle": "Freestylo HD",
+      "uploadedBy": "WTFKazakhstan",
+      "artist": "Ernar Kaldynov",
+      "title": "Freestylo",
+      "audio": "audio/r2QlrxIkwjw.ogg",
+      "cover": "covers/r2QlrxIkwjw.png",
+      "coverSource": "https://i.ytimg.com/vi/r2QlrxIkwjw/sddefault.jpg",
+      "output": "Songs/Ernar Kaldynov - Freestylo (Master).synth",
+      "durationSeconds": 54.009637,
+      "sourceDurationSeconds": 54.009637,
+      "sourceStartCutSeconds": 0,
+      "sha256": "08cd0758ec543827ecf8a6e025d40931440c88cf3d73c2c2c201f62f5e1c380d",
+      "coverSha256": "90253c6b776b32883e660981e6b47ffde2429327178c8ef7e0d77743e5198519",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 5.941,
+          "correlation": 0.999594,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 28.085,
+          "correlation": 0.999021,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 46.988,
+          "correlation": 0.998954,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "recordingNotes": "54-second SuperStar KZ performance of Bomfunk MC’s Freestyler. Performer credit follows the upload description.",
+      "bpm": null,
+      "beatAnchorSeconds": null,
+      "beatsPerBar": null,
+      "gridStatus": "variable timing guide",
+      "localTempoEstimate": 138.4,
+      "phaseCheckBand": "bass",
+      "tempoWindows": [
+        {
+          "startSeconds": 24,
+          "endSeconds": 39,
+          "estimatedBpm": 139.245,
+          "beatPhaseSeconds": 0.3244,
+          "strength": 0.494
+        },
+        {
+          "startSeconds": 36,
+          "endSeconds": 51,
+          "estimatedBpm": 137.62,
+          "beatPhaseSeconds": 0.298,
+          "strength": 0.485
+        }
+      ],
+      "gridNotes": "Use the slower strum pulse from 0.547 to 8.702 s and the faster groove from 24.885 to 53.581 s. Map the middle as individual attacks and changes of phrasing.",
+      "mappingFocus": "Use the opening strums from about 0.55 s for wide alternating reaches and faster replies on clear intermediate plucks. Follow the individual live accents through the middle. Bring the opening gesture back at the faster groove near 24.888 s with a tighter return path.",
+      "analysis": {
+        "onsets": "analysis/r2QlrxIkwjw-onsets.csv",
+        "peaks": "analysis/r2QlrxIkwjw-peaks.json",
+        "timing": "analysis/r2QlrxIkwjw-timing.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.56,
+          "cue": "Early attack"
+        },
+        {
+          "seconds": 9,
+          "cue": "Bright percussion enters"
+        },
+        {
+          "seconds": 23.1,
+          "cue": "Energy drops"
+        },
+        {
+          "seconds": 32.4,
+          "cue": "Percussion returns"
+        },
+        {
+          "seconds": 44.5,
+          "cue": "Upper layer thins"
+        }
+      ],
+      "standoutPeakTimes": [
+        1.806,
+        6.79,
+        24.888,
+        32.666,
+        50.256
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Two live entries",
+          "note": "Compare the energy and clear player-facing accents. The performance changes tempo and phrasing.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 9,
+              "endSeconds": 14
+            },
+            {
+              "label": "Later",
+              "startSeconds": 32.4,
+              "endSeconds": 37.4
+            }
+          ]
+        }
+      ],
+      "timingReview": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 9,
+          "label": "Opening strums"
+        },
+        {
+          "startSeconds": 8.7022,
+          "endSeconds": 24.8851,
+          "label": "Free-time middle"
+        },
+        {
+          "startSeconds": 24.3,
+          "endSeconds": 36,
+          "label": "Faster groove enters"
+        },
+        {
+          "startSeconds": 43,
+          "endSeconds": 54,
+          "label": "Closing slowdown"
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening dombra strums",
+          "startSeconds": 0.3,
+          "endSeconds": 8.9,
+          "candidateTimes": [
+            0.554,
+            1.806,
+            6.79
+          ],
+          "evidence": "The opening low attacks established the slower timing segment. The upload shows the instrumental performance.",
+          "movement": "Start wide on the early strums and use fast in-between answers only where the plucks support them."
+        },
+        {
+          "label": "Loose live accents",
+          "startSeconds": 8.8,
+          "endSeconds": 24.7,
+          "candidateTimes": [
+            9.024,
+            12.063,
+            17.281,
+            22.414,
+            24.365
+          ],
+          "evidence": "The timing guide marks these waveform attacks through the freer middle.",
+          "movement": "Let the call pull the hands to one side and answer on the other. Fit each accent in elapsed time."
+        },
+        {
+          "label": "Fast groove entry and percussion lift",
+          "startSeconds": 24.2,
+          "endSeconds": 34.2,
+          "candidateTimes": [
+            24.888,
+            32.666
+          ],
+          "evidence": "Both are selected peaks. The faster strumming phase begins just before the first.",
+          "movement": "Return to the opening gesture at the faster rate and hit the later lift with a different height."
+        },
+        {
+          "label": "Closing strum accent",
+          "startSeconds": 47.5,
+          "endSeconds": 54,
+          "candidateTimes": [
+            50.256
+          ],
+          "evidence": "Waveform peak in the slowing late groove.",
+          "movement": "Open into one last visible weight shift, then use measured strums to close the phrase."
+        }
+      ]
+    },
+    {
+      "videoId": "bv-behb83H8",
+      "source": "https://www.youtube.com/watch?v=bv-behb83H8",
+      "uploadTitle": "[LYRICS] Stonebank - Be Alright (ft. EMEL)",
+      "uploadedBy": "MonsterLyrics",
+      "artist": "Stonebank feat. EMEL",
+      "title": "Be Alright",
+      "audio": "audio/bv-behb83H8.ogg",
+      "cover": "covers/bv-behb83H8.png",
+      "coverSource": "https://i.ytimg.com/vi/bv-behb83H8/maxresdefault.jpg",
+      "output": "Songs/Stonebank feat. EMEL - Be Alright (Master).synth",
+      "durationSeconds": 299.37068,
+      "sourceDurationSeconds": 299.37068,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2c1aaa03ec5bfa974f17aa50ec0cb8602b990adf7076e5c97418efffa8cbfe02",
+      "coverSha256": "865223967e125a3df95f5b762324fb47548abe1fcf37e2f11b039afed3d16bdf",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 32.931,
+          "correlation": 0.999366,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 155.673,
+          "correlation": 0.999008,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 260.452,
+          "correlation": 0.999298,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 170,
+      "beatAnchorSeconds": 0.05,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 1,
+          "endSeconds": 17,
+          "matches": 46,
+          "medianOffsetMs": 0.1,
+          "iqrMs": 2.5
+        },
+        {
+          "startSeconds": 126,
+          "endSeconds": 142,
+          "matches": 45,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 2.6
+        },
+        {
+          "startSeconds": 245,
+          "endSeconds": 261,
+          "matches": 45,
+          "medianOffsetMs": 3.3,
+          "iqrMs": 2.6
+        }
+      ],
+      "gridNotes": "170 BPM across instrumental and drop sections. The quieter vocal passages have few comparable transients. The lyric video’s captions provide approximate vocal entrances.",
+      "mappingFocus": "Build one reusable hook gesture, then broaden the drop with larger rails. Let the vocal breaks recover.",
+      "analysis": {
+        "beats": "analysis/bv-behb83H8-beats.json",
+        "bars": "analysis/bv-behb83H8-bars.txt",
+        "peaks": "analysis/bv-behb83H8-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.05,
+          "cue": "Opening rhythmic layer"
+        },
+        {
+          "seconds": 23.2,
+          "cue": "First verse caption"
+        },
+        {
+          "seconds": 45.5,
+          "cue": "First refrain caption"
+        },
+        {
+          "seconds": 78.8,
+          "cue": "Repeated lead-in vocal"
+        },
+        {
+          "seconds": 89.9,
+          "cue": "First large low-end entry"
+        },
+        {
+          "seconds": 113.5,
+          "cue": "Refrain returns"
+        },
+        {
+          "seconds": 135.2,
+          "cue": "Second low-end entry"
+        },
+        {
+          "seconds": 152.9,
+          "cue": "Brief release"
+        },
+        {
+          "seconds": 157.5,
+          "cue": "Hard re-entry"
+        },
+        {
+          "seconds": 181.3,
+          "cue": "Verse returns"
+        },
+        {
+          "seconds": 203.6,
+          "cue": "Final refrain build"
+        },
+        {
+          "seconds": 225.4,
+          "cue": "Late low-end entry"
+        },
+        {
+          "seconds": 294.1,
+          "cue": "Musical tail"
+        }
+      ],
+      "standoutPeakTimes": [
+        0.758,
+        3.936,
+        7.114,
+        10.995,
+        16.642,
+        19.815,
+        45.227,
+        67.816,
+        90.41,
+        112.998,
+        124.293,
+        129.585,
+        135.587,
+        158.171,
+        203.348,
+        214.642,
+        225.941,
+        248.879,
+        255.235,
+        259.824,
+        271.114,
+        274.646,
+        278.527,
+        282.408,
+        285.94
+      ],
+      "phraseComparisons": [
+        {
+          "label": "First and final drops",
+          "note": "Carry the drop gesture across both appearances. The excerpt starts during the setup.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 89.32,
+              "endSeconds": 97.32
+            },
+            {
+              "label": "Later",
+              "startSeconds": 224.84,
+              "endSeconds": 232.84
+            }
+          ],
+          "recordingSimilarity": 0.968
+        },
+        {
+          "label": "Verse return",
+          "note": "Listen to the repeated vocal phrase for a held ending and a deliberate release.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 27.88,
+              "endSeconds": 35.88
+            },
+            {
+              "label": "Later",
+              "startSeconds": 186.0,
+              "endSeconds": 194.0
+            }
+          ],
+          "recordingSimilarity": 0.965
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "First refrain opens",
+          "startSeconds": 44,
+          "endSeconds": 56,
+          "candidateTimes": [
+            45.227,
+            54.5
+          ],
+          "evidence": "The loud first attack is measured. The caption identifies the held refrain ending.",
+          "movement": "Follow the first sung lift with a rising hand path and settle the held phrase on a curved rail."
+        },
+        {
+          "label": "Chopped refrain into first drop",
+          "startSeconds": 77.8,
+          "endSeconds": 93,
+          "candidateTimes": [
+            80.433,
+            83.2,
+            85.967,
+            88.733,
+            90.41
+          ],
+          "evidence": "The four cutoffs are caption anchors for the truncated vocal. The drop is a measured low hit.",
+          "movement": "Repeat a small catch and cut gesture on the stutters, narrow the setup, and land the biggest side step on the full drop."
+        },
+        {
+          "label": "Mid-song drop and hard re-entry",
+          "startSeconds": 133,
+          "endSeconds": 161,
+          "candidateTimes": [
+            135.587,
+            158.171
+          ],
+          "evidence": "Both hits are selected peaks. The level dip between them is audible in the measured envelope.",
+          "movement": "Carry the drop step into the middle, make the pocket before the re-entry spacious, and swap the rail lead."
+        },
+        {
+          "label": "Final refrain and drop",
+          "startSeconds": 202,
+          "endSeconds": 229,
+          "candidateTimes": [
+            203.348,
+            214.642,
+            225.941
+          ],
+          "evidence": "The matched later drop has the same rhythmic material as the first, with separate measured buildup peaks.",
+          "movement": "Keep the alternating catches and familiar landing. Change the exit into a high rotation and leave room for the rest of the drop."
+        }
+      ]
+    },
+    {
+      "videoId": "0HsybYhItKI",
+      "source": "https://www.youtube.com/watch?v=0HsybYhItKI",
+      "uploadTitle": "russian Virus - PROSTO RADOM IDI",
+      "uploadedBy": "lafresoons23",
+      "artist": "Вирус",
+      "title": "Просто рядом иди",
+      "audio": "audio/0HsybYhItKI.ogg",
+      "cover": "covers/0HsybYhItKI.png",
+      "coverSource": "https://i.ytimg.com/vi/0HsybYhItKI/mqdefault.jpg",
+      "output": "Songs/Вирус - Просто рядом иди (Master).synth",
+      "durationSeconds": 210.047732,
+      "sourceDurationSeconds": 210.047732,
+      "sourceStartCutSeconds": 0,
+      "sha256": "22f92ef14c597c69b83db7cce38ced3a2726b2b2de65061c2947836c5c60dc0a",
+      "coverSha256": "0746aa2e75227f47cc98343f928f90b6c166792369227d7b2b30e7bce6946abd",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 23.105,
+          "correlation": 0.999189,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 109.225,
+          "correlation": 0.998713,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 182.742,
+          "correlation": 0.998887,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "metadataSources": [
+        "https://www.youtube.com/watch?v=lxjZytv3xrE"
+      ],
+      "bpm": 140.09,
+      "beatAnchorSeconds": 14.274,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 43.49,
+          "endSeconds": 59.49,
+          "matches": 37,
+          "medianOffsetMs": 0.5,
+          "iqrMs": 3.9
+        },
+        {
+          "startSeconds": 105.5,
+          "endSeconds": 121.5,
+          "matches": 38,
+          "medianOffsetMs": -0.1,
+          "iqrMs": 4.4
+        },
+        {
+          "startSeconds": 167.51,
+          "endSeconds": 183.51,
+          "matches": 26,
+          "medianOffsetMs": 2.0,
+          "iqrMs": 5.7
+        }
+      ],
+      "gridNotes": "The bass and clap support a 140.09 BPM grid in the main dance sections. Audition the very quiet and less regular lead-in before choosing the chart entrance.",
+      "mappingFocus": "Develop a compact side step over the main groove. Use the break near 2:05 to reset before the stronger return.",
+      "analysis": {
+        "beats": "analysis/0HsybYhItKI-beats.json",
+        "bars": "analysis/0HsybYhItKI-bars.txt",
+        "peaks": "analysis/0HsybYhItKI-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.125,
+          "cue": "Opening pickup"
+        },
+        {
+          "seconds": 14.4,
+          "cue": "First strong lift after quiet intro"
+        },
+        {
+          "seconds": 41.5,
+          "cue": "Low percussion changes"
+        },
+        {
+          "seconds": 56.3,
+          "cue": "Upper percussion recedes"
+        },
+        {
+          "seconds": 69.2,
+          "cue": "Groove fills out"
+        },
+        {
+          "seconds": 124.9,
+          "cue": "Break"
+        },
+        {
+          "seconds": 130.6,
+          "cue": "Early return"
+        },
+        {
+          "seconds": 137.8,
+          "cue": "Fuller return"
+        },
+        {
+          "seconds": 166,
+          "cue": "Percussion thins again"
+        },
+        {
+          "seconds": 178.6,
+          "cue": "Late return"
+        },
+        {
+          "seconds": 198.9,
+          "cue": "Outro thins"
+        }
+      ],
+      "standoutPeakTimes": [
+        0.993,
+        42.109,
+        48.535,
+        51.962,
+        57.953,
+        63.102,
+        73.378,
+        113.637,
+        117.064,
+        122.202,
+        138.051,
+        143.619,
+        148.757,
+        155.182,
+        179.168,
+        183.877,
+        192.443,
+        206.58
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Early and late lift",
+          "note": "Listen for the fuller low percussion and give its return a recognizable landing.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 40.96,
+              "endSeconds": 48.96
+            },
+            {
+              "label": "Later",
+              "startSeconds": 178.0,
+              "endSeconds": 186.0
+            }
+          ],
+          "recordingSimilarity": 0.948
+        },
+        {
+          "label": "Later melodic repeat",
+          "note": "Compare the common pitch and bass pattern once the groove has settled.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 88.76,
+              "endSeconds": 96.76
+            },
+            {
+              "label": "Later",
+              "startSeconds": 157.28,
+              "endSeconds": 165.28
+            }
+          ],
+          "recordingSimilarity": 0.954
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "First sung title call",
+          "startSeconds": 13.5,
+          "endSeconds": 17.8,
+          "candidateTimes": [
+            14.274,
+            14.559
+          ],
+          "evidence": "The first candidate is the main grid anchor. Russian automatic captions locate the title nearby.",
+          "movement": "Give the title a compact side step and a quick high reply. The quieter pickup has room for a lighter gesture."
+        },
+        {
+          "label": "Title call returns over fuller drums",
+          "startSeconds": 81,
+          "endSeconds": 85.5,
+          "candidateTimes": [
+            82.079
+          ],
+          "evidence": "Russian automatic captions locate the repeated title. Verify the vocal against the established bass grid.",
+          "movement": "Keep the call rhythm and swap which hand gives the high reply."
+        },
+        {
+          "label": "Break and fuller return",
+          "startSeconds": 123,
+          "endSeconds": 141,
+          "candidateTimes": [
+            124.9,
+            138.051
+          ],
+          "evidence": "A low-energy break precedes the measured return peak.",
+          "movement": "Pull both hands inward on the break, then restart the chorus step with a larger side landing."
+        },
+        {
+          "label": "Early lift and late repeat",
+          "startSeconds": 176.5,
+          "endSeconds": 183.5,
+          "candidateTimes": [
+            179.168
+          ],
+          "evidence": "The pitch and onset comparison matches the late excerpt to the one at 40.96 s.",
+          "movement": "Reuse the early figure and widen its closing return on the late lift."
+        }
+      ]
+    },
+    {
+      "videoId": "8gqiyqu1GVE",
+      "source": "https://www.youtube.com/watch?v=8gqiyqu1GVE",
+      "uploadTitle": "Grease-Grease is the Word",
+      "uploadedBy": "AOFarenheit",
+      "artist": "Frankie Valli",
+      "title": "Grease",
+      "audio": "audio/8gqiyqu1GVE.ogg",
+      "cover": "covers/8gqiyqu1GVE.png",
+      "coverSource": "https://i.ytimg.com/vi/8gqiyqu1GVE/maxresdefault.jpg",
+      "output": "Songs/Frankie Valli - Grease (Master).synth",
+      "durationSeconds": 200.039932,
+      "sourceDurationSeconds": 200.039932,
+      "sourceStartCutSeconds": 0,
+      "sha256": "c9ddbacf4afb8e06ee6730737039a1a5f68dbb418ba9d31966e33a594fc8da0a",
+      "coverSha256": "d095f36deca7d30da7170915e4f0bb44a035982fe4e97d3a37491586d48faa3d",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 22.004,
+          "correlation": 0.999583,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 104.021,
+          "correlation": 0.999454,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 174.035,
+          "correlation": 0.998946,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "metadataSources": [
+        "https://www.youtube.com/watch?v=ZC7v2gFsCz0"
+      ],
+      "bpm": null,
+      "beatAnchorSeconds": null,
+      "beatsPerBar": 4,
+      "gridStatus": "variable timing guide",
+      "localTempoEstimate": 109.8,
+      "phaseCheckBand": "bass",
+      "tempoWindows": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 15,
+          "estimatedBpm": 109.495,
+          "beatPhaseSeconds": 0.3865,
+          "strength": 0.561
+        },
+        {
+          "startSeconds": 12,
+          "endSeconds": 27,
+          "estimatedBpm": 108.935,
+          "beatPhaseSeconds": 0.2985,
+          "strength": 0.691
+        },
+        {
+          "startSeconds": 24,
+          "endSeconds": 39,
+          "estimatedBpm": 109.125,
+          "beatPhaseSeconds": 0.3623,
+          "strength": 0.554
+        },
+        {
+          "startSeconds": 36,
+          "endSeconds": 51,
+          "estimatedBpm": 109.405,
+          "beatPhaseSeconds": 0.4387,
+          "strength": 0.664
+        },
+        {
+          "startSeconds": 48,
+          "endSeconds": 63,
+          "estimatedBpm": 109.455,
+          "beatPhaseSeconds": 0.4653,
+          "strength": 0.662
+        },
+        {
+          "startSeconds": 60,
+          "endSeconds": 75,
+          "estimatedBpm": 110.12,
+          "beatPhaseSeconds": 0.2827,
+          "strength": 0.574
+        },
+        {
+          "startSeconds": 72,
+          "endSeconds": 87,
+          "estimatedBpm": 110.0,
+          "beatPhaseSeconds": 0.178,
+          "strength": 0.632
+        },
+        {
+          "startSeconds": 84,
+          "endSeconds": 99,
+          "estimatedBpm": 109.46,
+          "beatPhaseSeconds": 0.3027,
+          "strength": 0.762
+        },
+        {
+          "startSeconds": 96,
+          "endSeconds": 111,
+          "estimatedBpm": 109.81,
+          "beatPhaseSeconds": 0.0766,
+          "strength": 0.646
+        },
+        {
+          "startSeconds": 108,
+          "endSeconds": 123,
+          "estimatedBpm": 110.48,
+          "beatPhaseSeconds": 0.1773,
+          "strength": 0.536
+        },
+        {
+          "startSeconds": 120,
+          "endSeconds": 135,
+          "estimatedBpm": 109.63,
+          "beatPhaseSeconds": 0.3414,
+          "strength": 0.766
+        },
+        {
+          "startSeconds": 132,
+          "endSeconds": 147,
+          "estimatedBpm": 109.015,
+          "beatPhaseSeconds": 0.1565,
+          "strength": 0.607
+        },
+        {
+          "startSeconds": 144,
+          "endSeconds": 159,
+          "estimatedBpm": 109.995,
+          "beatPhaseSeconds": 0.348,
+          "strength": 0.442
+        },
+        {
+          "startSeconds": 156,
+          "endSeconds": 171,
+          "estimatedBpm": 110.925,
+          "beatPhaseSeconds": 0.0146,
+          "strength": 0.268
+        },
+        {
+          "startSeconds": 168,
+          "endSeconds": 183,
+          "estimatedBpm": 110.845,
+          "beatPhaseSeconds": 0.4587,
+          "strength": 0.482
+        },
+        {
+          "startSeconds": 180,
+          "endSeconds": 195,
+          "estimatedBpm": 111.66,
+          "beatPhaseSeconds": 0.1802,
+          "strength": 0.499
+        }
+      ],
+      "gridNotes": "The beat map follows the recording’s tempo changes. The first bar follows the opening kick, and the kick and snare alternate in the established groove. Use the exact times when revisiting a move at a different tempo.",
+      "mappingFocus": "Build a relaxed disco call and response, and carry the step into the louder returns.",
+      "analysis": {
+        "onsets": "analysis/8gqiyqu1GVE-onsets.csv",
+        "peaks": "analysis/8gqiyqu1GVE-peaks.json",
+        "timing": "analysis/8gqiyqu1GVE-timing.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.309,
+          "cue": "Opening audio"
+        },
+        {
+          "seconds": 6,
+          "cue": "Intro texture thins"
+        },
+        {
+          "seconds": 12.2,
+          "cue": "Fuller section"
+        },
+        {
+          "seconds": 74,
+          "cue": "Mid-song pullback"
+        },
+        {
+          "seconds": 119.9,
+          "cue": "Quieter break"
+        },
+        {
+          "seconds": 128.8,
+          "cue": "Fuller rhythm returns"
+        },
+        {
+          "seconds": 160.5,
+          "cue": "Another break"
+        },
+        {
+          "seconds": 168.2,
+          "cue": "Late return"
+        },
+        {
+          "seconds": 188.8,
+          "cue": "Fade begins"
+        }
+      ],
+      "standoutPeakTimes": [
+        0.349,
+        8.057,
+        23.432,
+        27.857,
+        35.824,
+        43.217,
+        49.792,
+        73.009,
+        78.182,
+        81.999,
+        91.293,
+        95.678,
+        104.463,
+        121.843,
+        128.413,
+        132.783,
+        153.925,
+        162.291,
+        167.973,
+        181.792,
+        187.16
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Vocal and bass groove",
+          "note": "Compare the shared phrasing and pick a downbeat for each pass by ear.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 57.08,
+              "endSeconds": 65.08
+            },
+            {
+              "label": "Later",
+              "startSeconds": 94.2,
+              "endSeconds": 102.2
+            }
+          ],
+          "recordingSimilarity": 0.821
+        },
+        {
+          "label": "Opening figure returns",
+          "note": "Compare the shape and timing of the earlier and later riff.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 2.16,
+              "endSeconds": 6.16
+            },
+            {
+              "label": "Later",
+              "startSeconds": 156.44,
+              "endSeconds": 160.44
+            }
+          ],
+          "recordingSimilarity": 0.878
+        }
+      ],
+      "timingReview": [
+        {
+          "startSeconds": 0.35,
+          "endSeconds": 15,
+          "label": "Opening kit and bass"
+        },
+        {
+          "startSeconds": 85,
+          "endSeconds": 101,
+          "label": "Middle groove"
+        },
+        {
+          "startSeconds": 150,
+          "endSeconds": 166,
+          "label": "Break and tempo lift"
+        },
+        {
+          "startSeconds": 178,
+          "endSeconds": 192,
+          "label": "Late groove and fade"
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening kick and disco step",
+          "startSeconds": 0.15,
+          "endSeconds": 10,
+          "candidateTimes": [
+            0.349,
+            8.057
+          ],
+          "evidence": "Both events are measured peaks. The timing guide shows the live kick and snare.",
+          "movement": "Start the clap-and-step rhythm from the first measured kick, with a bright upward point on the later accent."
+        },
+        {
+          "label": "Title call and backing answer",
+          "startSeconds": 52,
+          "endSeconds": 58,
+          "candidateTimes": [
+            53.0,
+            53.7
+          ],
+          "evidence": "Synced lyrics for the comparable master locate the call and answer. The source speed differs slightly, so confirm each attack.",
+          "movement": "Use a distinct point on the call and a short return for the backing answer."
+        },
+        {
+          "label": "Returning title calls",
+          "startSeconds": 89,
+          "endSeconds": 96,
+          "candidateTimes": [
+            90.1,
+            91.293,
+            95.678
+          ],
+          "evidence": "The title window comes from synced lyrics with approximate remaster offset. The other times are exact-recording peaks.",
+          "movement": "Keep the disco-point rhythm and change the lead hand on the answer."
+        },
+        {
+          "label": "Late title reprise after the pullback",
+          "startSeconds": 165,
+          "endSeconds": 172,
+          "candidateTimes": [
+            167.973,
+            168.2
+          ],
+          "evidence": "The title reprise window and the low-end lift coincide near a measured standout.",
+          "movement": "Bring the original point back as a traveling two-side step and settle the groove before the fade."
+        }
+      ]
+    },
+    {
+      "videoId": "GY_SePY0EPI",
+      "source": "https://www.youtube.com/watch?v=GY_SePY0EPI",
+      "uploadTitle": "Koda - Outside (Lyrics)",
+      "uploadedBy": "Sleepy Wolf",
+      "artist": "Koda",
+      "title": "Outside",
+      "audio": "audio/GY_SePY0EPI.ogg",
+      "cover": "covers/GY_SePY0EPI.png",
+      "coverSource": "https://i.ytimg.com/vi/GY_SePY0EPI/maxresdefault.jpg",
+      "output": "Songs/Koda - Outside (Master).synth",
+      "durationSeconds": 133.695986,
+      "sourceDurationSeconds": 133.695986,
+      "sourceStartCutSeconds": 0,
+      "sha256": "e49936c896c413e974eee3904f446bd740119ba0dbbc089d12240daf1e77e23d",
+      "coverSha256": "676392bcc7d26bf6410781adfa598a584ed640c6357063de460dab454e992b17",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 14.707,
+          "correlation": 0.999349,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 69.522,
+          "correlation": 0.999658,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 116.316,
+          "correlation": 0.999521,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 103,
+      "beatAnchorSeconds": 0.421,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "hat",
+      "gridChecks": [
+        {
+          "startSeconds": 9.09,
+          "endSeconds": 25.09,
+          "matches": 27,
+          "medianOffsetMs": -0.5,
+          "iqrMs": 2.9
+        },
+        {
+          "startSeconds": 55.5,
+          "endSeconds": 71.5,
+          "matches": 28,
+          "medianOffsetMs": -0.4,
+          "iqrMs": 3.2
+        },
+        {
+          "startSeconds": 101.91,
+          "endSeconds": 117.91,
+          "matches": 27,
+          "medianOffsetMs": -0.0,
+          "iqrMs": 2.9
+        }
+      ],
+      "gridNotes": "Alternating snare and bass support a 103 BPM pulse. The opening bass and repeated pattern suggest this bar phase. Audition the syncopated subdivisions.",
+      "mappingFocus": "Put the player into a full side-to-side sway on the opening bass near 0.42 s, with quick replies on the syncopated upper attacks. Let the sparser texture around 1:15 open up the hand paths before the harder groove returns.",
+      "analysis": {
+        "beats": "analysis/GY_SePY0EPI-beats.json",
+        "bars": "analysis/GY_SePY0EPI-bars.txt",
+        "peaks": "analysis/GY_SePY0EPI-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.404,
+          "cue": "First low contact"
+        },
+        {
+          "seconds": 19.5,
+          "cue": "Low percussion develops"
+        },
+        {
+          "seconds": 27.3,
+          "cue": "Bass lift"
+        },
+        {
+          "seconds": 40.4,
+          "cue": "Low layer recedes"
+        },
+        {
+          "seconds": 46.5,
+          "cue": "Low-end return"
+        },
+        {
+          "seconds": 66.1,
+          "cue": "Upper layer thins"
+        },
+        {
+          "seconds": 74.7,
+          "cue": "Quieter passage"
+        },
+        {
+          "seconds": 83.8,
+          "cue": "Energy returns"
+        },
+        {
+          "seconds": 102.4,
+          "cue": "Later bass lift"
+        },
+        {
+          "seconds": 121.3,
+          "cue": "Outro thins"
+        }
+      ],
+      "standoutPeakTimes": [
+        21.386,
+        27.507,
+        32.167,
+        36.826,
+        41.486,
+        46.145,
+        53.139,
+        57.799,
+        67.117,
+        74.107,
+        83.43,
+        90.42,
+        97.409,
+        102.068,
+        105.276,
+        111.392,
+        114.6
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Fuller bass return",
+          "note": "Try the same body sway against both low-end entrances.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 46.8,
+              "endSeconds": 54.8
+            },
+            {
+              "label": "Later",
+              "startSeconds": 107.4,
+              "endSeconds": 115.4
+            }
+          ],
+          "recordingSimilarity": 0.69
+        },
+        {
+          "label": "Opening and closing texture",
+          "note": "Revisit the quieter opening gesture in the outro.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 1.64,
+              "endSeconds": 5.64
+            },
+            {
+              "label": "Later",
+              "startSeconds": 122.8,
+              "endSeconds": 126.8
+            }
+          ],
+          "recordingSimilarity": 0.956
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening title double call",
+          "startSeconds": 6.9,
+          "endSeconds": 10,
+          "candidateTimes": [
+            7.413,
+            8.571
+          ],
+          "evidence": "On-screen lyrics identify the pair. Two prominent midrange attacks occur about two beats apart.",
+          "movement": "Give the first call one outside landing and the second an answering reach to the other side."
+        },
+        {
+          "label": "Vocal question-and-answer pocket",
+          "startSeconds": 35.8,
+          "endSeconds": 44.1,
+          "candidateTimes": [
+            36.826,
+            41.486
+          ],
+          "evidence": "On-screen lyrics show the question and reply in this passage. The exact timestamps mark nearby accented attacks.",
+          "movement": "Keep one hand’s held line low, use the other for the answer, and leave the vocal room."
+        },
+        {
+          "label": "Returning title double call",
+          "startSeconds": 53.4,
+          "endSeconds": 56.9,
+          "candidateTimes": [
+            54.012,
+            55.175
+          ],
+          "evidence": "The second pair matches the same 1.16 s spacing in the lyric video and the Ogg onset table.",
+          "movement": "Repeat the opening outside-to-outside shape with opposite lead and a higher finish."
+        },
+        {
+          "label": "Reduced section and final title response",
+          "startSeconds": 118.5,
+          "endSeconds": 123.4,
+          "candidateTimes": [
+            119.259,
+            120.451,
+            121.788
+          ],
+          "evidence": "The video shows the closing call and reply here. The exact points are midrange onset candidates.",
+          "movement": "Bring back the two-contact figure at reduced travel and close down together as the texture fades."
+        }
+      ]
+    },
+    {
+      "videoId": "DhjtT3ojvFU",
+      "source": "https://www.youtube.com/watch?v=DhjtT3ojvFU",
+      "uploadTitle": "Bojack Horseman guitar ending",
+      "uploadedBy": "Nappa",
+      "artist": "Alex Heflin",
+      "title": "Back in the 90’s (BoJack Horseman Guitar Ending)",
+      "audio": "audio/DhjtT3ojvFU.ogg",
+      "cover": "covers/DhjtT3ojvFU.png",
+      "coverSource": "https://i.ytimg.com/vi/DhjtT3ojvFU/maxresdefault.jpg",
+      "output": "Songs/Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) (Master).synth",
+      "durationSeconds": 44.698435,
+      "sourceDurationSeconds": 44.698435,
+      "sourceStartCutSeconds": 0,
+      "sha256": "f605ab6a48c05999539149b2d69371e6d8268f43f44224de237823f67a0e0bc4",
+      "coverSha256": "3c2d337028a619b160b80b486d0a5de06ca7a5a2b411cfcdf454b9a2c73729a0",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 4.917,
+          "correlation": 0.999819,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 23.243,
+          "correlation": 0.999777,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 38.888,
+          "correlation": 0.999693,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "recordingNotes": "Season 5 episode 5 credits excerpt. The exact upload calls it Bojack Horseman guitar ending. Guitar performance attribution is provisional.",
+      "metadataSources": [
+        "https://www.alexheflin.com/",
+        "https://bojackhorseman.fandom.com/wiki/Back_in_the_90%27s"
+      ],
+      "bpm": 102.448,
+      "beatAnchorSeconds": 0.06,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "voice",
+      "gridNotes": "The guitar’s main figure repeats at a roughly 9.36 s interval, close to four bars on the 102.448 BPM grid. The main picks line up with the eighth-note subdivisions early, midway and late. Audition the tentative bar phase and the ending release.",
+      "mappingFocus": "Use the first picking figure from about 0.06 s for quick alternating reaches and changes of height. Use short shaped rails on the chord changes and reserve longer holds for the strings that audibly ring out.",
+      "analysis": {
+        "onsets": "analysis/DhjtT3ojvFU-onsets.csv",
+        "peaks": "analysis/DhjtT3ojvFU-peaks.json",
+        "beats": "analysis/DhjtT3ojvFU-beats.json",
+        "bars": "analysis/DhjtT3ojvFU-bars.txt"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.02,
+          "cue": "Opening guitar"
+        },
+        {
+          "seconds": 5.1,
+          "cue": "Early picking change"
+        },
+        {
+          "seconds": 14.9,
+          "cue": "Softer figure"
+        },
+        {
+          "seconds": 19.7,
+          "cue": "Stronger attack returns"
+        },
+        {
+          "seconds": 32.6,
+          "cue": "Quieter setup"
+        },
+        {
+          "seconds": 37,
+          "cue": "Bright closing phrase"
+        },
+        {
+          "seconds": 43.7,
+          "cue": "Final sound"
+        }
+      ],
+      "standoutPeakTimes": [
+        4.151,
+        12.078,
+        19.376,
+        23.796
+      ],
+      "phraseComparisons": [
+        {
+          "label": "First picking figure",
+          "note": "Follow the recurring plucked rhythm and note where the ringing chord releases.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 4.76,
+              "endSeconds": 8.76
+            },
+            {
+              "label": "Later",
+              "startSeconds": 14.12,
+              "endSeconds": 18.12
+            }
+          ],
+          "recordingSimilarity": 0.701
+        },
+        {
+          "label": "Second picking figure",
+          "note": "Use the recurring timing and give the second pass a different rail exit.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 18.92,
+              "endSeconds": 22.92
+            },
+            {
+              "label": "Later",
+              "startSeconds": 28.28,
+              "endSeconds": 32.28
+            }
+          ],
+          "recordingSimilarity": 0.769
+        }
+      ],
+      "phaseCheckSubdivision": 2,
+      "gridChecks": [
+        {
+          "startSeconds": 0.1,
+          "endSeconds": 10.5,
+          "matches": 22,
+          "medianOffsetMs": 2.4,
+          "iqrMs": 12.3
+        },
+        {
+          "startSeconds": 16,
+          "endSeconds": 28,
+          "matches": 23,
+          "medianOffsetMs": -0.4,
+          "iqrMs": 15.7
+        },
+        {
+          "startSeconds": 31,
+          "endSeconds": 42,
+          "matches": 21,
+          "medianOffsetMs": 0.2,
+          "iqrMs": 33.9
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "First plucks and accent",
+          "startSeconds": 0,
+          "endSeconds": 5.6,
+          "candidateTimes": [
+            0.08,
+            4.151
+          ],
+          "evidence": "The guitar starts with a measured midrange attack. The later accent is a selected peak.",
+          "movement": "Start with quick alternating picking contacts and give the early bright attack the first wide landing."
+        },
+        {
+          "label": "Picking figure returns",
+          "startSeconds": 11.5,
+          "endSeconds": 17.8,
+          "candidateTimes": [
+            12.078,
+            14.12
+          ],
+          "evidence": "The waveform peak leads into the same short figure heard near 4.76 s.",
+          "movement": "Repeat the picking rhythm with the other hand carrying the sprung rail across the body."
+        },
+        {
+          "label": "Two middle peaks",
+          "startSeconds": 18.5,
+          "endSeconds": 25,
+          "candidateTimes": [
+            19.376,
+            23.796
+          ],
+          "evidence": "Selected waveform peaks on separate short guitar phrases.",
+          "movement": "Give the first a high-low hand split and the second a turning point on the opposite side."
+        },
+        {
+          "label": "Closing chord and release",
+          "startSeconds": 36.2,
+          "endSeconds": 44,
+          "candidateTimes": [
+            37,
+            43.7
+          ],
+          "evidence": "The upper-band change and final measurable decay mark the closing passage.",
+          "movement": "Use a short pickup run into the chord and let the last shape breathe on the audible ring."
+        }
+      ]
+    },
+    {
+      "videoId": "9nvytHNsz5M",
+      "source": "https://www.youtube.com/watch?v=9nvytHNsz5M",
+      "uploadTitle": "Sarcastic Sounds - I Don't Sleep",
+      "uploadedBy": "the bootleg boy",
+      "artist": "Sarcastic Sounds",
+      "title": "I Don't Sleep",
+      "audio": "audio/9nvytHNsz5M.ogg",
+      "cover": "covers/9nvytHNsz5M.png",
+      "coverSource": "https://i.ytimg.com/vi/9nvytHNsz5M/maxresdefault.jpg",
+      "output": "Songs/Sarcastic Sounds - I Don't Sleep (Master).synth",
+      "durationSeconds": 115.530907,
+      "sourceDurationSeconds": 115.530907,
+      "sourceStartCutSeconds": 0,
+      "sha256": "4cc1f060cc27bf0c3759340591b8d91c446813c369a0551cbf12b2cde42ec6d8",
+      "coverSha256": "4aec50b5a346290ab52242678a0d8ca33f72108c46301c484e854b7152f9f76a",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 12.708,
+          "correlation": 0.999585,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 60.076,
+          "correlation": 0.999756,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 100.512,
+          "correlation": 0.999474,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 80.5025,
+      "beatAnchorSeconds": 7.387,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 12.24,
+          "endSeconds": 28.24,
+          "matches": 10,
+          "medianOffsetMs": 5.4,
+          "iqrMs": 19.1
+        },
+        {
+          "startSeconds": 45.0,
+          "endSeconds": 61.0,
+          "matches": 11,
+          "medianOffsetMs": 2.5,
+          "iqrMs": 2.1
+        },
+        {
+          "startSeconds": 77.76,
+          "endSeconds": 93.76,
+          "matches": 11,
+          "medianOffsetMs": 4.8,
+          "iqrMs": 2.1
+        }
+      ],
+      "gridNotes": "The snare repeats at a 161.005 subdivision pulse. The bass and snare alternate in the 80.5025 BPM authoring count, with the snare on beats 2 and 4. The late post-gap audio should be auditioned before deciding the mapped finish.",
+      "mappingFocus": "Audition the quiet pickup for an isolated cue. Start the hard section on the first bass entrance at 7.387 s with a low side landing into a quick high reply. Carry that reply through the recurring bass and snare syncopation.",
+      "analysis": {
+        "beats": "analysis/9nvytHNsz5M-beats.json",
+        "bars": "analysis/9nvytHNsz5M-bars.txt",
+        "peaks": "analysis/9nvytHNsz5M-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 7.387,
+          "cue": "Main bass entrance"
+        },
+        {
+          "seconds": 22.5,
+          "cue": "Layer change"
+        },
+        {
+          "seconds": 40.6,
+          "cue": "Percussion thins"
+        },
+        {
+          "seconds": 54.9,
+          "cue": "Middle layer change"
+        },
+        {
+          "seconds": 88.3,
+          "cue": "Vocal-range texture eases"
+        },
+        {
+          "seconds": 95,
+          "cue": "Upper layers fade"
+        },
+        {
+          "seconds": 99.5,
+          "cue": "Main groove fades"
+        },
+        {
+          "seconds": 105.2,
+          "cue": "Audio resumes after gap"
+        }
+      ],
+      "standoutPeakTimes": [
+        19.306,
+        27.368,
+        31.234,
+        37.2,
+        43.157,
+        49.123,
+        55.833,
+        61.046,
+        67.013,
+        75.069,
+        78.936,
+        84.902,
+        90.863,
+        107.371,
+        112.449
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Bass and snare reply",
+          "note": "Compare the paired drum accents for an opening move and its later return.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 20.12,
+              "endSeconds": 28.12
+            },
+            {
+              "label": "Later",
+              "startSeconds": 79.76,
+              "endSeconds": 87.76
+            }
+          ],
+          "recordingSimilarity": 0.974
+        },
+        {
+          "label": "Middle groove",
+          "note": "The shared drum and bass gesture gives the player a predictable return.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 44.52,
+              "endSeconds": 52.52
+            },
+            {
+              "label": "Later",
+              "startSeconds": 56.44,
+              "endSeconds": 64.44
+            }
+          ],
+          "recordingSimilarity": 0.978
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "First bass entrance",
+          "startSeconds": 6.4,
+          "endSeconds": 12.1,
+          "candidateTimes": [
+            7.387,
+            8.137
+          ],
+          "evidence": "The first bass entrance and a strong early snare are present on the measured half-time beat grid.",
+          "movement": "Open low on one side, rebound high on the snare, and add a compact crossover on the next audible syncopation."
+        },
+        {
+          "label": "Lead voice and first title call",
+          "startSeconds": 16.5,
+          "endSeconds": 22.2,
+          "candidateTimes": [
+            17.1,
+            18.73,
+            19.306
+          ],
+          "evidence": "Synced lyrics locate the spoken pickup and title phrase. The standout is in the recorded response.",
+          "movement": "Put a small preparatory contact on the voice, then give the title a specific low-high reply."
+        },
+        {
+          "label": "Title loop repeats",
+          "startSeconds": 29.6,
+          "endSeconds": 33,
+          "candidateTimes": [
+            30.49,
+            31.234
+          ],
+          "evidence": "Synced lyrics and an Ogg peak locate the first return. Related title passages occur near 54.79 and 78.59 s.",
+          "movement": "Keep the hook rhythm each time and change the returning hand or side where the arrangement opens."
+        },
+        {
+          "label": "Final musical fade and separate end card",
+          "startSeconds": 93,
+          "endSeconds": 113.8,
+          "candidateTimes": [
+            99.5,
+            107.371,
+            112.449
+          ],
+          "evidence": "The video switches to an end card after the silence. The final two peaks occur under the end card.",
+          "movement": "Audition the main groove finish. Treat the later end-card hits as separate material when choosing the mapped end."
+        }
+      ]
+    },
+    {
+      "videoId": "tiBaBca7-rY",
+      "source": "https://www.youtube.com/watch?v=tiBaBca7-rY",
+      "uploadTitle": "Son of Man",
+      "uploadedBy": "Phil Collins - Topic",
+      "artist": "Phil Collins",
+      "title": "Son of Man",
+      "audio": "audio/tiBaBca7-rY.ogg",
+      "cover": "covers/tiBaBca7-rY.png",
+      "coverSource": "https://i.ytimg.com/vi/tiBaBca7-rY/maxresdefault.jpg",
+      "output": "Songs/Phil Collins - Son of Man (Master).synth",
+      "durationSeconds": 163.533333,
+      "sourceDurationSeconds": 163.533333,
+      "sourceStartCutSeconds": 0,
+      "sha256": "458818c44ccb9d6892d7e14df7566862b229e506c2df76a946210731db1a8cb4",
+      "coverSha256": "15875f186d36751b595e15672d1552531219a36fad629bab19a908e993b2da58",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 17.989,
+          "correlation": 0.998827,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 85.037,
+          "correlation": 0.998273,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 142.274,
+          "correlation": 0.998188,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 141.735,
+      "beatAnchorSeconds": 0.48,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "hat",
+      "gridChecks": [
+        {
+          "startSeconds": 12.39,
+          "endSeconds": 28.39,
+          "matches": 37,
+          "medianOffsetMs": 2.4,
+          "iqrMs": 8.5
+        },
+        {
+          "startSeconds": 70.5,
+          "endSeconds": 86.5,
+          "matches": 38,
+          "medianOffsetMs": 3.6,
+          "iqrMs": 11.1
+        },
+        {
+          "startSeconds": 128.61,
+          "endSeconds": 144.61,
+          "matches": 37,
+          "medianOffsetMs": -1.6,
+          "iqrMs": 15.7
+        }
+      ],
+      "gridNotes": "The top percussion tracks this phase through the arrangement. Backbeat pairs support the straight four-beat count. The first phrase and last fill still need an ear check.",
+      "mappingFocus": "Use the percussion-led entrance and give the rising vocal refrains a larger returning gesture.",
+      "analysis": {
+        "beats": "analysis/tiBaBca7-rY-beats.json",
+        "bars": "analysis/tiBaBca7-rY-bars.txt",
+        "peaks": "analysis/tiBaBca7-rY-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.48,
+          "cue": "Opening rhythmic phrase"
+        },
+        {
+          "seconds": 12.4,
+          "cue": "Percussion fills out"
+        },
+        {
+          "seconds": 27.9,
+          "cue": "Early lift"
+        },
+        {
+          "seconds": 41.4,
+          "cue": "Stronger passage"
+        },
+        {
+          "seconds": 56.5,
+          "cue": "Percussion softens"
+        },
+        {
+          "seconds": 67.7,
+          "cue": "Bright return"
+        },
+        {
+          "seconds": 97,
+          "cue": "Break"
+        },
+        {
+          "seconds": 102.7,
+          "cue": "Percussion returns"
+        },
+        {
+          "seconds": 115.5,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 151.5,
+          "cue": "Final percussion push"
+        },
+        {
+          "seconds": 157.6,
+          "cue": "Ending release"
+        }
+      ],
+      "standoutPeakTimes": [
+        0.649,
+        4.27,
+        7.663,
+        11.04,
+        16.148,
+        19.521,
+        26.305,
+        34.766,
+        48.744,
+        57.205,
+        63.551,
+        79.22,
+        100.781,
+        119.424
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Recurring refrain passage",
+          "note": "Compare the lift in the vocal and percussion before drawing both versions.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 30.52,
+              "endSeconds": 38.52
+            },
+            {
+              "label": "Later",
+              "startSeconds": 71.16,
+              "endSeconds": 79.16
+            }
+          ],
+          "recordingSimilarity": 0.667
+        },
+        {
+          "label": "Intro percussion and verse",
+          "note": "Try a compact version of the opening drum gesture under the fuller early phrase.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 5.4,
+              "endSeconds": 13.4
+            },
+            {
+              "label": "Later",
+              "startSeconds": 18.96,
+              "endSeconds": 26.96
+            }
+          ],
+          "recordingSimilarity": 0.624
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Early percussion lift",
+          "startSeconds": 10,
+          "endSeconds": 17,
+          "candidateTimes": [
+            11.04,
+            16.148
+          ],
+          "evidence": "The opening percussion and later backing accent both produce strong transients.",
+          "movement": "Build a running opposite-hand exchange and open it into the first vocal section."
+        },
+        {
+          "label": "Climb into the first title refrain",
+          "startSeconds": 34,
+          "endSeconds": 48,
+          "candidateTimes": [
+            34.766,
+            38,
+            41.8
+          ],
+          "evidence": "A waveform peak and the aligned lyric reference locate the ascent and first title refrain.",
+          "movement": "Climb on a short rail through the rising phrase and give the title a high contact over a wide step."
+        },
+        {
+          "label": "Returning title refrains",
+          "startSeconds": 80.8,
+          "endSeconds": 87,
+          "candidateTimes": [
+            82.45
+          ],
+          "evidence": "The synced lyric reference and waveform-aligned lyric video locate the return near 82.4 s. The final title return is near 130 s.",
+          "movement": "Use the other high hand on the second refrain. Keep the final high landing familiar and extend the exit."
+        },
+        {
+          "label": "Closing vocal calls",
+          "startSeconds": 146.1,
+          "endSeconds": 154.6,
+          "candidateTimes": [],
+          "evidence": "The waveform-aligned lyric video shows a closing call sequence during this window.",
+          "movement": "Give each checked call one height in a three-step climb. Use drum accents to move the other hand between the calls."
+        }
+      ]
+    },
+    {
+      "videoId": "rPTLckV6caA",
+      "source": "https://www.youtube.com/watch?v=rPTLckV6caA",
+      "uploadTitle": "Johnny Orlando - Last Summer (Lyric Video)",
+      "uploadedBy": "JohnnyOrlandoVEVO",
+      "artist": "Johnny Orlando",
+      "title": "Last Summer",
+      "audio": "audio/rPTLckV6caA.ogg",
+      "cover": "covers/rPTLckV6caA.png",
+      "coverSource": "https://i.ytimg.com/vi/rPTLckV6caA/maxresdefault.jpg",
+      "output": "Songs/Johnny Orlando - Last Summer (Master).synth",
+      "durationSeconds": 155.66932,
+      "sourceDurationSeconds": 155.66932,
+      "sourceStartCutSeconds": 0,
+      "sha256": "4f087de8a6564409542994f7c2454f568de9cd47a013709b78a99ce5358448d9",
+      "coverSha256": "68bb619619b25a733d9e074b8f82b94fb1074f03deb036ffbcc2cf6980f235b2",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 17.124,
+          "correlation": 0.999776,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 80.948,
+          "correlation": 0.999151,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 135.432,
+          "correlation": 0.999136,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "bpm": 85.995,
+      "beatAnchorSeconds": 0.586,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 18.41,
+          "endSeconds": 34.41,
+          "matches": 20,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 18.4
+        },
+        {
+          "startSeconds": 69.5,
+          "endSeconds": 85.5,
+          "matches": 14,
+          "medianOffsetMs": -4.4,
+          "iqrMs": 4.5
+        },
+        {
+          "startSeconds": 120.59,
+          "endSeconds": 136.59,
+          "matches": 22,
+          "medianOffsetMs": -6.4,
+          "iqrMs": 6.2
+        }
+      ],
+      "gridNotes": "85.995 BPM with an audible double-time layer at 171.99. The intro attacks and alternating kick and snare support the slower count.",
+      "mappingFocus": "Cue the bass entrances with body travel, then carry a lighter version of the hook across the softer passage.",
+      "analysis": {
+        "beats": "analysis/rPTLckV6caA-beats.json",
+        "bars": "analysis/rPTLckV6caA-bars.txt",
+        "peaks": "analysis/rPTLckV6caA-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.586,
+          "cue": "Opening attack"
+        },
+        {
+          "seconds": 5.7,
+          "cue": "First layer change"
+        },
+        {
+          "seconds": 16.3,
+          "cue": "First large bass entry"
+        },
+        {
+          "seconds": 39.7,
+          "cue": "Percussion fills out"
+        },
+        {
+          "seconds": 62.4,
+          "cue": "Bass drops back"
+        },
+        {
+          "seconds": 72,
+          "cue": "Percussion returns"
+        },
+        {
+          "seconds": 83.8,
+          "cue": "Second large bass entry"
+        },
+        {
+          "seconds": 116.7,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 140.5,
+          "cue": "Outro eases"
+        }
+      ],
+      "standoutPeakTimes": [
+        8.675,
+        17.331,
+        25.702,
+        42.449,
+        53.608,
+        59.19,
+        63.236,
+        66.539,
+        73.144,
+        78.726,
+        82.737,
+        89.891,
+        98.262,
+        103.844,
+        120.586,
+        131.751,
+        137.333
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Fuller hook returns",
+          "note": "Use the common low-end rhythm for the step and the vocal for the hand lead.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 40.08,
+              "endSeconds": 44.08
+            },
+            {
+              "label": "Later",
+              "startSeconds": 84.72,
+              "endSeconds": 88.72
+            }
+          ],
+          "recordingSimilarity": 0.916
+        },
+        {
+          "label": "Later chorus comparison",
+          "note": "Compare the shared hook passage before deciding which ending to open up.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 49.12,
+              "endSeconds": 57.12
+            },
+            {
+              "label": "Later",
+              "startSeconds": 127.28,
+              "endSeconds": 135.28
+            }
+          ],
+          "recordingSimilarity": 0.895
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "First large bass entry",
+          "startSeconds": 15,
+          "endSeconds": 19,
+          "candidateTimes": [
+            17.331
+          ],
+          "evidence": "A low-end rise leads into a selected peak.",
+          "movement": "Bring the body across with a compact push and leave room for the quick vocal turn."
+        },
+        {
+          "label": "Three title calls",
+          "startSeconds": 58.2,
+          "endSeconds": 62.6,
+          "candidateTimes": [
+            59.19,
+            60.248,
+            61.286
+          ],
+          "evidence": "The lyric video reveals three separate calls. Corresponding midrange attacks recur in each chorus at about 1.05 s intervals.",
+          "movement": "Try the Too Easy principle with three rising contacts and an opposite-side step on the middle call. Hear-check the sung onset of each contact."
+        },
+        {
+          "label": "Second three-call pass",
+          "startSeconds": 102.8,
+          "endSeconds": 107.2,
+          "candidateTimes": [
+            103.844,
+            104.892,
+            105.939
+          ],
+          "evidence": "The same three attacks recur about 44.65 s later, and the video again shows three title entries.",
+          "movement": "Keep the spacing and shape. Change lead and follow the final word with a different rail exit."
+        },
+        {
+          "label": "Final three-call pass",
+          "startSeconds": 136.4,
+          "endSeconds": 140.8,
+          "candidateTimes": [
+            137.328,
+            138.38,
+            139.428
+          ],
+          "evidence": "The final chorus has the same three midrange attacks in the lyric windows.",
+          "movement": "Bring the recognizable shape back at its fullest range and release into the outro on the held ending."
+        }
+      ]
+    },
+    {
+      "videoId": "JlxByc0-V40",
+      "source": "https://www.youtube.com/watch?v=JlxByc0-V40",
+      "uploadTitle": "Beyoncé - Sweet Dreams",
+      "uploadedBy": "BeyoncéVEVO",
+      "artist": "Beyoncé",
+      "title": "Sweet Dreams",
+      "audio": "audio/JlxByc0-V40.ogg",
+      "cover": "covers/JlxByc0-V40.png",
+      "coverSource": "https://i.ytimg.com/vi/JlxByc0-V40/maxresdefault.jpg",
+      "output": "Songs/Beyoncé - Sweet Dreams (Master).synth",
+      "durationSeconds": 242.996848,
+      "sourceDurationSeconds": 242.996848,
+      "sourceStartCutSeconds": 0,
+      "sha256": "7f510aa25f02ce7def023060ad00833f3f142a64f0f9690d02c3201208b084d8",
+      "coverSha256": "fb1d70c4ff2818a12624897950365c7974000e551582434949fbe961ef98cad2",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 26.73,
+          "correlation": 0.999496,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 126.358,
+          "correlation": 0.999333,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 211.407,
+          "correlation": 0.998974,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "recordingNotes": "Official music-video audio, including the opening sound design and vocal pickup.",
+      "bpm": 121.99,
+      "beatAnchorSeconds": 42.076,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 44.46,
+          "endSeconds": 60.46,
+          "matches": 27,
+          "medianOffsetMs": 4.1,
+          "iqrMs": 8.1
+        },
+        {
+          "startSeconds": 117.0,
+          "endSeconds": 133.0,
+          "matches": 27,
+          "medianOffsetMs": -0.5,
+          "iqrMs": 3.5
+        },
+        {
+          "startSeconds": 189.54,
+          "endSeconds": 205.54,
+          "matches": 30,
+          "medianOffsetMs": -2.9,
+          "iqrMs": 3.2
+        }
+      ],
+      "gridNotes": "The working anchor is the beat near the first verse. The music-video intro has a separate sound-design passage. Vocal caption timecodes indicate phrases and can lead or lag the true attack.",
+      "mappingFocus": "Match the answer in the light-switch vocal motif and give the title-hook returns a recognizable move.",
+      "analysis": {
+        "beats": "analysis/JlxByc0-V40-beats.json",
+        "bars": "analysis/JlxByc0-V40-bars.txt",
+        "peaks": "analysis/JlxByc0-V40-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.803,
+          "cue": "Intro sound design"
+        },
+        {
+          "seconds": 16.248,
+          "cue": "Music changes in video captions"
+        },
+        {
+          "seconds": 24.973,
+          "cue": "Vocal scream in video captions"
+        },
+        {
+          "seconds": 33.827,
+          "cue": "Light-switch vocal cue"
+        },
+        {
+          "seconds": 42.196,
+          "cue": "Verse one caption"
+        },
+        {
+          "seconds": 73.471,
+          "cue": "First title hook caption"
+        },
+        {
+          "seconds": 105.197,
+          "cue": "Verse two caption"
+        },
+        {
+          "seconds": 136.225,
+          "cue": "Title hook returns"
+        },
+        {
+          "seconds": 169.7,
+          "cue": "Low layer thins"
+        },
+        {
+          "seconds": 183.6,
+          "cue": "Fuller return"
+        },
+        {
+          "seconds": 237.4,
+          "cue": "Musical release"
+        }
+      ],
+      "standoutPeakTimes": [
+        28.795,
+        33.224,
+        36.667,
+        40.114,
+        46.01,
+        64.698,
+        68.634,
+        74.042,
+        87.815,
+        109.451,
+        113.387,
+        117.318,
+        121.259,
+        125.684,
+        131.586,
+        136.999,
+        150.767,
+        164.536,
+        180.295,
+        225.522,
+        233.39,
+        237.326
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Title hook",
+          "note": "Use the same entry shape for the first two hooks. The clip times follow the recorded recurrence.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 73.47,
+              "endSeconds": 81.47
+            },
+            {
+              "label": "Later",
+              "startSeconds": 136.43,
+              "endSeconds": 144.43
+            }
+          ],
+          "recordingSimilarity": 0.927
+        },
+        {
+          "label": "First and final hook phrases",
+          "note": "Use the same signature hand rhythm when the full hook returns late.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 77.52,
+              "endSeconds": 85.52
+            },
+            {
+              "label": "Later",
+              "startSeconds": 187.68,
+              "endSeconds": 195.68
+            }
+          ],
+          "recordingSimilarity": 0.936
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Intro vocal scream and switch call",
+          "startSeconds": 23.6,
+          "endSeconds": 35.1,
+          "candidateTimes": [
+            24.973,
+            33.827
+          ],
+          "evidence": "The official upload captions identify the scream and first light-switch call. They are audition anchors for pitch and timing.",
+          "movement": "Use a short rising rail to the scream. Give the switch call a separate sharp hinge or flick."
+        },
+        {
+          "label": "First title hook and switch return",
+          "startSeconds": 72,
+          "endSeconds": 83,
+          "candidateTimes": [
+            73.471,
+            74.042,
+            80.921
+          ],
+          "evidence": "The caption locates the hook start and the switch call. The Ogg supplies a measured early hook accent.",
+          "movement": "Give the title hook a traveling high-low pair with a different hand reserved for the switch."
+        },
+        {
+          "label": "Repeated switch call",
+          "startSeconds": 143.2,
+          "endSeconds": 145.6,
+          "candidateTimes": [
+            144.126,
+            144.377
+          ],
+          "evidence": "The caption and a nearby midrange attack mark the repeated call. Compare it with the one near 80.921 s.",
+          "movement": "Keep the switch motion and swap the lead hand so the player recognizes both sound and action."
+        },
+        {
+          "label": "Bridge, final hook and closing switch",
+          "startSeconds": 167.2,
+          "endSeconds": 193,
+          "candidateTimes": [
+            168.659,
+            183.608,
+            191.375
+          ],
+          "evidence": "Official captions mark the bridge phrase, final title hook and switch. The closing switch changes near 238.352 s.",
+          "movement": "Hold one hand through the bridge phrase, put the full traveling move back on the final hook, and invert the switch at the ending."
+        }
+      ]
+    },
+    {
+      "videoId": "L53gjP-TtGE",
+      "source": "https://www.youtube.com/watch?v=L53gjP-TtGE",
+      "uploadTitle": "Kanye West - POWER",
+      "uploadedBy": "KanyeWestVEVO",
+      "artist": "Kanye West",
+      "title": "POWER",
+      "audio": "audio/L53gjP-TtGE.ogg",
+      "cover": "covers/L53gjP-TtGE.png",
+      "coverSource": "https://i.ytimg.com/vi/L53gjP-TtGE/maxresdefault.jpg",
+      "output": "Songs/Kanye West - POWER (Master).synth",
+      "durationSeconds": 102.341973,
+      "sourceDurationSeconds": 102.341973,
+      "sourceStartCutSeconds": 0,
+      "sha256": "afb773ed80ab9a7c348dee878bf1bd60118ace80bd3972a01a19a3cbee8c80de",
+      "coverSha256": "088530c2e490090280a25be0b9372c3098a1157d94b11d8be289e59a4d0b4845",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 11.258,
+          "correlation": 0.997963,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 53.218,
+          "correlation": 0.999128,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 89.037,
+          "correlation": 0.997571,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "recordingNotes": "102-second official music-video edit. The main music tails out around 1:30, with additional end matter in the upload.",
+      "bpm": 77,
+      "beatAnchorSeconds": 0.181,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 6.47,
+          "endSeconds": 22.47,
+          "matches": 7,
+          "medianOffsetMs": 48.6,
+          "iqrMs": 14.0
+        },
+        {
+          "startSeconds": 36.5,
+          "endSeconds": 52.5,
+          "matches": 20,
+          "medianOffsetMs": 4.1,
+          "iqrMs": 9.4
+        },
+        {
+          "startSeconds": 66.53,
+          "endSeconds": 82.53,
+          "matches": 19,
+          "medianOffsetMs": 2.3,
+          "iqrMs": 8.4
+        }
+      ],
+      "gridNotes": "77 BPM with clear 154 BPM subdivisions. The upload’s timed captions identify the hook and vocal transitions. Verify syllables against the exact Ogg for target timing.",
+      "mappingFocus": "Start the recurring chant step around 0.18 s with wide landings and quick inside hand exchanges on the 154 BPM subdivisions. Shape the exposed hook and vocal exclamations as separate accents.",
+      "analysis": {
+        "beats": "analysis/L53gjP-TtGE-beats.json",
+        "bars": "analysis/L53gjP-TtGE-bars.txt",
+        "peaks": "analysis/L53gjP-TtGE-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.181,
+          "cue": "Opening chant pattern"
+        },
+        {
+          "seconds": 11.749,
+          "cue": "Verse one caption"
+        },
+        {
+          "seconds": 25.124,
+          "cue": "First title hook caption"
+        },
+        {
+          "seconds": 34.465,
+          "cue": "Exposed sample"
+        },
+        {
+          "seconds": 37.874,
+          "cue": "Verse two caption"
+        },
+        {
+          "seconds": 44.958,
+          "cue": "First vocal exclamation caption"
+        },
+        {
+          "seconds": 57.534,
+          "cue": "Second vocal exclamation caption"
+        },
+        {
+          "seconds": 62.572,
+          "cue": "Title hook returns"
+        },
+        {
+          "seconds": 84.329,
+          "cue": "Closing sample caption"
+        },
+        {
+          "seconds": 90.05,
+          "cue": "Main audio tail"
+        }
+      ],
+      "standoutPeakTimes": [
+        1.751,
+        7.987,
+        11.733,
+        25.108,
+        37.575,
+        62.508,
+        73.603,
+        78.127
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Title hook",
+          "note": "Compare the first and second hook entries. Keep the opening landing recognizable.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 25.12,
+              "endSeconds": 29.12
+            },
+            {
+              "label": "Later",
+              "startSeconds": 62.52,
+              "endSeconds": 66.52
+            }
+          ],
+          "recordingSimilarity": 0.976
+        },
+        {
+          "label": "Opening chant",
+          "note": "Compare two early chant passes to pick the accent that starts the movement.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 0.16,
+              "endSeconds": 4.16
+            },
+            {
+              "label": "Later",
+              "startSeconds": 6.48,
+              "endSeconds": 10.48
+            }
+          ],
+          "recordingSimilarity": 0.96
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Opening chant and verse arrival",
+          "startSeconds": 0.05,
+          "endSeconds": 13.4,
+          "candidateTimes": [
+            1.751,
+            7.987,
+            11.733
+          ],
+          "evidence": "The chant has distinctive low attacks and the verse entrance agrees with the timed captions.",
+          "movement": "Start with a wide chant step, quick inside replies and an opening figure. Land the first verse on a visible return."
+        },
+        {
+          "label": "Title hook and next title hook",
+          "startSeconds": 23.9,
+          "endSeconds": 28.7,
+          "candidateTimes": [
+            25.108
+          ],
+          "evidence": "The official caption and Ogg transient agree on the first hook. Its waveform-matched return lands near 62.508 s.",
+          "movement": "Keep one body gesture for the title rhythm and widen the landing on its stressed beat."
+        },
+        {
+          "label": "Two exposed exclamations",
+          "startSeconds": 43.8,
+          "endSeconds": 46.6,
+          "candidateTimes": [
+            44.798,
+            45.008
+          ],
+          "evidence": "The official caption locates the first vocal exclamation around 44.958 s. The attacks bracket it. Compare the second around 57.534 s.",
+          "movement": "Give the exclamations a distinct sharp target with space or an opposite-side dodge only if the syllable clearly earns it."
+        },
+        {
+          "label": "Return of the title hook",
+          "startSeconds": 61.3,
+          "endSeconds": 65,
+          "candidateTimes": [
+            62.508
+          ],
+          "evidence": "The waveform and caption identify the repeated hook.",
+          "movement": "Keep the recognizable step and trade the upper hand on the return."
+        },
+        {
+          "label": "Sample and video ending",
+          "startSeconds": 82.9,
+          "endSeconds": 90.4,
+          "candidateTimes": [
+            84.329
+          ],
+          "evidence": "The official caption locates the closing sample. The same sound is marked near 34.465 s.",
+          "movement": "Repeat a short angular answer for the sample and release into the music-video tail."
+        }
+      ]
+    },
+    {
+      "videoId": "RNOTF-znQyw",
+      "source": "https://www.youtube.com/watch?v=RNOTF-znQyw",
+      "uploadTitle": "John Denver - Annie's Song (Official Audio)",
+      "uploadedBy": "JohnDenverVEVO",
+      "artist": "John Denver",
+      "title": "Annie's Song",
+      "audio": "audio/RNOTF-znQyw.ogg",
+      "cover": "covers/RNOTF-znQyw.png",
+      "coverSource": "https://i.ytimg.com/vi/RNOTF-znQyw/maxresdefault.jpg",
+      "output": "Songs/John Denver - Annie's Song (Master).synth",
+      "durationSeconds": 182.253424,
+      "sourceDurationSeconds": 182.253424,
+      "sourceStartCutSeconds": 0,
+      "sha256": "612ff02581d31b6bcf36938e2ccf4e900d81c24964d9aba50648048d18cd3621",
+      "coverSha256": "ed797894edd646147d8dd46dc4f4ae3ed643f606c096e526357a908e1ebf16c1",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 20.048,
+          "correlation": 0.999849,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 94.772,
+          "correlation": 0.999512,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 158.56,
+          "correlation": 0.999847,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "metadataSources": [
+        "https://www.musicnotes.com/sheetmusic/john-denver/annies-song/MN0204169_D5"
+      ],
+      "bpm": null,
+      "beatAnchorSeconds": null,
+      "beatsPerBar": 3,
+      "gridStatus": "variable timing guide",
+      "localTempoEstimate": 146.5,
+      "phaseCheckBand": "kick",
+      "tempoWindows": [
+        {
+          "startSeconds": 0,
+          "endSeconds": 15,
+          "estimatedBpm": 146.885,
+          "beatPhaseSeconds": 0.3421,
+          "strength": 0.996
+        },
+        {
+          "startSeconds": 12,
+          "endSeconds": 27,
+          "estimatedBpm": 146.45,
+          "beatPhaseSeconds": 0.2861,
+          "strength": 0.507
+        },
+        {
+          "startSeconds": 24,
+          "endSeconds": 39,
+          "estimatedBpm": 145.175,
+          "beatPhaseSeconds": 0.1133,
+          "strength": 0.497
+        },
+        {
+          "startSeconds": 36,
+          "endSeconds": 51,
+          "estimatedBpm": 145.455,
+          "beatPhaseSeconds": 0.1637,
+          "strength": 0.745
+        },
+        {
+          "startSeconds": 48,
+          "endSeconds": 63,
+          "estimatedBpm": 146.92,
+          "beatPhaseSeconds": 0.3027,
+          "strength": 0.644
+        },
+        {
+          "startSeconds": 60,
+          "endSeconds": 75,
+          "estimatedBpm": 145.895,
+          "beatPhaseSeconds": 0.2514,
+          "strength": 0.561
+        },
+        {
+          "startSeconds": 72,
+          "endSeconds": 87,
+          "estimatedBpm": 147.495,
+          "beatPhaseSeconds": 0.242,
+          "strength": 0.435
+        },
+        {
+          "startSeconds": 84,
+          "endSeconds": 99,
+          "estimatedBpm": 147.605,
+          "beatPhaseSeconds": 0.4051,
+          "strength": 0.305
+        },
+        {
+          "startSeconds": 96,
+          "endSeconds": 111,
+          "estimatedBpm": 147.235,
+          "beatPhaseSeconds": 0.1459,
+          "strength": 0.553
+        },
+        {
+          "startSeconds": 108,
+          "endSeconds": 123,
+          "estimatedBpm": 150.0,
+          "beatPhaseSeconds": 0.1659,
+          "strength": 0.294
+        },
+        {
+          "startSeconds": 120,
+          "endSeconds": 135,
+          "estimatedBpm": 149.995,
+          "beatPhaseSeconds": 0.0806,
+          "strength": 0.258
+        },
+        {
+          "startSeconds": 132,
+          "endSeconds": 147,
+          "estimatedBpm": 148.28,
+          "beatPhaseSeconds": 0.2252,
+          "strength": 0.344
+        },
+        {
+          "startSeconds": 144,
+          "endSeconds": 159,
+          "estimatedBpm": 147.94,
+          "beatPhaseSeconds": 0.1927,
+          "strength": 0.288
+        },
+        {
+          "startSeconds": 156,
+          "endSeconds": 171,
+          "estimatedBpm": 142.465,
+          "beatPhaseSeconds": 0.0207,
+          "strength": 0.318
+        },
+        {
+          "startSeconds": 168,
+          "endSeconds": 182.253,
+          "estimatedBpm": 147.845,
+          "beatPhaseSeconds": 0.1058,
+          "strength": 0.322
+        }
+      ],
+      "gridNotes": "The three-beat count begins with the recurring low guitar note near 0.938 s. Early and quiet passages have fewer sharp attacks. Use the separate pickup and ending cues when the pulse stretches.",
+      "mappingFocus": "Build a waltz-like step around the guitar and carry the vocal rise with sustained rails over two to three beats.",
+      "analysis": {
+        "onsets": "analysis/RNOTF-znQyw-onsets.csv",
+        "peaks": "analysis/RNOTF-znQyw-peaks.json",
+        "timing": "analysis/RNOTF-znQyw-timing.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.928,
+          "cue": "Quiet picking entrance"
+        },
+        {
+          "seconds": 8.4,
+          "cue": "First large lift"
+        },
+        {
+          "seconds": 38.3,
+          "cue": "Brighter section"
+        },
+        {
+          "seconds": 116.9,
+          "cue": "Upper layer lifts"
+        },
+        {
+          "seconds": 136.5,
+          "cue": "Larger return"
+        },
+        {
+          "seconds": 150.8,
+          "cue": "Short release"
+        },
+        {
+          "seconds": 157,
+          "cue": "Closing lift"
+        },
+        {
+          "seconds": 171.8,
+          "cue": "Final phrase eases"
+        },
+        {
+          "seconds": 176.2,
+          "cue": "Main audio fades"
+        }
+      ],
+      "standoutPeakTimes": [
+        8.935,
+        28.565,
+        33.534,
+        38.552,
+        43.446,
+        53.813,
+        58.682,
+        63.571,
+        67.227,
+        73.438,
+        78.342,
+        84.493,
+        99.16,
+        112.589,
+        131.636,
+        135.776,
+        158.809,
+        162.151,
+        170.592
+      ],
+      "phraseComparisons": [
+        {
+          "label": "Waltz phrase return",
+          "note": "Count in threes and align each phrase against the guitar and vocal onset.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 19.56,
+              "endSeconds": 23.56
+            },
+            {
+              "label": "Later",
+              "startSeconds": 39.4,
+              "endSeconds": 43.4
+            }
+          ],
+          "recordingSimilarity": 0.846
+        },
+        {
+          "label": "Later verse phrasing",
+          "note": "Compare the longer rise and release before deciding where to hold.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 55.0,
+              "endSeconds": 63.0
+            },
+            {
+              "label": "Later",
+              "startSeconds": 74.64,
+              "endSeconds": 82.64
+            }
+          ],
+          "recordingSimilarity": 0.717
+        }
+      ],
+      "timingReview": [
+        {
+          "startSeconds": 0.85,
+          "endSeconds": 12,
+          "label": "Opening guitar and vocal pickup"
+        },
+        {
+          "startSeconds": 69,
+          "endSeconds": 81,
+          "label": "Middle waltz"
+        },
+        {
+          "startSeconds": 143,
+          "endSeconds": 156,
+          "label": "Release and return"
+        },
+        {
+          "startSeconds": 163,
+          "endSeconds": 176,
+          "label": "Closing waltz and tail"
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Guitar opens into title verse",
+          "startSeconds": 0.5,
+          "endSeconds": 11,
+          "candidateTimes": [
+            0.938,
+            8.935
+          ],
+          "evidence": "Opening guitar bass anchors the waltz. The verse window comes from synced lyrics and a measured initial lift.",
+          "movement": "Step on the recurring bass note, carry the two lighter beats with the hands, and open the rail on the first vocal arc."
+        },
+        {
+          "label": "First verse return and held ending",
+          "startSeconds": 37.2,
+          "endSeconds": 45.8,
+          "candidateTimes": [
+            38.552,
+            43.446
+          ],
+          "evidence": "The lyric reference places the repeated opening line and the phrase ending here. Both time candidates are Ogg peaks.",
+          "movement": "Use the familiar three-beat step and let the held ending lower the rail into the next line."
+        },
+        {
+          "label": "Late reprise",
+          "startSeconds": 124,
+          "endSeconds": 132.5,
+          "candidateTimes": [
+            126.1,
+            131.636
+          ],
+          "evidence": "The synced lyric reference places the original verse’s return near 126 s. The Ogg supplies a later accented attack.",
+          "movement": "Recall the opening waltz with the other rail lead and give the reprise larger lateral travel."
+        },
+        {
+          "label": "Free release and closing lift",
+          "startSeconds": 149.6,
+          "endSeconds": 164,
+          "candidateTimes": [
+            150.443,
+            151.76,
+            152.868,
+            158.809,
+            162.151
+          ],
+          "evidence": "The timing guide records several free accents before the closing waltz returns.",
+          "movement": "Place the separated attacks directly on their music and restart the three-beat figure as the late section settles."
+        },
+        {
+          "label": "Final accented cadence",
+          "startSeconds": 168.9,
+          "endSeconds": 174,
+          "candidateTimes": [
+            170.592,
+            171.695
+          ],
+          "evidence": "The first time is a strong closing peak. The second is a softer attack in the free ending.",
+          "movement": "Land the last strong note with clear space and follow the smaller final attack into the release."
+        }
+      ]
+    },
+    {
+      "videoId": "ho7wc9PGGE0",
+      "source": "https://www.youtube.com/watch?v=ho7wc9PGGE0",
+      "uploadTitle": "Shooting Superstars - The White Panda",
+      "uploadedBy": "the09th",
+      "artist": "The White Panda",
+      "title": "Shooting Superstars",
+      "audio": "audio/ho7wc9PGGE0.ogg",
+      "cover": "covers/ho7wc9PGGE0.png",
+      "coverSource": "https://i.ytimg.com/vi/ho7wc9PGGE0/mqdefault.jpg",
+      "output": "Songs/The White Panda - Shooting Superstars (Master).synth",
+      "durationSeconds": 200.190862,
+      "sourceDurationSeconds": 200.190862,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2dcca88802566bb72cf0c28360c34347d52bf2afa48ae896f7057b1edc65ffa8",
+      "coverSha256": "567459b12d218a7c444418c42f10bdf7066d65de31e542d27ce642586fdabe07",
+      "explicit": null,
+      "waveformChecks": [
+        {
+          "seconds": 22.021,
+          "correlation": 0.999258,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 104.099,
+          "correlation": 0.998683,
+          "lagSamplesAt12000Hz": 0
+        },
+        {
+          "seconds": 174.166,
+          "correlation": 0.998591,
+          "lagSamplesAt12000Hz": 0
+        }
+      ],
+      "metadataSources": [
+        "https://www.youtube.com/channel/UCiHZRVCjHuOAYeQr4ifHghA"
+      ],
+      "bpm": 124.965,
+      "beatAnchorSeconds": 0.412,
+      "beatsPerBar": 4,
+      "gridStatus": "provisional",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 16.24,
+          "endSeconds": 32.24,
+          "matches": 31,
+          "medianOffsetMs": 5.8,
+          "iqrMs": 3.7
+        },
+        {
+          "startSeconds": 88.0,
+          "endSeconds": 104.0,
+          "matches": 33,
+          "medianOffsetMs": -11.6,
+          "iqrMs": 6.1
+        },
+        {
+          "startSeconds": 159.76,
+          "endSeconds": 175.76,
+          "matches": 34,
+          "medianOffsetMs": -7.8,
+          "iqrMs": 8.3
+        }
+      ],
+      "gridNotes": "The opening pulse and longer synth pattern agree near 124.965 BPM. Later sections have weaker onset matches in the same band. Check the bass and backbeat before locking the final phrases.",
+      "mappingFocus": "Establish the synth pulse with a repeatable step and open up the stronger mashup entries around 0:24 and 2:31.",
+      "analysis": {
+        "beats": "analysis/ho7wc9PGGE0-beats.json",
+        "bars": "analysis/ho7wc9PGGE0-bars.txt",
+        "peaks": "analysis/ho7wc9PGGE0-peaks.json"
+      },
+      "landmarks": [
+        {
+          "seconds": 0.412,
+          "cue": "First synth pulse"
+        },
+        {
+          "seconds": 8.9,
+          "cue": "First low-end lift"
+        },
+        {
+          "seconds": 23.8,
+          "cue": "Fuller entry"
+        },
+        {
+          "seconds": 62.9,
+          "cue": "Percussion color changes"
+        },
+        {
+          "seconds": 99.8,
+          "cue": "Midrange softens"
+        },
+        {
+          "seconds": 111.3,
+          "cue": "Low-end break"
+        },
+        {
+          "seconds": 116.5,
+          "cue": "Bass starts to return"
+        },
+        {
+          "seconds": 150.6,
+          "cue": "Late low-end lift"
+        },
+        {
+          "seconds": 182.9,
+          "cue": "Texture thins"
+        },
+        {
+          "seconds": 193.5,
+          "cue": "Main audio tail"
+        }
+      ],
+      "standoutPeakTimes": [
+        0.424,
+        4.265,
+        12.422,
+        17.221,
+        23.462,
+        28.745,
+        32.581,
+        47.941,
+        55.145,
+        63.306,
+        66.663,
+        70.505,
+        74.825,
+        78.661,
+        82.024,
+        89.701,
+        150.204
+      ],
+      "phraseComparisons": [
+        {
+          "label": "First fuller mashup passage",
+          "note": "Settle the player into the synth pattern, then repeat the movement under the next entry.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 23.84,
+              "endSeconds": 31.84
+            },
+            {
+              "label": "Later",
+              "startSeconds": 39.2,
+              "endSeconds": 47.2
+            }
+          ],
+          "recordingSimilarity": 0.84
+        },
+        {
+          "label": "Late low-end lift",
+          "note": "Bring back the larger landing when the low end opens again.",
+          "excerpts": [
+            {
+              "label": "Earlier",
+              "startSeconds": 150.6,
+              "endSeconds": 154.6
+            },
+            {
+              "label": "Later",
+              "startSeconds": 173.64,
+              "endSeconds": 177.64
+            }
+          ],
+          "recordingSimilarity": 0.886
+        }
+      ],
+      "signatureCues": [
+        {
+          "label": "Recognizable synth pulse",
+          "startSeconds": 0,
+          "endSeconds": 9.5,
+          "candidateTimes": [
+            0.424,
+            4.265
+          ],
+          "evidence": "The two selected peaks mark the recurring synth figure. The acoustic intro repeat appears again around eight seconds.",
+          "movement": "Teach the synth rhythm as a recognizable high-low hand change and begin traveling when the bass fills in."
+        },
+        {
+          "label": "Full mashup entry",
+          "startSeconds": 22.5,
+          "endSeconds": 29.3,
+          "candidateTimes": [
+            23.462,
+            28.745
+          ],
+          "evidence": "Two recorded peaks bracket the fuller entry. The artist’s upload identifies the Eminem and Bag Raiders layers.",
+          "movement": "Give the synth its own short gesture while the rap rhythm drives the answering hand and body step."
+        },
+        {
+          "label": "Low-end break and return",
+          "startSeconds": 108.8,
+          "endSeconds": 119,
+          "candidateTimes": [
+            111.3,
+            116.5
+          ],
+          "evidence": "The low-band envelope drops and comes back across these sections.",
+          "movement": "Let the voice lead the break and bring the old synth shape back as a lower, compact rail."
+        },
+        {
+          "label": "Late low-end lift",
+          "startSeconds": 148.9,
+          "endSeconds": 155,
+          "candidateTimes": [
+            150.204
+          ],
+          "evidence": "Measured low-end standout. The later passage around 173.64 s matches the same texture.",
+          "movement": "Use the largest side landing on the lift and return the synth figure before the finish."
+        }
+      ]
+    }
+  ],
+  "reviewCommand": "python \"Chart Prep/dance_preview.py\" --upcoming",
+  "phraseComparisonMethod": "Excerpt times are relative to the Ogg. Similarity is the mean frame similarity of bass pitch, midrange pitch and band onsets at the selected offset. Use the excerpts to check hook identity and bar boundaries by ear.",
+  "variableTimingMethod": "The timing guides store elapsed Ogg seconds for each subdivision and preserve gaps for free timing. Their beat times support authoring and meter review in the local player.",
+  "signatureCueMethod": "Cue windows come from the prepared Ogg, compared passages, captions or synchronized lyric references. Candidate times may be measured attacks or lyric placement estimates as stated in each cue. Confirm the exact syllable or audible attack before adding a chart musicalCue."
+}

@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "audioSha256": "882a3129bf2d47ee14121d00a97fbe10a8c2f67d693113feea1640b9ce406070",
+ "bpm": 96,
+ "anchor": 0.482,
+ "videoId": "E2oArmXzPfo",
+ "changes": [
+  {
+   "bar": 1,
+   "time": 2.982,
+   "score": 1.3,
+   "kind": "new texture"
+  },
+  {
+   "bar": 8,
+   "time": 20.482,
+   "score": 1.67,
+   "kind": "beat in"
+  },
+  {
+   "bar": 24,
+   "time": 60.482,
+   "score": 0.97,
+   "kind": "new texture"
+  },
+  {
+   "bar": 32,
+   "time": 80.482,
+   "score": 1.15,
+   "kind": "new texture"
+  },
+  {
+   "bar": 64,
+   "time": 160.482,
+   "score": 1.23,
+   "kind": "beat in"
+  },
+  {
+   "bar": 88,
+   "time": 220.482,
+   "score": 1.04,
+   "kind": "new texture"
+  },
+  {
+   "bar": 112,
+   "time": 280.482,
+   "score": 3.76,
+   "kind": "voice out, beat out, quieter"
+  }
+ ]
+}

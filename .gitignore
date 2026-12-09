@@ -1,0 +1,33 @@
+# Copyrighted or third-party content: never publish (this repository is public)
+# Song audio and video
+*.ogg
+*.mp3
+*.wav
+*.m4a
+*.opus
+*.flac
+*.webm
+*.mp4
+# Game packages bundle the audio and cover art
+*.synth
+# Archives hold earlier packages
+*.zip
+# Album covers
+*.png
+*.jpg
+*.jpeg
+*.webp
+Chart Prep/audio/
+Chart Prep/covers/
+Headset test/
+
+# The Synth Riders editor's custom-song zip password: kept local, imported from zip_key.py
+Chart Prep/zip_key.py
+
+# Environments, caches and local settings
+.venv/
+__pycache__/
+*.pyc
+.env
+.claude/settings.local.json
+.idea/

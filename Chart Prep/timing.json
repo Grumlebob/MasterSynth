@@ -1,0 +1,941 @@
+{
+  "timebase": "Seconds from the prepared Ogg. Verify beat phase and bar number before authoring. Landmark times are audition cues.",
+  "audioFormat": "Ogg Vorbis, 44.1 kHz stereo",
+  "comparison": {
+    "videoId": "E2oArmXzPfo",
+    "artist": "Sebastian Gampl",
+    "title": "Under Control (feat. Tommy Reeve)",
+    "audio": "audio/E2oArmXzPfo.ogg",
+    "audioName": "Under Control.ogg",
+    "output": "Songs/Sebastian Gampl - Under Control (Master).synth",
+    "durationSeconds": 286.451519,
+    "bpm": 96,
+    "beatAnchorSeconds": 0.46875,
+    "sha256": "882a3129bf2d47ee14121d00a97fbe10a8c2f67d693113feea1640b9ce406070",
+    "explicit": false,
+    "landmarks": [
+      {
+        "seconds": 20.46875,
+        "cue": "Drums enter"
+      },
+      {
+        "seconds": 60.46875,
+        "cue": "First hook"
+      },
+      {
+        "seconds": 120.46875,
+        "cue": "Hook returns"
+      },
+      {
+        "seconds": 160.46875,
+        "cue": "Instrumental"
+      },
+      {
+        "seconds": 220.46875,
+        "cue": "Vocal returns"
+      },
+      {
+        "seconds": 240.46875,
+        "cue": "Final hook"
+      }
+    ]
+  },
+  "tracks": [
+    {
+      "videoId": "zOVkU-P3SyA",
+      "source": "https://www.youtube.com/watch?v=zOVkU-P3SyA",
+      "artist": "Connor Price & Nic D",
+      "title": "Too Easy",
+      "audio": "audio/zOVkU-P3SyA.ogg",
+      "output": "Songs/Connor Price & Nic D - Too Easy (Master).synth",
+      "durationSeconds": 136.277914,
+      "sourceDurationSeconds": 136.277914,
+      "sourceStartCutSeconds": 0,
+      "sha256": "aefb58a574d12a27694fcf00ceaae6e4e4fb00dfa69b8c4ab509ac4b67f87bba",
+      "bpm": 110,
+      "beatAnchorSeconds": 17.465,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Vocal intro"
+        },
+        {
+          "seconds": 17.46,
+          "cue": "Drums and bass"
+        },
+        {
+          "seconds": 43.65,
+          "cue": "First hook"
+        },
+        {
+          "seconds": 61.1,
+          "cue": "Reset"
+        },
+        {
+          "seconds": 69.83,
+          "cue": "Groove returns"
+        },
+        {
+          "seconds": 87.28,
+          "cue": "Vocal change"
+        },
+        {
+          "seconds": 104.74,
+          "cue": "Pre-hook"
+        },
+        {
+          "seconds": 113.47,
+          "cue": "Final hook"
+        },
+        {
+          "seconds": 129.84,
+          "cue": "Last musical hits"
+        }
+      ]
+    },
+    {
+      "videoId": "q604eed4ad0",
+      "source": "https://www.youtube.com/watch?v=q604eed4ad0",
+      "artist": "Kanye West",
+      "title": "BLKKK SKKKN HEAD",
+      "audio": "audio/q604eed4ad0.ogg",
+      "output": "Songs/Kanye West - BLKKK SKKKN HEAD (Master).synth",
+      "durationSeconds": 192.90034,
+      "sourceDurationSeconds": 225.21034,
+      "sourceStartCutSeconds": 32.31,
+      "sha256": "3f8ad5fb134fd08d5277f073bfa04556b3a8b6e2732714224999ecabc0109192",
+      "bpm": 130.128,
+      "beatAnchorSeconds": 55.355,
+      "explicit": true,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Music entrance after trim"
+        },
+        {
+          "seconds": 3.79,
+          "cue": "First heavy percussion"
+        },
+        {
+          "seconds": 26.12,
+          "cue": "Vocal verse"
+        },
+        {
+          "seconds": 55.36,
+          "cue": "First heavy vocal return"
+        },
+        {
+          "seconds": 71.49,
+          "cue": "Vocal bridge"
+        },
+        {
+          "seconds": 83.02,
+          "cue": "Break"
+        },
+        {
+          "seconds": 92.24,
+          "cue": "Second heavy vocal return"
+        },
+        {
+          "seconds": 107.0,
+          "cue": "Second verse"
+        },
+        {
+          "seconds": 129.59,
+          "cue": "Build"
+        },
+        {
+          "seconds": 136.51,
+          "cue": "Final heavy vocal return"
+        },
+        {
+          "seconds": 151.58,
+          "cue": "Vocal bridge reprise"
+        },
+        {
+          "seconds": 168.02,
+          "cue": "Repeated ending vocal"
+        },
+        {
+          "seconds": 187.16,
+          "cue": "Audio cutoff"
+        }
+      ]
+    },
+    {
+      "videoId": "mHodVJy4eXQ",
+      "source": "https://www.youtube.com/watch?v=mHodVJy4eXQ",
+      "artist": "Aerovibe",
+      "title": "Yale Yale",
+      "audio": "audio/mHodVJy4eXQ.ogg",
+      "output": "Songs/Aerovibe - Yale Yale (Master).synth",
+      "durationSeconds": 140.815964,
+      "sourceDurationSeconds": 140.815964,
+      "sourceStartCutSeconds": 0,
+      "sha256": "3e89938c3a6bd77e344fc1aadc7eaef765120f111827d4991008ba6d039d9d7e",
+      "bpm": 124.1,
+      "beatAnchorSeconds": 44.47,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 1.94,
+          "cue": "Opening change"
+        },
+        {
+          "seconds": 9.8,
+          "cue": "Lift"
+        },
+        {
+          "seconds": 22.27,
+          "cue": "Second opening phrase"
+        },
+        {
+          "seconds": 36.39,
+          "cue": "Build"
+        },
+        {
+          "seconds": 44.47,
+          "cue": "First drop"
+        },
+        {
+          "seconds": 59.04,
+          "cue": "Drop changes"
+        },
+        {
+          "seconds": 88.92,
+          "cue": "Break"
+        },
+        {
+          "seconds": 90.88,
+          "cue": "Second drop"
+        },
+        {
+          "seconds": 106.6,
+          "cue": "Contrast"
+        },
+        {
+          "seconds": 123.76,
+          "cue": "Late drop family"
+        },
+        {
+          "seconds": 139.71,
+          "cue": "Finish"
+        }
+      ]
+    },
+    {
+      "videoId": "6xoB4ZiKKn0",
+      "source": "https://www.youtube.com/watch?v=6xoB4ZiKKn0",
+      "artist": "Sidhu Moose Wala",
+      "title": "The Last Ride",
+      "audio": "audio/6xoB4ZiKKn0.ogg",
+      "output": "Songs/Sidhu Moose Wala - The Last Ride (Master).synth",
+      "durationSeconds": 275.226122,
+      "sourceDurationSeconds": 275.226122,
+      "sourceStartCutSeconds": 0,
+      "sha256": "3a77749551b52a4f1b68b81c557bbcaedefff85cef62e9452d24aa2d8010e008",
+      "bpm": 89,
+      "beatAnchorSeconds": 19.7,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 9.58,
+          "cue": "First audible atmosphere"
+        },
+        {
+          "seconds": 18.36,
+          "cue": "Vocal pickup"
+        },
+        {
+          "seconds": 19.7,
+          "cue": "First solid drum pulse"
+        },
+        {
+          "seconds": 33.18,
+          "cue": "Vocal phrase family"
+        },
+        {
+          "seconds": 56.1,
+          "cue": "New vocal run"
+        },
+        {
+          "seconds": 73.63,
+          "cue": "Hook phrase"
+        },
+        {
+          "seconds": 84.08,
+          "cue": "Pocket"
+        },
+        {
+          "seconds": 100.6,
+          "cue": "Vocal phrase return"
+        },
+        {
+          "seconds": 115.38,
+          "cue": "Lighter passage"
+        },
+        {
+          "seconds": 133.63,
+          "cue": "Hook family"
+        },
+        {
+          "seconds": 162.62,
+          "cue": "Hook phrase return"
+        },
+        {
+          "seconds": 173.07,
+          "cue": "Pocket"
+        },
+        {
+          "seconds": 189.59,
+          "cue": "Vocal phrase return"
+        },
+        {
+          "seconds": 204.38,
+          "cue": "Pocket"
+        },
+        {
+          "seconds": 224.28,
+          "cue": "Late vocal"
+        },
+        {
+          "seconds": 267.45,
+          "cue": "Ending"
+        }
+      ]
+    },
+    {
+      "videoId": "vHbnvS3Dxk8",
+      "source": "https://www.youtube.com/watch?v=vHbnvS3Dxk8",
+      "artist": "DJ Fabio & Moon",
+      "title": "Money For Nothing",
+      "audio": "audio/vHbnvS3Dxk8.ogg",
+      "output": "Songs/DJ Fabio & Moon - Money For Nothing (Master).synth",
+      "durationSeconds": 294.173605,
+      "sourceDurationSeconds": 294.173605,
+      "sourceStartCutSeconds": 0,
+      "sha256": "3ae7a606a82bf0b01c8e29c879cb4f1a3ea55fb1b6c83160d1af0f99aec9b572",
+      "bpm": 140,
+      "beatAnchorSeconds": 1.9,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 1.9,
+          "cue": "Full kick entry"
+        },
+        {
+          "seconds": 15.61,
+          "cue": "Groove return"
+        },
+        {
+          "seconds": 27.61,
+          "cue": "Change"
+        },
+        {
+          "seconds": 56.76,
+          "cue": "Break and build"
+        },
+        {
+          "seconds": 70.47,
+          "cue": "Main groove motif"
+        },
+        {
+          "seconds": 97.9,
+          "cue": "Long breakdown"
+        },
+        {
+          "seconds": 137.76,
+          "cue": "Build layers"
+        },
+        {
+          "seconds": 152.76,
+          "cue": "Second build change"
+        },
+        {
+          "seconds": 166.47,
+          "cue": "Heavy groove return"
+        },
+        {
+          "seconds": 221.33,
+          "cue": "Late break"
+        },
+        {
+          "seconds": 235.04,
+          "cue": "Main groove motif return"
+        },
+        {
+          "seconds": 260.76,
+          "cue": "Late variation"
+        },
+        {
+          "seconds": 289.9,
+          "cue": "Ending percussion"
+        }
+      ]
+    },
+    {
+      "videoId": "tK1k3IYmlUE",
+      "source": "https://www.youtube.com/watch?v=tK1k3IYmlUE",
+      "artist": "The xx",
+      "title": "I Dare You",
+      "audio": "audio/tK1k3IYmlUE.ogg",
+      "output": "Songs/The xx - I Dare You (Master).synth",
+      "durationSeconds": 233.301043,
+      "sourceDurationSeconds": 233.301043,
+      "sourceStartCutSeconds": 0,
+      "sha256": "80b1df80d1de83ffe5c6944883aaa044c473433430f979b0a103b7edead248a8",
+      "bpm": 126,
+      "beatAnchorSeconds": 0.042,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0.042,
+          "cue": "Opening pulse"
+        },
+        {
+          "seconds": 32.9,
+          "cue": "Vocal and arrangement change"
+        },
+        {
+          "seconds": 38.61,
+          "cue": "Opening hook gesture"
+        },
+        {
+          "seconds": 48.14,
+          "cue": "Wider passage"
+        },
+        {
+          "seconds": 64.02,
+          "cue": "Texture change"
+        },
+        {
+          "seconds": 88.61,
+          "cue": "Reset"
+        },
+        {
+          "seconds": 109.09,
+          "cue": "Vocal passage return"
+        },
+        {
+          "seconds": 114.8,
+          "cue": "Hook return"
+        },
+        {
+          "seconds": 130.04,
+          "cue": "Lighter bridge"
+        },
+        {
+          "seconds": 152.9,
+          "cue": "Full return"
+        },
+        {
+          "seconds": 184.8,
+          "cue": "Late hook"
+        },
+        {
+          "seconds": 199.0,
+          "cue": "Closing pulse"
+        },
+        {
+          "seconds": 229.14,
+          "cue": "Ending"
+        }
+      ]
+    },
+    {
+      "videoId": "HBr8N-MyU_w",
+      "source": "https://www.youtube.com/watch?v=HBr8N-MyU_w",
+      "artist": "The White Panda",
+      "title": "Hustlin’ Pirates",
+      "audio": "audio/HBr8N-MyU_w.ogg",
+      "output": "Songs/The White Panda - Hustlin’ Pirates (Master).synth",
+      "durationSeconds": 124.853696,
+      "sourceDurationSeconds": 124.853696,
+      "sourceStartCutSeconds": 0,
+      "sha256": "62011f0a51f38bf52943b2f42c4e1f82d485dfa2b03e2513246c6041e9615e69",
+      "bpm": 131.2,
+      "beatAnchorSeconds": 37.11,
+      "explicit": true,
+      "landmarks": [
+        {
+          "seconds": 3.52,
+          "cue": "Early accent"
+        },
+        {
+          "seconds": 33.45,
+          "cue": "Vocal build"
+        },
+        {
+          "seconds": 37.11,
+          "cue": "Chopped hook"
+        },
+        {
+          "seconds": 51.74,
+          "cue": "Hook opens"
+        },
+        {
+          "seconds": 64.09,
+          "cue": "Lighter verse"
+        },
+        {
+          "seconds": 93.82,
+          "cue": "Pickup"
+        },
+        {
+          "seconds": 95.65,
+          "cue": "Chopped hook return"
+        },
+        {
+          "seconds": 110.28,
+          "cue": "Hook opens again"
+        },
+        {
+          "seconds": 122.49,
+          "cue": "Late accent"
+        }
+      ]
+    },
+    {
+      "videoId": "vLim2Uxn5DM",
+      "source": "https://www.youtube.com/watch?v=vLim2Uxn5DM",
+      "artist": "Kongsted",
+      "title": "Whine Dat (feat. Andre “GC” Fennell)",
+      "audio": "audio/vLim2Uxn5DM.ogg",
+      "output": "Songs/Kongsted - Whine Dat (feat. Andre “GC” Fennell) (Master).synth",
+      "durationSeconds": 182.439184,
+      "sourceDurationSeconds": 182.439184,
+      "sourceStartCutSeconds": 0,
+      "sha256": "54c986b77b0b3c7fa8d377e233d54c80a89d1ce19d87f69d844749185e34cc3a",
+      "bpm": 126,
+      "beatAnchorSeconds": 7.615,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Opening"
+        },
+        {
+          "seconds": 7.62,
+          "cue": "Full beat"
+        },
+        {
+          "seconds": 23.33,
+          "cue": "Vocal section"
+        },
+        {
+          "seconds": 36.19,
+          "cue": "Build"
+        },
+        {
+          "seconds": 38.2,
+          "cue": "Drop attack"
+        },
+        {
+          "seconds": 53.81,
+          "cue": "Drop family repeats"
+        },
+        {
+          "seconds": 69.34,
+          "cue": "First release"
+        },
+        {
+          "seconds": 76.19,
+          "cue": "Groove return"
+        },
+        {
+          "seconds": 92.38,
+          "cue": "Vocal reset"
+        },
+        {
+          "seconds": 104.76,
+          "cue": "Build returns"
+        },
+        {
+          "seconds": 106.77,
+          "cue": "Second drop attack"
+        },
+        {
+          "seconds": 122.38,
+          "cue": "Second drop continues"
+        },
+        {
+          "seconds": 158.09,
+          "cue": "Final build"
+        },
+        {
+          "seconds": 160.11,
+          "cue": "Final big attack"
+        },
+        {
+          "seconds": 175.95,
+          "cue": "Music cutoff"
+        }
+      ]
+    },
+    {
+      "videoId": "zrFI2gJSuwA",
+      "source": "https://www.youtube.com/watch?v=zrFI2gJSuwA",
+      "artist": "Madcon",
+      "title": "Beggin’",
+      "audio": "audio/zrFI2gJSuwA.ogg",
+      "output": "Songs/Madcon - Beggin’ (Master).synth",
+      "durationSeconds": 223.817143,
+      "sourceDurationSeconds": 223.817143,
+      "sourceStartCutSeconds": 0,
+      "sha256": "480ed059416e542a713c95f0b4b01b67c464f46081b9ce1e8748d2b6ea6b8a18",
+      "bpm": 129,
+      "beatAnchorSeconds": 22.79,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 1.58,
+          "cue": "Opening sound"
+        },
+        {
+          "seconds": 14.2,
+          "cue": "Opening vocals"
+        },
+        {
+          "seconds": 22.79,
+          "cue": "Full pulse"
+        },
+        {
+          "seconds": 32.09,
+          "cue": "Hook"
+        },
+        {
+          "seconds": 46.51,
+          "cue": "Verse"
+        },
+        {
+          "seconds": 76.74,
+          "cue": "Hook returns"
+        },
+        {
+          "seconds": 92.56,
+          "cue": "Texture change"
+        },
+        {
+          "seconds": 107.91,
+          "cue": "Verse returns"
+        },
+        {
+          "seconds": 143.72,
+          "cue": "Hook returns again"
+        },
+        {
+          "seconds": 157.67,
+          "cue": "Break"
+        },
+        {
+          "seconds": 184.65,
+          "cue": "Late hook"
+        },
+        {
+          "seconds": 199.53,
+          "cue": "Final hook"
+        },
+        {
+          "seconds": 213.49,
+          "cue": "Music outro"
+        }
+      ]
+    },
+    {
+      "videoId": "pPw_izFr5PA",
+      "source": "https://www.youtube.com/watch?v=pPw_izFr5PA",
+      "artist": "6ix9ine",
+      "title": "GOOBA",
+      "audio": "audio/pPw_izFr5PA.ogg",
+      "output": "Songs/6ix9ine - GOOBA (Master).synth",
+      "durationSeconds": 148.793469,
+      "sourceDurationSeconds": 148.793469,
+      "sourceStartCutSeconds": 0,
+      "sha256": "b646b13e954095855bc270c7e1e9bedc284530291b80d11212045796304ed196",
+      "bpm": 89,
+      "beatAnchorSeconds": 5.495,
+      "explicit": true,
+      "landmarks": [
+        {
+          "seconds": 5.495,
+          "cue": "Main beat"
+        },
+        {
+          "seconds": 27.07,
+          "cue": "Vocal change"
+        },
+        {
+          "seconds": 31.96,
+          "cue": "Answer"
+        },
+        {
+          "seconds": 59.25,
+          "cue": "Punctuation"
+        },
+        {
+          "seconds": 70.21,
+          "cue": "Punctuation"
+        },
+        {
+          "seconds": 81.0,
+          "cue": "Main beat return"
+        },
+        {
+          "seconds": 90.44,
+          "cue": "Section change"
+        },
+        {
+          "seconds": 104.6,
+          "cue": "Strong attack"
+        },
+        {
+          "seconds": 124.15,
+          "cue": "Late strong attack"
+        },
+        {
+          "seconds": 135.14,
+          "cue": "Music cutoff"
+        }
+      ]
+    },
+    {
+      "videoId": "DkWqeSZYl1c",
+      "source": "https://www.youtube.com/watch?v=DkWqeSZYl1c",
+      "artist": "DROELOE",
+      "title": "Only Be Me",
+      "audio": "audio/DkWqeSZYl1c.ogg",
+      "output": "Songs/DROELOE - Only Be Me (Master).synth",
+      "durationSeconds": 208.329433,
+      "sourceDurationSeconds": 208.329433,
+      "sourceStartCutSeconds": 0,
+      "sha256": "d726236c2a2ee18d620a51b9ed0c6c38a368519a9dedb7f948f2fd8d4b8a3aa6",
+      "bpm": 140,
+      "beatAnchorSeconds": 68.683,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 6.56,
+          "cue": "Intro lift"
+        },
+        {
+          "seconds": 14.3,
+          "cue": "Lead vocal"
+        },
+        {
+          "seconds": 40.2,
+          "cue": "Repeated vocal lines"
+        },
+        {
+          "seconds": 65.42,
+          "cue": "Suspense"
+        },
+        {
+          "seconds": 68.683,
+          "cue": "First drop attack"
+        },
+        {
+          "seconds": 96.28,
+          "cue": "Drop release"
+        },
+        {
+          "seconds": 107.06,
+          "cue": "Lighter groove"
+        },
+        {
+          "seconds": 123.4,
+          "cue": "Lead vocal returns"
+        },
+        {
+          "seconds": 136.2,
+          "cue": "Repeated vocal lines return"
+        },
+        {
+          "seconds": 161.72,
+          "cue": "Second build"
+        },
+        {
+          "seconds": 164.686,
+          "cue": "Second drop attack"
+        },
+        {
+          "seconds": 192.3,
+          "cue": "Drop release"
+        },
+        {
+          "seconds": 205.43,
+          "cue": "Ending"
+        }
+      ]
+    },
+    {
+      "videoId": "6IePXKswTmU",
+      "source": "https://www.youtube.com/watch?v=6IePXKswTmU",
+      "artist": "KREAM",
+      "title": "Water (feat. ZOHARA)",
+      "audio": "audio/6IePXKswTmU.ogg",
+      "output": "Songs/KREAM - Water (feat. ZOHARA) (Master).synth",
+      "durationSeconds": 192.911383,
+      "sourceDurationSeconds": 192.911383,
+      "sourceStartCutSeconds": 0,
+      "sha256": "5e4a9f3e0148766fbc118048440384a66fc24d83223a5bf9f9d23dca309fc353",
+      "bpm": 122,
+      "beatAnchorSeconds": 55.385,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 8.18,
+          "cue": "Early groove"
+        },
+        {
+          "seconds": 37.68,
+          "cue": "Build"
+        },
+        {
+          "seconds": 55.205,
+          "cue": "First low attack"
+        },
+        {
+          "seconds": 55.385,
+          "cue": "Drop landmark"
+        },
+        {
+          "seconds": 86.86,
+          "cue": "First drop releases"
+        },
+        {
+          "seconds": 93.51,
+          "cue": "Vocal and groove change"
+        },
+        {
+          "seconds": 124.24,
+          "cue": "Second build"
+        },
+        {
+          "seconds": 141.758,
+          "cue": "Second low attack"
+        },
+        {
+          "seconds": 141.95,
+          "cue": "Drop landmark returns"
+        },
+        {
+          "seconds": 189.0,
+          "cue": "Music cutoff"
+        }
+      ]
+    },
+    {
+      "videoId": "rPTLckV6caA",
+      "source": "https://www.youtube.com/watch?v=rPTLckV6caA",
+      "artist": "Johnny Orlando",
+      "title": "Last Summer",
+      "audio": "audio/rPTLckV6caA.ogg",
+      "output": "Songs/Johnny Orlando - Last Summer (Master).synth",
+      "durationSeconds": 155.66932,
+      "sourceDurationSeconds": 155.66932,
+      "sourceStartCutSeconds": 0,
+      "sha256": "4f087de8a6564409542994f7c2454f568de9cd47a013709b78a99ce5358448d9",
+      "bpm": 85.995,
+      "beatAnchorSeconds": 0.586,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0.586,
+          "cue": "Opening attack"
+        },
+        {
+          "seconds": 5.7,
+          "cue": "First layer change"
+        },
+        {
+          "seconds": 16.3,
+          "cue": "First large bass entry"
+        },
+        {
+          "seconds": 39.7,
+          "cue": "Percussion fills out"
+        },
+        {
+          "seconds": 62.4,
+          "cue": "Bass drops back"
+        },
+        {
+          "seconds": 72,
+          "cue": "Percussion returns"
+        },
+        {
+          "seconds": 83.8,
+          "cue": "Second large bass entry"
+        },
+        {
+          "seconds": 116.7,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 140.5,
+          "cue": "Outro eases"
+        }
+      ],
+      "audioName": "Last Summer.ogg"
+    },
+    {
+      "videoId": "L53gjP-TtGE",
+      "source": "https://www.youtube.com/watch?v=L53gjP-TtGE",
+      "artist": "Kanye West",
+      "title": "POWER",
+      "audio": "audio/L53gjP-TtGE.ogg",
+      "output": "Songs/Kanye West - POWER (Master).synth",
+      "durationSeconds": 102.341973,
+      "sourceDurationSeconds": 102.341973,
+      "sourceStartCutSeconds": 0,
+      "sha256": "afb773ed80ab9a7c348dee878bf1bd60118ace80bd3972a01a19a3cbee8c80de",
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0.181,
+          "cue": "Opening chant pattern"
+        },
+        {
+          "seconds": 11.749,
+          "cue": "Verse one caption"
+        },
+        {
+          "seconds": 25.124,
+          "cue": "First title hook caption"
+        },
+        {
+          "seconds": 34.465,
+          "cue": "Exposed sample"
+        },
+        {
+          "seconds": 37.874,
+          "cue": "Verse two caption"
+        },
+        {
+          "seconds": 44.958,
+          "cue": "First vocal exclamation caption"
+        },
+        {
+          "seconds": 57.534,
+          "cue": "Second vocal exclamation caption"
+        },
+        {
+          "seconds": 62.572,
+          "cue": "Title hook returns"
+        },
+        {
+          "seconds": 84.329,
+          "cue": "Closing sample caption"
+        },
+        {
+          "seconds": 90.05,
+          "cue": "Main audio tail"
+        }
+      ],
+      "bpm": 77,
+      "beatAnchorSeconds": 0.181,
+      "audioName": "POWER.ogg"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+Johnny Orlando - Last Summer | 85.995 BPM | anchor 0.586s | beat 0.69771s | bar 2.7909s | audio 155.669s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars    0-  15 (   0.59s):   +9.2 ms  IQR  13.4  n=24
+  bars   16-  31 (  45.24s):   +7.9 ms  IQR   9.5  n=34
+  bars   32-  47 (  89.89s):   +1.1 ms  IQR  26.0  n=44
+  bars   48-  63 ( 134.55s):   -8.2 ms  IQR  19.6  n=7
+
+bar    0    0.586s |v...|....|....|....| / v.. ... ... ...  0.12 ###
+bar    1    3.377s |....|....|....|....| / ... ... ... ...  0.14 ####
+bar    2    6.168s |vss.|sskh|hhks|s.vs| / vS. s.h hhs s..  0.29 ########
+bar    3    8.959s |h.k.|v.k.|v.k.|..v.| / hv. v.. v.. ...  0.21 ######
+bar    4   11.749s |KsSs|KvKs|..K.|K.Kh| / K.. Kv. ..k Ks.  0.36 ##########
+bar    5   14.540s |K.S.|S.KK|h.K.|K...| / Kv. S.s h.k K..  0.28 ########
+bar    6   17.331s |KKkk|K.SK|KkKS|Ssv.| / Kk. K.h KKK S.s  0.68 ####################
+bar    7   20.122s |KsSk|S.SK|KSKv|Ssvv| / Ksk Ss. KKK S.v  0.57 #################
+bar    8   22.913s |KKKv|S.SK|sSKK|KsS.| / KK. Ss. s.k K.v  0.47 ##############
+bar    9   25.704s |KKKK|KsSK|KSKK|K.S.| / KKK Kss K.K Kss  0.48 ##############
+bar   10   28.495s |KKk.|Ssss|SkKk|SvSS| / KK. Svs SSK SsS  0.52 ###############
+bar   11   31.285s |KKk.|S.Ss|vsKK|KsS.| / KKk SSs vsK Khv  0.52 ###############
+bar   12   34.076s |Kks.|S.SS|ssKK|SskK| / Kkk S.s s.K Ssk  0.55 ################
+bar   13   36.867s |Kkk.|S.vK|h.s.|..ss| / Kks S.s h.. ..s  0.32 #########
+bar   14   39.658s |KKKk|KsSK|KkKk|KsS.| / KKk Kss KKk K.s  0.65 ###################
+bar   15   42.449s |K.S.|S.SK|KSK.|SsS.| / Kk. Sss K.K S.s  0.60 #################
+bar   16   45.240s |KKSK|KkKK|SSKK|KSSs| / KKK KKk SKk K..  0.62 ##################
+bar   17   48.031s |KKKK|K.SK|KKKK|KkSK| / KKK K.s KKK KSK  0.58 #################
+bar   18   50.821s |KKSk|KsSK|KKKk|K.S.| / KKk Kss Kkk K.s  0.63 ##################
+bar   19   53.612s |KsS.|S.SK|KSKs|SsSS| / K.s S.s K.K S.S  0.65 ###################
+bar   20   56.403s |KKKk|SKKK|SKKK|KsSs| / KKK SKk SKk Kss  0.62 ##################
+bar   21   59.194s |KKKK|K.SK|KKKK|KKkK| / KKK K.s KKk KKK  0.58 #################
+bar   22   61.985s |kv..|...s|...h|.sSv| / kv. ... .Ss .s.  0.32 #########
+bar   23   64.776s |vs..|..v.|..Ss|h.sv| / v.. ... .ss h..  0.26 #######
+bar   24   67.567s |K.v.|S.S.|..Kv|Svk.| / Kh. S.s ... S..  0.36 ##########
+bar   25   70.357s |K.s.|SvSK|SsKS|SsS.| / Ks. S.h Ssk S.s  0.33 #########
+bar   26   73.148s |Kkkk|K.SK|KkKK|Sss.| / KKk Kh. KKK S..  0.60 ##################
+bar   27   75.939s |K.Sv|SsSK|K.K.|S.sS| / K.h Sh. K.k S.s  0.50 ###############
+bar   28   78.730s |KKKh|S.SS|SSKK|KsSs| / KK. S.. S.K K.v  0.42 ############
+bar   29   81.521s |KSSS|SSSK|Kvs.|..ss| / Kv. S.s K.. ..s  0.34 ##########
+bar   30   84.312s |KKSk|SsSK|KKKK|K.S.| / KKk Sss KkK Ksh  0.66 ###################
+bar   31   87.103s |KkS.|S.SK|KSKk|SsSs| / Ks. Ss. KkK S.s  0.62 ##################
+bar   32   89.894s |KKKK|SKSK|sKKK|SSSs| / KKK SKK sKK Sss  0.62 ##################
+bar   33   92.684s |KKKK|K.SK|KKKK|SkSk| / KKK K.s KKk SKS  0.58 #################
+bar   34   95.475s |KKKk|SsSK|KKKK|SsS.| / KkK Sss KKK Sss  0.65 ###################
+bar   35   98.266s |Kksk|S.SK|KSKK|SsSs| / Kks S.s K.K S.S  0.63 ##################
+bar   36  101.057s |KKSK|KkKK|KKKK|KsSs| / KKS KKK Kkk Kss  0.64 ###################
+bar   37  103.848s |KKKK|KvSK|KKKK|KKKk| / KKK Kvs KKK KKK  0.59 #################
+bar   38  106.639s |KKk.|SvSs|svKK|S.SS| / Kkv Svs sSS SsS  0.56 ################
+bar   39  109.430s |KKKk|SSSs|vsKK|KkS.| / KKk SSs vsk Khv  0.52 ###############
+bar   40  112.220s |K.kv|S.SS|ssKK|SskK| / Kk. S.s s.K Ss.  0.57 #################
+bar   41  115.011s |Kkk.|SvSK|hsK.|..SS| / Kks SvS hsk ..s  0.46 #############
+bar   42  117.802s |KKSk|KsSK|KKKK|SsSs| / KSK Ksk KKk Sss  0.67 ####################
+bar   43  120.593s |Kkkv|SsSK|KSKK|SsSs| / Kks SSs K.K Sss  0.63 ##################
+bar   44  123.384s |KKSk|SKKK|KKKK|KSSs| / KKK SKK KKK Kss  0.64 ###################
+bar   45  126.175s |KKKK|K.SK|KKKK|KkSk| / KKK K.s KKk KKS  0.61 ##################
+bar   46  128.966s |KKSk|SsSK|KKKK|K.Ss| / Kkk Sss K.K Kss  0.66 ###################
+bar   47  131.756s |KKSs|SsSK|KSKk|SsSs| / K.s Sss KkK S.S  0.65 ###################
+bar   48  134.547s |KKKK|KkSK|KKKK|KsSs| / KkK KKK KKk Kss  0.63 ##################
+bar   49  137.338s |KKKK|K.SK|KKKK|KKKk| / KKK K.k KKK KKk  0.59 #################
+bar   50  140.129s |k.s.|..v.|vvsv|vvs.| / kvv ..s v.s v..  0.38 ###########
+bar   51  142.920s |vvs.|..s.|vvv.|svs.| / v.. ... v.s s.v  0.31 #########
+bar   52  145.711s |v.v.|..v.|v.Ss|khsh| / v.. ... v.. kv.  0.31 #########
+bar   53  148.502s |s.s.|v.sh|v.s.|v.ss| / s.. v.. v.. v.s  0.31 #########
+bar   54  151.292s |h...|....|....|....| / h.. ... ... ...  0.07 ##
+bar   55  154.083s |....|....|..  |    | / ... ... .        0.00 

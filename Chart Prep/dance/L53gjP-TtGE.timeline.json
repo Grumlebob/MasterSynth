@@ -1,0 +1,556 @@
+{
+ "videoId": "L53gjP-TtGE",
+ "bpm": 77,
+ "anchor": 0.181,
+ "feel": "straight",
+ "movementProfile": "balanced",
+ "finishSeconds": 90.8,
+ "stretch": 1.2,
+ "widen": 1.25,
+ "bounce": 2.3,
+ "status": "Original chant-first Master draft. Wide opening pulse, quick 154 BPM hand trades, a repeated title cross with the upper hand exchanged, and matching angular answers to the exposed sample.",
+ "sections": [
+  {
+   "bar": 0,
+   "beat": 1,
+   "name": "Opening chant and first rotation"
+  },
+  {
+   "bar": 1,
+   "beat": 1,
+   "name": "Verse entrance and continued wide step"
+  },
+  {
+   "bar": 8,
+   "beat": 1,
+   "name": "First title hook: full cross and return"
+  },
+  {
+   "bar": 11,
+   "beat": 1,
+   "name": "Angular sample answer"
+  },
+  {
+   "bar": 14,
+   "beat": 2.4,
+   "name": "First exposed exclamation"
+  },
+  {
+   "bar": 18,
+   "beat": 2.675,
+   "name": "Second exclamation, opposite lean"
+  },
+  {
+   "bar": 20,
+   "beat": 1,
+   "name": "Title hook return with opposite upper hand"
+  },
+  {
+   "bar": 23,
+   "beat": 3.094,
+   "name": "Late peak lift"
+  },
+  {
+   "bar": 26,
+   "beat": 4.946,
+   "name": "Repeated sample answer"
+  },
+  {
+   "bar": 28,
+   "beat": 4.34,
+   "name": "Release into the music tail"
+  }
+ ],
+ "moves": [
+  {
+   "bar": 0,
+   "beat": 1,
+   "move": "double_windmill"
+  },
+  {
+   "bar": 0,
+   "beat": 3,
+   "move": "floor_slam"
+  },
+  {
+   "bar": 1,
+   "beat": 1,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 1,
+   "beat": 3,
+   "move": "side_stride"
+  },
+  {
+   "bar": 2,
+   "beat": 3,
+   "move": "sky_burst"
+  },
+  {
+   "bar": 3,
+   "beat": 1,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 4,
+   "beat": 1,
+   "move": "side_stride"
+  },
+  {
+   "bar": 5,
+   "beat": 1,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 6,
+   "beat": 1,
+   "move": "pendulum_sway"
+  },
+  {
+   "bar": 6,
+   "beat": 3,
+   "move": "swoop_rotation"
+  },
+  {
+   "bar": 7,
+   "beat": 1,
+   "move": "lateral_sweep"
+  },
+  {
+   "bar": 8,
+   "beat": 1,
+   "move": "double_cross",
+   "lift": 3
+  },
+  {
+   "bar": 9,
+   "beat": 1,
+   "move": "chop_rotation",
+   "mirror": true
+  },
+  {
+   "bar": 9,
+   "beat": 3,
+   "move": "chop_rotation",
+   "mirror": true
+  },
+  {
+   "bar": 10,
+   "beat": 1,
+   "move": "seesaw_flap"
+  },
+  {
+   "bar": 10,
+   "beat": 3,
+   "move": "side_throw"
+  },
+  {
+   "bar": 11,
+   "beat": 1,
+   "move": "finger_guns"
+  },
+  {
+   "bar": 11,
+   "beat": 3,
+   "move": "double_windmill"
+  },
+  {
+   "bar": 12,
+   "beat": 1,
+   "move": "sky_burst"
+  },
+  {
+   "bar": 12,
+   "beat": 3,
+   "move": "pendulum"
+  },
+  {
+   "bar": 13,
+   "beat": 1,
+   "move": "pendulum"
+  },
+  {
+   "bar": 13,
+   "beat": 3,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 14,
+   "beat": 2.46875,
+   "move": "side_land",
+   "lift": -3
+  },
+  {
+   "bar": 14,
+   "beat": 4,
+   "move": "seesaw_flap"
+  },
+  {
+   "bar": 15,
+   "beat": 2,
+   "move": "pendulum_sway"
+  },
+  {
+   "bar": 16,
+   "beat": 1,
+   "move": "double_windmill",
+   "repeat": 2
+  },
+  {
+   "bar": 17,
+   "beat": 1,
+   "move": "double_windmill"
+  },
+  {
+   "bar": 17,
+   "beat": 3,
+   "move": "side_throw"
+  },
+  {
+   "bar": 18,
+   "beat": 2.609375,
+   "move": "side_land",
+   "lift": 3
+  },
+  {
+   "bar": 18,
+   "beat": 4,
+   "move": "seesaw_flap"
+  },
+  {
+   "bar": 19,
+   "beat": 2,
+   "move": "pendulum_sway"
+  },
+  {
+   "bar": 20,
+   "beat": 1,
+   "move": "double_cross",
+   "mirror": true,
+   "lift": 3
+  },
+  {
+   "bar": 21,
+   "beat": 1,
+   "move": "pendulum_roll"
+  },
+  {
+   "bar": 21,
+   "beat": 3,
+   "move": "pendulum_roll"
+  },
+  {
+   "bar": 22,
+   "beat": 1,
+   "move": "double_windmill"
+  },
+  {
+   "bar": 22,
+   "beat": 3,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 23,
+   "beat": 1,
+   "move": "swoop_rotation"
+  },
+  {
+   "bar": 23,
+   "beat": 3.25,
+   "move": "sky_burst"
+  },
+  {
+   "bar": 24,
+   "beat": 1.25,
+   "move": "pendulum_sway"
+  },
+  {
+   "bar": 24,
+   "beat": 3.25,
+   "move": "side_land"
+  },
+  {
+   "bar": 25,
+   "beat": 1,
+   "move": "floor_slam"
+  },
+  {
+   "bar": 25,
+   "beat": 3,
+   "move": "cross_punch"
+  },
+  {
+   "bar": 26,
+   "beat": 1,
+   "move": "cross_punch"
+  },
+  {
+   "bar": 26,
+   "beat": 3,
+   "move": "side_land"
+  },
+  {
+   "bar": 27,
+   "beat": 1,
+   "move": "finger_guns"
+  },
+  {
+   "bar": 27,
+   "beat": 3,
+   "move": "side_stride"
+  }
+ ],
+ "accents": [
+  {
+   "bar": 3,
+   "beat": 3.828125,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4
+  },
+  {
+   "bar": 8,
+   "beat": 3.267717,
+   "hand": "right",
+   "gx": 1.823,
+   "gy": 0.929,
+   "tap": true
+  },
+  {
+   "bar": 8,
+   "beat": 4.814592,
+   "hand": "left",
+   "gx": -2.039,
+   "gy": -1.775,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 1.283342,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -1.733,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 1.752092,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 2.017,
+   "tap": true
+  },
+  {
+   "bar": 12,
+   "beat": 3.267717,
+   "hand": "right",
+   "gx": 3.09,
+   "gy": -2.142,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 1.033342,
+   "hand": "right",
+   "gx": 1.972,
+   "gy": -3.649,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 1.564592,
+   "hand": "left",
+   "gx": -3.485,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 1.798967,
+   "hand": "right",
+   "gx": -0.68,
+   "gy": -2.769,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 3.267717,
+   "hand": "right",
+   "gx": 0.652,
+   "gy": 0.609,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 1.752092,
+   "hand": "right",
+   "gx": 3.516,
+   "gy": -0.992,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.002092,
+   "hand": "right",
+   "gx": -0.339,
+   "gy": -2.661,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.283342,
+   "hand": "left",
+   "gx": -3.35,
+   "gy": -1.911,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.533342,
+   "hand": "right",
+   "gx": -1.756,
+   "gy": -1.244,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 3.564592,
+   "hand": "right",
+   "gx": 1.808,
+   "gy": 3.313,
+   "tap": true
+  },
+  {
+   "bar": 19,
+   "beat": 1.798967,
+   "hand": "right",
+   "gx": 3.891,
+   "gy": -0.804,
+   "tap": true
+  },
+  {
+   "bar": 20,
+   "beat": 3.267717,
+   "hand": "left",
+   "gx": -1.823,
+   "gy": 0.929,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 1.283342,
+   "hand": "right",
+   "gx": 2.383,
+   "gy": 2.833,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 2.267717,
+   "hand": "right",
+   "gx": -1.394,
+   "gy": -2.142,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 3.267717,
+   "hand": "right",
+   "gx": 2.555,
+   "gy": 2.677,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 4.267717,
+   "hand": "right",
+   "gx": -1.394,
+   "gy": -2.142,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 4.830217,
+   "hand": "right",
+   "gx": -1.981,
+   "gy": -1.358,
+   "tap": true
+  }
+ ],
+ "musicalCues": [
+  {
+   "name": "Opening chant peak 1",
+   "time": 1.751,
+   "hand": "left",
+   "kind": "hit",
+   "minY": -0.55
+  },
+  {
+   "name": "Opening chant peak 2",
+   "time": 7.987,
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.4
+  },
+  {
+   "name": "Verse arrival",
+   "time": 11.733,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "First title hook",
+   "time": 25.108,
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.12
+  },
+  {
+   "name": "Exposed angular sample",
+   "time": 34.465,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "First vocal exclamation",
+   "time": 44.958,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Second vocal exclamation",
+   "time": 57.534,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Title hook return",
+   "time": 62.508,
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.12
+  },
+  {
+   "name": "Late chorus lift",
+   "time": 73.603,
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.4
+  },
+  {
+   "name": "Late drop peak",
+   "time": 78.127,
+   "hand": "right",
+   "kind": "hit",
+   "minY": -0.55
+  },
+  {
+   "name": "Repeated angular sample",
+   "time": 84.329,
+   "hand": "right",
+   "kind": "hit"
+  }
+ ]
+}

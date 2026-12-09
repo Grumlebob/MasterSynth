@@ -1,0 +1,834 @@
+{
+  "formatVersion": 1,
+  "videoId": "r2QlrxIkwjw",
+  "audioSha256": "08cd0758ec543827ecf8a6e025d40931440c88cf3d73c2c2c201f62f5e1c380d",
+  "durationSeconds": 54.009637,
+  "timebase": "Absolute seconds from the prepared Ogg.",
+  "beatsPerBar": null,
+  "meterNotes": "Beat groups need an ear check",
+  "beatUnit": "Quarter-note pulse within each measured section.",
+  "evidence": "Window estimates constrain the local tempo. The beat path follows nearby spectral attacks at the subdivisions with hand-picked phase anchors. Nearby attacks are evidence for the pulse. Entries between attacks preserve elapsed timing. Bar numbers restart at independently anchored sections.",
+  "segments": [
+    {
+      "label": "Opening strums",
+      "startSeconds": 0.5474,
+      "endSeconds": 8.7022,
+      "medianBpm": 95.24,
+      "reviewWindows": [
+        {
+          "startSeconds": 0.5474,
+          "endSeconds": 8.7022,
+          "medianBpm": 95.24,
+          "beatsWithNearbyAttack": 14,
+          "beatCount": 14
+        }
+      ],
+      "beats": [
+        {
+          "index": 0,
+          "time": 0.5474,
+          "subdivisions": [
+            0.5474,
+            0.8611
+          ],
+          "nearbyAttackSeconds": 0.5537
+        },
+        {
+          "index": 1,
+          "time": 1.1774,
+          "subdivisions": [
+            1.1774,
+            1.4938
+          ],
+          "nearbyAttackSeconds": 1.1773
+        },
+        {
+          "index": 2,
+          "time": 1.8092,
+          "subdivisions": [
+            1.8092,
+            2.1243
+          ],
+          "nearbyAttackSeconds": 1.8059
+        },
+        {
+          "index": 3,
+          "time": 2.4411,
+          "subdivisions": [
+            2.4411,
+            2.7568
+          ],
+          "nearbyAttackSeconds": 2.4395
+        },
+        {
+          "index": 4,
+          "time": 3.07,
+          "subdivisions": [
+            3.07,
+            3.3819
+          ],
+          "nearbyAttackSeconds": 3.068
+        },
+        {
+          "index": 5,
+          "time": 3.6896,
+          "subdivisions": [
+            3.6896,
+            3.9971
+          ],
+          "nearbyAttackSeconds": 3.6816
+        },
+        {
+          "index": 6,
+          "time": 4.3063,
+          "subdivisions": [
+            4.3063,
+            4.6112
+          ],
+          "nearbyAttackSeconds": 4.3152
+        },
+        {
+          "index": 7,
+          "time": 4.9193,
+          "subdivisions": [
+            4.9193,
+            5.226
+          ],
+          "nearbyAttackSeconds": 4.9238
+        },
+        {
+          "index": 8,
+          "time": 5.5341,
+          "subdivisions": [
+            5.5341,
+            5.8469
+          ],
+          "nearbyAttackSeconds": 5.5274
+        },
+        {
+          "index": 9,
+          "time": 6.1599,
+          "subdivisions": [
+            6.1599,
+            6.4801
+          ],
+          "nearbyAttackSeconds": 6.151
+        },
+        {
+          "index": 10,
+          "time": 6.7975,
+          "subdivisions": [
+            6.7975,
+            7.1185
+          ],
+          "nearbyAttackSeconds": 6.7896
+        },
+        {
+          "index": 11,
+          "time": 7.438,
+          "subdivisions": [
+            7.438,
+            7.755
+          ],
+          "nearbyAttackSeconds": 7.4331
+        },
+        {
+          "index": 12,
+          "time": 8.0711,
+          "subdivisions": [
+            8.0711,
+            8.3869
+          ],
+          "nearbyAttackSeconds": 8.1066
+        },
+        {
+          "index": 13,
+          "time": 8.7022,
+          "subdivisions": [
+            8.7022
+          ],
+          "nearbyAttackSeconds": 8.6952
+        }
+      ]
+    },
+    {
+      "label": "Later groove",
+      "startSeconds": 24.8851,
+      "endSeconds": 53.5809,
+      "medianBpm": 137.9,
+      "reviewWindows": [
+        {
+          "startSeconds": 24.8851,
+          "endSeconds": 38.2649,
+          "medianBpm": 138.7,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        },
+        {
+          "startSeconds": 38.698,
+          "endSeconds": 52.2418,
+          "medianBpm": 136.89,
+          "beatsWithNearbyAttack": 32,
+          "beatCount": 32
+        }
+      ],
+      "beats": [
+        {
+          "index": 0,
+          "time": 24.8851,
+          "subdivisions": [
+            24.8851,
+            25.0981
+          ],
+          "nearbyAttackSeconds": 24.8884
+        },
+        {
+          "index": 1,
+          "time": 25.311,
+          "subdivisions": [
+            25.311,
+            25.5239
+          ],
+          "nearbyAttackSeconds": 25.3175
+        },
+        {
+          "index": 2,
+          "time": 25.7356,
+          "subdivisions": [
+            25.7356,
+            25.9461
+          ],
+          "nearbyAttackSeconds": 25.7315
+        },
+        {
+          "index": 3,
+          "time": 26.1574,
+          "subdivisions": [
+            26.1574,
+            26.3719
+          ],
+          "nearbyAttackSeconds": 26.1506
+        },
+        {
+          "index": 4,
+          "time": 26.59,
+          "subdivisions": [
+            26.59,
+            26.8087
+          ],
+          "nearbyAttackSeconds": 26.5846
+        },
+        {
+          "index": 5,
+          "time": 27.0264,
+          "subdivisions": [
+            27.0264,
+            27.2411
+          ],
+          "nearbyAttackSeconds": 27.0336
+        },
+        {
+          "index": 6,
+          "time": 27.4531,
+          "subdivisions": [
+            27.4531,
+            27.664
+          ],
+          "nearbyAttackSeconds": 27.4476
+        },
+        {
+          "index": 7,
+          "time": 27.8769,
+          "subdivisions": [
+            27.8769,
+            28.0909
+          ],
+          "nearbyAttackSeconds": 27.8717
+        },
+        {
+          "index": 8,
+          "time": 28.3063,
+          "subdivisions": [
+            28.3063,
+            28.5235
+          ],
+          "nearbyAttackSeconds": 28.3007
+        },
+        {
+          "index": 9,
+          "time": 28.7405,
+          "subdivisions": [
+            28.7405,
+            28.9599
+          ],
+          "nearbyAttackSeconds": 28.7347
+        },
+        {
+          "index": 10,
+          "time": 29.18,
+          "subdivisions": [
+            29.18,
+            29.4014
+          ],
+          "nearbyAttackSeconds": 29.1737
+        },
+        {
+          "index": 11,
+          "time": 29.6222,
+          "subdivisions": [
+            29.6222,
+            29.8423
+          ],
+          "nearbyAttackSeconds": 29.6227
+        },
+        {
+          "index": 12,
+          "time": 30.0624,
+          "subdivisions": [
+            30.0624,
+            30.2813
+          ],
+          "nearbyAttackSeconds": 30.0617
+        },
+        {
+          "index": 13,
+          "time": 30.5005,
+          "subdivisions": [
+            30.5005,
+            30.7189
+          ],
+          "nearbyAttackSeconds": 30.4957
+        },
+        {
+          "index": 14,
+          "time": 30.9356,
+          "subdivisions": [
+            30.9356,
+            31.1533
+          ],
+          "nearbyAttackSeconds": 30.9297
+        },
+        {
+          "index": 15,
+          "time": 31.3707,
+          "subdivisions": [
+            31.3707,
+            31.5893
+          ],
+          "nearbyAttackSeconds": 31.3587
+        },
+        {
+          "index": 16,
+          "time": 31.8071,
+          "subdivisions": [
+            31.8071,
+            32.0238
+          ],
+          "nearbyAttackSeconds": 31.8027
+        },
+        {
+          "index": 17,
+          "time": 32.2371,
+          "subdivisions": [
+            32.2371,
+            32.4482
+          ],
+          "nearbyAttackSeconds": 32.2367
+        },
+        {
+          "index": 18,
+          "time": 32.6596,
+          "subdivisions": [
+            32.6596,
+            32.8695
+          ],
+          "nearbyAttackSeconds": 32.6658
+        },
+        {
+          "index": 19,
+          "time": 33.0813,
+          "subdivisions": [
+            33.0813,
+            33.2949
+          ],
+          "nearbyAttackSeconds": 33.0748
+        },
+        {
+          "index": 20,
+          "time": 33.51,
+          "subdivisions": [
+            33.51,
+            33.7276
+          ],
+          "nearbyAttackSeconds": 33.5039
+        },
+        {
+          "index": 21,
+          "time": 33.944,
+          "subdivisions": [
+            33.944,
+            34.1594
+          ],
+          "nearbyAttackSeconds": 33.9379
+        },
+        {
+          "index": 22,
+          "time": 34.3707,
+          "subdivisions": [
+            34.3707,
+            34.5803
+          ],
+          "nearbyAttackSeconds": 34.3719
+        },
+        {
+          "index": 23,
+          "time": 34.7894,
+          "subdivisions": [
+            34.7894,
+            35.0012
+          ],
+          "nearbyAttackSeconds": 34.781
+        },
+        {
+          "index": 24,
+          "time": 35.2153,
+          "subdivisions": [
+            35.2153,
+            35.4325
+          ],
+          "nearbyAttackSeconds": 35.21
+        },
+        {
+          "index": 25,
+          "time": 35.6499,
+          "subdivisions": [
+            35.6499,
+            35.8687
+          ],
+          "nearbyAttackSeconds": 35.644
+        },
+        {
+          "index": 26,
+          "time": 36.0882,
+          "subdivisions": [
+            36.0882,
+            36.3069
+          ],
+          "nearbyAttackSeconds": 36.088
+        },
+        {
+          "index": 27,
+          "time": 36.5264,
+          "subdivisions": [
+            36.5264,
+            36.7456
+          ],
+          "nearbyAttackSeconds": 36.522
+        },
+        {
+          "index": 28,
+          "time": 36.9645,
+          "subdivisions": [
+            36.9645,
+            37.1852
+          ],
+          "nearbyAttackSeconds": 36.951
+        },
+        {
+          "index": 29,
+          "time": 37.4038,
+          "subdivisions": [
+            37.4038,
+            37.6211
+          ],
+          "nearbyAttackSeconds": 37.4
+        },
+        {
+          "index": 30,
+          "time": 37.8356,
+          "subdivisions": [
+            37.8356,
+            38.0497
+          ],
+          "nearbyAttackSeconds": 37.824
+        },
+        {
+          "index": 31,
+          "time": 38.2649,
+          "subdivisions": [
+            38.2649,
+            38.4811
+          ],
+          "nearbyAttackSeconds": 38.2531
+        },
+        {
+          "index": 32,
+          "time": 38.698,
+          "subdivisions": [
+            38.698,
+            38.9143
+          ],
+          "nearbyAttackSeconds": 38.6921
+        },
+        {
+          "index": 33,
+          "time": 39.1279,
+          "subdivisions": [
+            39.1279,
+            39.343
+          ],
+          "nearbyAttackSeconds": 39.1211
+        },
+        {
+          "index": 34,
+          "time": 39.5536,
+          "subdivisions": [
+            39.5536,
+            39.7671
+          ],
+          "nearbyAttackSeconds": 39.5451
+        },
+        {
+          "index": 35,
+          "time": 39.9787,
+          "subdivisions": [
+            39.9787,
+            40.19
+          ],
+          "nearbyAttackSeconds": 39.9841
+        },
+        {
+          "index": 36,
+          "time": 40.4039,
+          "subdivisions": [
+            40.4039,
+            40.6162
+          ],
+          "nearbyAttackSeconds": 40.3982
+        },
+        {
+          "index": 37,
+          "time": 40.8308,
+          "subdivisions": [
+            40.8308,
+            41.0474
+          ],
+          "nearbyAttackSeconds": 40.8272
+        },
+        {
+          "index": 38,
+          "time": 41.2662,
+          "subdivisions": [
+            41.2662,
+            41.49
+          ],
+          "nearbyAttackSeconds": 41.2562
+        },
+        {
+          "index": 39,
+          "time": 41.7135,
+          "subdivisions": [
+            41.7135,
+            41.9364
+          ],
+          "nearbyAttackSeconds": 41.7102
+        },
+        {
+          "index": 40,
+          "time": 42.1553,
+          "subdivisions": [
+            42.1553,
+            42.3733
+          ],
+          "nearbyAttackSeconds": 42.1492
+        },
+        {
+          "index": 41,
+          "time": 42.5902,
+          "subdivisions": [
+            42.5902,
+            42.8083
+          ],
+          "nearbyAttackSeconds": 42.5832
+        },
+        {
+          "index": 42,
+          "time": 43.027,
+          "subdivisions": [
+            43.027,
+            43.2449
+          ],
+          "nearbyAttackSeconds": 43.0222
+        },
+        {
+          "index": 43,
+          "time": 43.4615,
+          "subdivisions": [
+            43.4615,
+            43.676
+          ],
+          "nearbyAttackSeconds": 43.4562
+        },
+        {
+          "index": 44,
+          "time": 43.8903,
+          "subdivisions": [
+            43.8903,
+            44.1033
+          ],
+          "nearbyAttackSeconds": 43.8853
+        },
+        {
+          "index": 45,
+          "time": 44.316,
+          "subdivisions": [
+            44.316,
+            44.5318
+          ],
+          "nearbyAttackSeconds": 44.3043
+        },
+        {
+          "index": 46,
+          "time": 44.7468,
+          "subdivisions": [
+            44.7468,
+            44.9673
+          ],
+          "nearbyAttackSeconds": 44.7333
+        },
+        {
+          "index": 47,
+          "time": 45.1883,
+          "subdivisions": [
+            45.1883,
+            45.4096
+          ],
+          "nearbyAttackSeconds": 45.1823
+        },
+        {
+          "index": 48,
+          "time": 45.6305,
+          "subdivisions": [
+            45.6305,
+            45.85
+          ],
+          "nearbyAttackSeconds": 45.6363
+        },
+        {
+          "index": 49,
+          "time": 46.0688,
+          "subdivisions": [
+            46.0688,
+            46.2887
+          ],
+          "nearbyAttackSeconds": 46.0603
+        },
+        {
+          "index": 50,
+          "time": 46.5084,
+          "subdivisions": [
+            46.5084,
+            46.7282
+          ],
+          "nearbyAttackSeconds": 46.5043
+        },
+        {
+          "index": 51,
+          "time": 46.946,
+          "subdivisions": [
+            46.946,
+            47.1643
+          ],
+          "nearbyAttackSeconds": 46.9383
+        },
+        {
+          "index": 52,
+          "time": 47.3811,
+          "subdivisions": [
+            47.3811,
+            47.5991
+          ],
+          "nearbyAttackSeconds": 47.3823
+        },
+        {
+          "index": 53,
+          "time": 47.8203,
+          "subdivisions": [
+            47.8203,
+            48.0445
+          ],
+          "nearbyAttackSeconds": 47.8113
+        },
+        {
+          "index": 54,
+          "time": 48.2689,
+          "subdivisions": [
+            48.2689,
+            48.4931
+          ],
+          "nearbyAttackSeconds": 48.2653
+        },
+        {
+          "index": 55,
+          "time": 48.7146,
+          "subdivisions": [
+            48.7146,
+            48.9339
+          ],
+          "nearbyAttackSeconds": 48.7193
+        },
+        {
+          "index": 56,
+          "time": 49.1535,
+          "subdivisions": [
+            49.1535,
+            49.3733
+          ],
+          "nearbyAttackSeconds": 49.1583
+        },
+        {
+          "index": 57,
+          "time": 49.5937,
+          "subdivisions": [
+            49.5937,
+            49.8154
+          ],
+          "nearbyAttackSeconds": 49.5873
+        },
+        {
+          "index": 58,
+          "time": 50.0361,
+          "subdivisions": [
+            50.0361,
+            50.256
+          ],
+          "nearbyAttackSeconds": 50.0413
+        },
+        {
+          "index": 59,
+          "time": 50.4754,
+          "subdivisions": [
+            50.4754,
+            50.6925
+          ],
+          "nearbyAttackSeconds": 50.4803
+        },
+        {
+          "index": 60,
+          "time": 50.9098,
+          "subdivisions": [
+            50.9098,
+            51.1295
+          ],
+          "nearbyAttackSeconds": 50.9093
+        },
+        {
+          "index": 61,
+          "time": 51.3484,
+          "subdivisions": [
+            51.3484,
+            51.5733
+          ],
+          "nearbyAttackSeconds": 51.3383
+        },
+        {
+          "index": 62,
+          "time": 51.796,
+          "subdivisions": [
+            51.796,
+            52.0184
+          ],
+          "nearbyAttackSeconds": 51.7973
+        },
+        {
+          "index": 63,
+          "time": 52.2418,
+          "subdivisions": [
+            52.2418,
+            52.4639
+          ],
+          "nearbyAttackSeconds": 52.2413
+        },
+        {
+          "index": 64,
+          "time": 52.6863,
+          "subdivisions": [
+            52.6863,
+            52.9106
+          ],
+          "nearbyAttackSeconds": 52.6853
+        },
+        {
+          "index": 65,
+          "time": 53.1346,
+          "subdivisions": [
+            53.1346,
+            53.3578
+          ],
+          "nearbyAttackSeconds": 53.1243
+        },
+        {
+          "index": 66,
+          "time": 53.5809,
+          "subdivisions": [
+            53.5809
+          ],
+          "nearbyAttackSeconds": 53.5882
+        }
+      ]
+    }
+  ],
+  "freeTiming": [
+    {
+      "startSeconds": 8.7022,
+      "endSeconds": 24.8851,
+      "label": "Live phrasing between the opening and later groove",
+      "attacks": [
+        {
+          "time": 9.024,
+          "cue": "First bright entry after the strum phrase"
+        },
+        {
+          "time": 11.748,
+          "cue": "Vocal-range attack"
+        },
+        {
+          "time": 12.063,
+          "cue": "Stronger midrange response"
+        },
+        {
+          "time": 14.068,
+          "cue": "Next attack"
+        },
+        {
+          "time": 17.281,
+          "cue": "Exposed accent"
+        },
+        {
+          "time": 19.89,
+          "cue": "Rhythmic pickup"
+        },
+        {
+          "time": 21.531,
+          "cue": "Midrange accent"
+        },
+        {
+          "time": 22.414,
+          "cue": "Pre-break accent"
+        },
+        {
+          "time": 22.988,
+          "cue": "Drop in backing level"
+        },
+        {
+          "time": 23.816,
+          "cue": "Short reset attack"
+        },
+        {
+          "time": 24.365,
+          "cue": "Pickup into the faster groove"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+Sarcastic Sounds - I Don't Sleep | 80.5025 BPM | anchor 7.387s | beat 0.74532s | bar 2.9813s | audio 115.531s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars   -3-  12 (   0.00s):   +2.7 ms  IQR  49.2  n=28
+  bars   13-  28 (  46.14s):   +5.5 ms  IQR  20.7  n=45
+  bars   29-  44 (  93.84s):   -4.0 ms  IQR  42.3  n=20
+
+bar   -3    0.000s |    |    | s..|..h.| /          .. ...  0.03 
+bar   -2    1.424s |...s|....|...S|....| / .h. ..h ... ...  0.03 
+bar   -1    4.406s |..s.|S...|....|....| / .h. S.h ... ...  0.03 
+bar    0    7.387s |S...|S...|S...|....| / Sh. Svh S.. ...  0.19 #####
+bar    1   10.368s |....|S...|s...|..v.| / .h. S.h s.. ...  0.16 ####
+bar    2   13.350s |k...|S...|S...|....| / kh. S.h S.. ...  0.16 ####
+bar    3   16.331s |S...|Sss.|Sss.|vs..| / Sh. SSh Sss vs.  0.31 #########
+bar    4   19.312s |K.S.|S.S.|K.S.|S.S.| / Kh. S.h K.. Ss.  0.79 #######################
+bar    5   22.293s |KKKK|SKK.|KkSK|SkSk| / KKK Skk KkK SKk  0.86 #########################
+bar    6   25.275s |KkSk|KKKK|KkSK|SkKK| / Kkk KKK Kkk SKK  0.84 #########################
+bar    7   28.256s |KkKK|SkKk|KKKK|SkSk| / KKK Skk KKK SKk  0.84 #########################
+bar    8   31.237s |K.S.|S.S.|K.S.|S.S.| / Kh. Svh K.. Ss.  0.79 #######################
+bar    9   34.218s |KKKK|SKK.|KKKK|SkSk| / KKK SKk KKK SKk  0.84 #########################
+bar   10   37.200s |KkKk|SKKK|KkKk|SKKK| / Kkk SKK KKK SKK  0.85 #########################
+bar   11   40.181s |KKKK|SKKk|KKKK|SkSk| / KKK Skk KKk SKk  0.82 ########################
+bar   12   43.162s |K.S.|S.S.|K.S.|S.S.| / Kh. Svh K.. Ss.  0.74 ######################
+bar   13   46.144s |KkKK|SKKk|KKKK|SkSk| / KKK SKk KKK SKk  0.82 ########################
+bar   14   49.125s |KKSK|SKKK|KkSk|SKSK| / KkK SKK Kkk SKK  0.76 ######################
+bar   15   52.106s |KKKK|SkK.|KKSK|SkSk| / KKK Skk KKK SKk  0.80 ########################
+bar   16   55.087s |k.S.|K.S.|K.S.|S.S.| / kh. Kvh K.. Ss.  0.72 #####################
+bar   17   58.069s |KkKK|SKKk|KKKK|SkSk| / KKK Skk KKK SKk  0.83 ########################
+bar   18   61.050s |KkSK|KKKK|KkSK|SKKK| / Kkk KKK KKk SKK  0.77 #######################
+bar   19   64.031s |KKKK|SKKk|k...|vs..| / KKK SKk k.. vs.  0.55 ################
+bar   20   67.012s |K.S.|S.S.|K.S.|S.S.| / Kh. Svh K.. Ss.  0.78 #######################
+bar   21   69.994s |KKKK|SKK.|KkSK|SkSk| / KKK SKk KKK SKk  0.86 #########################
+bar   22   72.975s |KkSk|KKKK|KkSK|SkKK| / KkK KKK Kkk SKK  0.84 #########################
+bar   23   75.956s |KkKK|SkKk|KkKK|SkSk| / KkK Skk KKK SKk  0.85 #########################
+bar   24   78.938s |K.S.|S.S.|K.S.|S.S.| / Kh. S.h K.. Ss.  0.80 #######################
+bar   25   81.919s |KKKK|SKK.|KkKK|KkSk| / KKK SKk KKK KKk  0.84 #########################
+bar   26   84.900s |KkSK|SKKK|KkKK|SKKK| / Kkk SKK KKK SKK  0.86 #########################
+bar   27   87.881s |KKKK|SkKk|KKKK|SkSk| / KKK Skk KKk SKk  0.82 ########################
+bar   28   90.863s |K.S.|S.S.|K.S.|S.S.| / Kh. Svh K.. Sv.  0.70 ####################
+bar   29   93.844s |KkKK|SkK.|Kkkk|Sks.| / KKK SK. Kkk SK.  0.44 #############
+bar   30   96.825s |Kkkk|Skk.|K.k.|S...| / Kkk Skk K.. S..  0.19 #####
+bar   31   99.806s |K...|s.K.|K...|v...| / K.. s.. K.. vk.  0.07 ##
+bar   32  102.788s |....|....|....|....| / ... ... ... ...  0.08 ##
+bar   33  105.769s |K...|K...|..KK|Kkk.| / K.. K.. .kK KKK  0.79 #######################
+bar   34  108.750s |k.Kk|KkKk|..kk|KKKK| / kkk Kkk ..k KKK  0.75 ######################
+bar   35  111.732s |K.Kk|KKKK|K.KK|KKK.| / KkK Kkk KkK KKK  0.78 #######################
+bar   36  114.713s |K.KK|K   |    |    | / KkK K            0.88 ##########################

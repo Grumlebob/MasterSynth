@@ -1,0 +1,28 @@
+Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) | 102.448 BPM | anchor 0.060s | beat 0.58566s | bar 2.3427s | audio 44.698s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars    0-  15 (   0.06s):  +26.9 ms  IQR  19.9  n=50
+  bars   16-  31 (  37.54s): not enough kick peaks
+
+bar    0    0.060s |SKKK|KKKK|SkSK|..s.| / SKK KKK SkS ...  0.85 #########################
+bar    1    2.403s |S.s.|S.v.|S.v.|S.SK| / S.. S.. S.. S.k  0.60 ##################
+bar    2    4.745s |SSSk|K.SS|Kkk.|K.kk| / SSs Kk. K.. K..  0.69 ####################
+bar    3    7.088s |K.K.|K.sk|K.s.|KkS.| / K.. K.k K.. K..  0.56 ################
+bar    4    9.431s |K.S.|K.k.|SkSS|...s| / K.k K.. S.k ...  0.66 ###################
+bar    5   11.773s |..S.|S.SS|.kS.|KkS.| / ... S.. ... K.k  0.69 ####################
+bar    6   14.116s |KSKS|K.Sk|S.k.|K.S.| / KSk K.. S.k K.K  0.65 ###################
+bar    7   16.459s |K.k.|Kksk|K.K.|KkkK| / K.. K.. K.. Kkk  0.54 ################
+bar    8   18.801s |KkS.|KSKS|KKKK|KkSK| / Kk. KSk KKk Kkk  0.60 ##################
+bar    9   21.144s |KkS.|kkSv|S.s.|K.ks| / K.. kS. S.. K..  0.57 #################
+bar   10   23.487s |kKKk|SKKK|KKKk|.kSK| / kKK SKK KKk .kk  0.58 #################
+bar   11   25.829s |KkS.|KSs.|S.K.|khkK| / Kkk KS. S.. k..  0.57 #################
+bar   12   28.172s |KKKk|SKKK|KkKk|KkSK| / KKk SKK KKK Kk.  0.51 ###############
+bar   13   30.514s |KkK.|SkSk|K.S.|KhSk| / K.. Skk K.. Kh.  0.60 #################
+bar   14   32.857s |kKKK|kkS.|SsS.|KhKk| / kKK k.k Ss. K.h  0.57 #################
+bar   15   35.200s |Kkkk|Kk.K|K.k.|.KKK| / K.. K.s K.k .KK  0.49 ##############
+bar   16   37.542s |KKKs|kKKK|KKKK|SKSK| / KKK kKK KKk SKK  0.74 ######################
+bar   17   39.885s |KkK.|.KKK|S.K.|S...| / K.k .Kk S.k S..  0.72 #####################
+bar   18   42.228s |....|....|....|....| / ... ... ... ...  0.14 ####
+bar   19   44.570s |.   |    |    |    | / .                0.00 

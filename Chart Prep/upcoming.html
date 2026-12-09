@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upcoming Master recordings</title>
+<style>
+  :root {
+    color-scheme: dark;
+    font: 16px system-ui, sans-serif;
+    background: #101520;
+    color: #eef4fc;
+    --panel: #1a2231;
+    --border: #43516a;
+    --muted: #becbde;
+    --accent: #87e2f5;
+  }
+  * { box-sizing: border-box; }
+  body { max-width: 1000px; margin: 0 auto; padding: 28px 20px; }
+  h1 { font-size: clamp(1.4rem, 3vw, 2rem); margin: .7rem 0 1.15rem; }
+  h2 { font-size: 1.1rem; margin: 0 0 .75rem; }
+  h3 { font-size: .97rem; margin: 0; }
+  p { line-height: 1.55; }
+  a { color: var(--accent); text-underline-offset: .18em; }
+  nav, .options, .links, .pair-actions { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
+  nav { justify-content: space-between; font-size: .9rem; }
+  .player, section, details { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; }
+  .player { display: grid; grid-template-columns: 102px 1fr; gap: 1rem; }
+  .cover { display: block; width: 100%; aspect-ratio: 1; background: #252f40; border-radius: 8px; align-self: start; }
+  .player-controls { min-width: 0; }
+  .pick, .pick select, audio { display: block; width: 100%; }
+  .pick select { margin-top: .35rem; }
+  audio { margin-top: .8rem; }
+  button, select {
+    color: inherit; background: #182232; border: 1px solid var(--border);
+    border-radius: 7px; padding: .5rem .65rem; font: inherit;
+  }
+  button { cursor: pointer; }
+  button:hover, button[aria-pressed="true"] { border-color: var(--accent); background: #233446; }
+  button:disabled, input:disabled { cursor: default; opacity: .6; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  label { color: var(--muted); font-size: .9rem; }
+  .options { align-items: center; margin-top: .7rem; }
+  .toggle { display: flex; gap: .35rem; align-items: center; min-height: 38px; }
+  input { accent-color: var(--accent); }
+  .readout { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .9rem; margin: .7rem 0 0; color: var(--muted); }
+  .time { font-variant-numeric: tabular-nums; color: var(--accent); white-space: nowrap; }
+  #error { color: #ffaaa5; }
+  #error:empty, #clip:empty, #source-notes:empty { display: none; }
+  #overview, .links { margin: 1rem 0; }
+  #overview p { margin: .4rem 0; }
+  #grid-notes, #source-notes, .pair p, .detail-note { color: var(--muted); }
+  .sections { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .list { display: grid; gap: .4rem; }
+  .list button { display: flex; align-items: baseline; gap: .65rem; text-align: left; }
+  .pair + .pair { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  .pair p { margin: .25rem 0 .6rem; font-size: .92rem; }
+  details { margin-top: 1rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  .signature-cues, #signature-section { margin-bottom: 1rem; }
+  .signature-cues { margin-top: 1rem; }
+  details .list { margin-top: .8rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  @media (max-width: 670px) {
+    .sections { grid-template-columns: 1fr; }
+    .player { grid-template-columns: 1fr 56px; gap: .6rem; }
+    .cover { grid-column: 2; grid-row: 1; }
+    .player-controls { display: contents; }
+    .pick { grid-column: 1; grid-row: 1; }
+    audio, .options { grid-column: 1 / -1; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<nav><a href="/">Chart preview</a><a href="upcoming.json">Prep manifest</a></nav>
+<h1>Upcoming Master recordings</h1>
+<div class="player">
+  <img id="cover" class="cover" alt="">
+  <div class="player-controls">
+    <label class="pick">Recording<select id="track" disabled></select></label>
+    <audio id="audio" controls preload="auto"></audio>
+    <div class="options">
+      <label>Speed <select id="rate"><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option></select></label>
+      <label class="toggle"><input id="loop" type="checkbox" checked> Loop excerpt</label>
+      <label class="toggle"><input id="click" type="checkbox" disabled> Grid click</label>
+      <button id="whole" type="button" disabled>Clear excerpt</button>
+    </div>
+  </div>
+</div>
+<p class="readout"><span id="time" class="time">0:00.000</span><span id="clip"></span></p>
+<p id="error" role="alert"></p>
+<div id="overview">
+  <p><strong id="timing"></strong></p>
+  <p id="grid-notes"></p>
+  <p id="source-notes"></p>
+  <p id="focus"></p>
+</div>
+<details id="signature-section" open hidden>
+  <summary>Signature moments</summary>
+  <div id="signature-cues" class="signature-cues"></div>
+</details>
+<div class="sections">
+  <section aria-labelledby="landmarks-heading">
+    <h2 id="landmarks-heading">Landmarks</h2>
+    <div id="landmarks" class="list"></div>
+  </section>
+  <section aria-labelledby="pairs-heading">
+    <h2 id="pairs-heading">Compare passages</h2>
+    <div id="pairs"></div>
+  </section>
+</div>
+<details id="windows-section" hidden>
+  <summary id="windows-heading">Timing windows</summary>
+  <p id="windows-note" class="detail-note"></p>
+  <div id="windows" class="list"></div>
+  <div id="free-timing"></div>
+</details>
+<details>
+  <summary>Standout hits</summary>
+  <div id="peaks" class="list"></div>
+</details>
+<div id="files" class="links"></div>
+<script type="module">
+  const element = id => document.getElementById(id);
+  const audio = element('audio');
+  const selection = element('track');
+  const clickToggle = element('click');
+  const whole = element('whole');
+  const errorLabel = element('error');
+  let recordings = [];
+  let recording;
+  let timingGuide;
+  let timedBeats;
+  let clip;
+  let load;
+  let mediaUrl;
+  let ready = false;
+  let context;
+  let nextBeat = -Infinity;
+  const scheduled = new Set();
+
+  function timestamp(time) {
+    const ms = Math.round(time * 1000);
+    return `${Math.floor(ms / 60000)}:${((ms % 60000) / 1000).toFixed(3).padStart(6, '0')}`;
+  }
+
+  async function asset(path, signal) {
+    const response = await fetch(path, {signal});
+    if (!response.ok) throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+    return response;
+  }
+
+  function button(label, action, time) {
+    const target = document.createElement('button');
+    target.type = 'button';
+    if (time !== undefined) {
+      const stamp = document.createElement('span');
+      stamp.className = 'time';
+      stamp.textContent = timestamp(time);
+      target.append(stamp, ' ');
+    }
+    target.append(label);
+    target.disabled = !ready;
+    target.addEventListener('click', action);
+    return target;
+  }
+
+  function clearClicks() {
+    for (const tick of scheduled) tick.stop();
+    scheduled.clear();
+    nextBeat = -Infinity;
+  }
+
+  function grid() {
+    if (timedBeats?.length) return {beats: timedBeats};
+    return clip?.grid ?? (recording?.bpm ? {
+      bpm: recording.bpm,
+      phase: recording.beatAnchorSeconds,
+      meter: recording.beatsPerBar
+    } : undefined);
+  }
+
+  function setClip(next) {
+    clip = next;
+    clearClicks();
+    whole.disabled = !clip;
+    clickToggle.disabled = !ready || !grid();
+    element('clip').textContent = clip ? `${clip.name} · ${timestamp(clip.start)} to ${timestamp(clip.end)}` : '';
+  }
+
+  async function playWindow(start, end, name, grid) {
+    errorLabel.textContent = '';
+    end = Math.min(end, audio.duration);
+    start = Math.min(start, Math.max(0, end - .05));
+    setClip({start, end, name, grid});
+    audio.currentTime = start;
+    try {
+      await audio.play();
+    } catch (error) {
+      errorLabel.textContent = error.message;
+    }
+  }
+
+  function nearby(seconds, name, before = 1.5, after = 6.5) {
+    return playWindow(Math.max(0, seconds - before), seconds + after, name);
+  }
+
+  function renderPairs() {
+    const pairs = element('pairs');
+    pairs.replaceChildren();
+    for (const {label, note, excerpts} of recording.phraseComparisons ?? []) {
+      const pair = document.createElement('div');
+      pair.className = 'pair';
+      const heading = document.createElement('h3');
+      heading.textContent = label;
+      const description = document.createElement('p');
+      description.textContent = note;
+      const actions = document.createElement('div');
+      actions.className = 'pair-actions';
+      for (const excerpt of excerpts) {
+        actions.append(button(excerpt.label,
+          () => playWindow(excerpt.startSeconds, excerpt.endSeconds, `${label} · ${excerpt.label}`),
+          excerpt.startSeconds));
+      }
+      pair.append(heading, description, actions);
+      pairs.append(pair);
+    }
+    if (!pairs.hasChildNodes()) pairs.textContent = 'Use the landmarks to audition this recording.';
+  }
+
+  function renderSignatureCues() {
+    const cues = element('signature-cues');
+    const groups = recording.signatureCues ?? [];
+    element('signature-section').hidden = !groups.length;
+    cues.replaceChildren();
+    for (const {label, startSeconds, endSeconds, candidateTimes, evidence, movement} of groups) {
+      const card = document.createElement('div');
+      card.className = 'pair';
+      const heading = document.createElement('h3');
+      heading.textContent = label;
+      const description = document.createElement('p');
+      const candidates = candidateTimes.map(timestamp).join(' · ');
+      description.textContent = candidates ? `${candidates} — ${evidence}` : evidence;
+      const idea = document.createElement('p');
+      idea.textContent = movement;
+      card.append(heading, description, idea,
+        button('Play phrase', () => playWindow(startSeconds, endSeconds, label), startSeconds));
+      cues.append(card);
+    }
+  }
+
+  function renderWindows() {
+    const windows = element('windows');
+    const local = !recording.bpm && !timingGuide;
+    const entries = timingGuide ? recording.timingReview : local ? recording.tempoWindows : recording.gridChecks;
+    element('windows-section').hidden = !entries?.length;
+    const heading = timingGuide ? 'Timing review' : local ? 'Local tempo estimates' : 'Grid check windows';
+    element('windows-heading').textContent = heading;
+    const subdivision = recording.phaseCheckSubdivision === 2 ? ' eighth-note' : '';
+    const hint = timingGuide ? 'The click follows the timed beats and leaves free-time passages open.'
+      : local ? 'Select a window to try its estimated pulse. Use the waveform onsets to confirm individual beat times.'
+        : `Compare the provisional grid against the ${recording.phaseCheckBand}${subdivision} onsets.`;
+    element('windows-note').textContent = hint;
+    windows.replaceChildren(...(entries ?? []).map((entry, index) => {
+      const tag = entry.label ?? (local ? `${entry.estimatedBpm} BPM` : ['Early', 'Middle', 'Late'][index]);
+      const localGrid = local ? {bpm: entry.estimatedBpm, phase: entry.beatPhaseSeconds} : undefined;
+      return button(tag, () => playWindow(entry.startSeconds, entry.endSeconds, tag, localGrid), entry.startSeconds);
+    }));
+    const freeTiming = element('free-timing');
+    freeTiming.replaceChildren();
+    for (const {label, attacks} of timingGuide?.freeTiming ?? []) {
+      if (!attacks.length) continue;
+      const title = document.createElement('p');
+      title.textContent = label;
+      const list = document.createElement('div');
+      list.className = 'list';
+      list.append(...attacks.map(({time, cue}) => button(cue, () => nearby(time, cue, .5, 1.5), time)));
+      freeTiming.append(title, list);
+    }
+  }
+
+  function renderRecording() {
+    const {bpm, beatAnchorSeconds, beatsPerBar, localTempoEstimate, gridNotes,
+           mappingFocus, recordingNotes, landmarks, standoutPeakTimes, analysis, source} = recording;
+    const meter = beatsPerBar ? ` · ${beatsPerBar} beats per bar` : '';
+    element('timing').textContent = timingGuide
+      ? `Variable timing${meter} · ${timedBeats.length} timed beats`
+      : bpm
+      ? `${bpm} BPM · provisional anchor ${timestamp(beatAnchorSeconds)}${meter}`
+      : `Manual timing · about ${localTempoEstimate} BPM${meter}`;
+    element('grid-notes').textContent = gridNotes;
+    element('source-notes').textContent = recordingNotes ?? '';
+    element('focus').textContent = mappingFocus;
+    element('landmarks').replaceChildren(...landmarks.map(({seconds, cue}) =>
+      button(cue, () => nearby(seconds, cue), seconds)));
+    element('peaks').replaceChildren(...standoutPeakTimes.map(seconds =>
+      button('Play hit', () => nearby(seconds, 'Standout hit', 1, 1.5), seconds)));
+    renderSignatureCues();
+    renderPairs();
+    renderWindows();
+    const fileNames = {
+      beats: 'Beat data', bars: 'Bar tabs', onsets: 'Onset table', peaks: 'Peak data', timing: 'Timed beat map'
+    };
+    const entries = [...Object.entries(analysis).map(([key, path]) => [fileNames[key], path]), ['Source upload', source]];
+    element('files').replaceChildren(...entries.map(([label, path]) => {
+      const link = document.createElement('a');
+      link.href = path;
+      link.textContent = label;
+      return link;
+    }));
+  }
+
+  async function loadRecording() {
+    load?.abort();
+    load = new AbortController();
+    const {signal} = load;
+    recording = recordings.find(track => track.videoId === selection.value);
+    history.replaceState(null, '', `#${recording.videoId}`);
+    audio.pause();
+    audio.removeAttribute('src');
+    audio.load();
+    if (mediaUrl) URL.revokeObjectURL(mediaUrl);
+    ready = false;
+    timingGuide = undefined;
+    timedBeats = undefined;
+    setClip(undefined);
+    errorLabel.textContent = '';
+    element('cover').src = recording.cover;
+    renderRecording();
+    try {
+      const timingPath = recording.analysis.timing;
+      const [media, timing] = await Promise.all([
+        asset(recording.audio, signal).then(response => response.blob()),
+        timingPath && asset(timingPath, signal).then(response => response.json())
+      ]);
+      if (signal.aborted) return;
+      mediaUrl = URL.createObjectURL(media);
+      if (timing?.audioSha256 === recording.sha256 && timing.videoId === recording.videoId) {
+        timingGuide = timing;
+        timedBeats = timing.segments.flatMap(segment => segment.beats);
+      }
+      audio.src = mediaUrl;
+    } catch (error) {
+      if (!signal.aborted) errorLabel.textContent = error.message;
+    }
+  }
+
+  function playClick(at, downbeat) {
+    const oscillator = context.createOscillator();
+    const gain = context.createGain();
+    oscillator.frequency.value = downbeat ? 1350 : 930;
+    gain.gain.setValueAtTime(.0001, at);
+    gain.gain.exponentialRampToValueAtTime(.16, at + .003);
+    gain.gain.exponentialRampToValueAtTime(.0001, at + .045);
+    oscillator.connect(gain).connect(context.destination);
+    scheduled.add(oscillator);
+    oscillator.addEventListener('ended', () => {
+      scheduled.delete(oscillator);
+      oscillator.disconnect();
+      gain.disconnect();
+    });
+    oscillator.start(at);
+    oscillator.stop(at + .05);
+  }
+
+  function scheduleClick() {
+    const active = grid();
+    if (!clickToggle.checked || clickToggle.disabled || context?.state !== 'running' ||
+        audio.paused || audio.seeking || audio.readyState < 3 || !active) return;
+    const now = audio.currentTime;
+    const rate = audio.playbackRate;
+    const from = Math.max(now + .01 * rate, nextBeat + .001);
+    let time;
+    let downbeat;
+    if (active.beats) {
+      const beat = active.beats.find(beat => beat.time >= from);
+      if (!beat) return;
+      time = beat.time;
+      downbeat = beat.beatInBar === 1;
+    } else {
+      const period = 60 / active.bpm;
+      const index = Math.ceil((from - active.phase) / period);
+      time = active.phase + index * period;
+      downbeat = active.meter && index % active.meter === 0;
+    }
+    if (time > now + .085 * rate || time >= (clip?.end ?? audio.duration)) return;
+    playClick(context.currentTime + (time - now) / rate, downbeat);
+    nextBeat = time;
+  }
+
+  function updateTime() {
+    if (clip && !audio.paused && audio.currentTime >= clip.end) {
+      if (element('loop').checked) audio.currentTime = clip.start;
+      else audio.pause();
+    }
+    element('time').textContent = timestamp(audio.currentTime);
+    requestAnimationFrame(updateTime);
+  }
+
+  clickToggle.addEventListener('change', async () => {
+    if (!clickToggle.checked) {
+      clearClicks();
+      return;
+    }
+    try {
+      context ??= new AudioContext();
+      await context.resume();
+    } catch (error) {
+      clickToggle.checked = false;
+      errorLabel.textContent = error.message;
+    }
+  });
+  audio.addEventListener('loadedmetadata', () => {
+    ready = true;
+    audio.playbackRate = Number(element('rate').value);
+    setClip(undefined);
+    renderRecording();
+  });
+  audio.addEventListener('error', () => {
+    if (audio.error) errorLabel.textContent = audio.error.message || 'The browser could not decode this recording.';
+  });
+  audio.addEventListener('seeked', () => {
+    if (clip && (audio.currentTime + .025 < clip.start || audio.currentTime > clip.end + .025)) setClip(undefined);
+  });
+  audio.addEventListener('ended', () => {
+    if (clip && element('loop').checked) playWindow(clip.start, clip.end, clip.name, clip.grid);
+  });
+  for (const event of ['pause', 'seeking', 'waiting', 'ratechange']) audio.addEventListener(event, clearClicks);
+  element('rate').addEventListener('change', event => { audio.playbackRate = Number(event.target.value); });
+  whole.addEventListener('click', () => setClip(undefined));
+  selection.addEventListener('change', loadRecording);
+  setInterval(scheduleClick, 24);
+  requestAnimationFrame(updateTime);
+
+  try {
+    recordings = (await (await asset('upcoming.json')).json()).tracks;
+    selection.replaceChildren(...recordings.map(track => new Option(`${track.artist} — ${track.title}`, track.videoId)));
+    const requested = location.hash.slice(1);
+    if (recordings.some(track => track.videoId === requested)) selection.value = requested;
+    selection.disabled = false;
+    await loadRecording();
+  } catch (error) {
+    errorLabel.textContent = error.message;
+  }
+</script>
+</body>
+</html>
