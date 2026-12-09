@@ -32,5 +32,16 @@ class FinalGuardTests(unittest.TestCase):
                 build_dance.final_guard('song', TIMELINE, built, CHART)
 
 
+class RecraftSkipTests(unittest.TestCase):
+    def test_recraft_leaves_a_final_timeline_untouched(self):
+        import contextlib, io, pathlib  # noqa: E401
+        import recraft
+        path = pathlib.Path(__file__).parent / 'dance' / 'zOVkU-P3SyA.timeline.json'  # Too Easy, final
+        before = path.read_bytes()
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(recraft.run('zOVkU-P3SyA'), [])
+        self.assertEqual(path.read_bytes(), before)
+        self.assertIn('nothing changed', out.getvalue())
+
 if __name__ == '__main__':
     unittest.main()

@@ -294,7 +294,7 @@ Read this before continuing. Nothing below has been played on the headset.
 - `Chart Prep/build_dance.py`: `chart_signature()` and `final_guard()`. `--publish` refuses to change a final song's chart.
 - `Chart Prep/music_changes.py` (new, first pass): bar novelty from 24 bands, onsets and loudness, cached in `analysis/<id>-changes.json`. Its "answered" check is too lenient (see [Under Control](#under-control-e2oarmxzpfo-rework)).
 - **Verified at the end of the session:** `test_chart_workflow.py` ran 42 tests, all OK, with the changes above in place. The `dance_moves.py` self-check passed (102 moves OK). The synth folder is not a Git repository, so nothing is committed. These files and `history.zip` are the only record.
-- **Tests:** the final guard is covered by `Chart Prep/test_final_guard.py` (3 tests OK). Still to write: the recraft skip, `detach`, `amplify_peak` and `drop_stubs`. Then run `test_chart_workflow.py` (42 tests passed before these changes) and the `dance_moves.py` self-check (102 moves passed).
+- **Tests:** the final guard is covered by `Chart Prep/test_final_guard.py` and the recraft skip by its 4th test (all OK). Still to write: `detach`, `amplify_peak` and `drop_stubs`. Then run `test_chart_workflow.py` (42 tests passed before these changes) and the `dance_moves.py` self-check (102 moves passed).
 
 **After the user deletes The Last Ride and Money For Nothing:**
 
