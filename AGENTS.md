@@ -46,6 +46,8 @@ Make original **Master-only** charts that feel like dancing. The player should b
 
 ## Keep the next pass easy
 
+- This folder is the public GitHub repository `Grumlebob/MasterSynth`. Commit only code, timelines, analysis data and docs. Audio, `.synth` packages, covers, `history.zip` and `Chart Prep/zip_key.py`, which holds the editor's zip password, stay local. `.gitignore` enforces this. Never write the password into tracked code.
+
 - Read [songCorrections.md](songCorrections.md) before reworking a song. It collects every headset round's feedback per song, what each taught the system, which songs are final, and the open corrections. Add new feedback there.
 
 - Keep one current Master export per song in `Songs/` and one editable `<id>.timeline.json` in `Chart Prep/dance/`. The package preserves the exact audio and section bookmarks for reopening in the editor. Keep earlier working files in [history.zip](Chart%20Prep/history.zip) and past plans in [Plans/historical](Plans/historical/).
