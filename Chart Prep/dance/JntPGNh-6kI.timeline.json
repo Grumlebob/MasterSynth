@@ -2360,14 +2360,14 @@
   },
   {
    "bar": 17,
-   "beat": 3.8116933,
+   "beat": 3.701688,
    "hand": "left",
    "gx": -5,
    "gy": 0
   },
   {
    "bar": 17,
-   "beat": 3.8116933,
+   "beat": 3.701688,
    "hand": "right",
    "gx": -3,
    "gy": 0
@@ -4487,20 +4487,20 @@
   },
   {
    "bar": 31,
-   "beat": 4.52344,
+   "beat": 4.436063,
    "hand": "left",
    "gx": -3,
    "gy": 3,
    "rail": [
     {
      "bar": 31,
-     "beat": 4.6449533,
+     "beat": 4.557577,
      "gx": -1.791,
      "gy": 1.592
     },
     {
      "bar": 31,
-     "beat": 4.7664667,
+     "beat": 4.67909,
      "gx": -1.822,
      "gy": 0.177
     }
@@ -4508,20 +4508,20 @@
   },
   {
    "bar": 31,
-   "beat": 4.52344,
+   "beat": 4.436063,
    "hand": "right",
    "gx": 1,
    "gy": -2,
    "rail": [
     {
      "bar": 31,
-     "beat": 4.6449533,
+     "beat": 4.557577,
      "gx": 2.116,
      "gy": -0.411
     },
     {
      "bar": 31,
-     "beat": 4.7664667,
+     "beat": 4.67909,
      "gx": 2.123,
      "gy": 1.003
     }
@@ -4585,20 +4585,20 @@
   },
   {
    "bar": 32,
-   "beat": 1.9906933,
+   "beat": 2.092313,
    "hand": "left",
    "gx": -2,
    "gy": 3,
    "rail": [
     {
      "bar": 32,
-     "beat": 2.11382,
+     "beat": 2.21544,
      "gx": -3.231,
      "gy": 2.535
     },
     {
      "bar": 32,
-     "beat": 2.2369467,
+     "beat": 2.338567,
      "gx": -3.187,
      "gy": 1.178
     }
@@ -4606,20 +4606,20 @@
   },
   {
    "bar": 32,
-   "beat": 1.9906933,
+   "beat": 2.092313,
    "hand": "right",
    "gx": 2,
    "gy": 3,
    "rail": [
     {
      "bar": 32,
-     "beat": 2.11382,
+     "beat": 2.21544,
      "gx": 3.231,
      "gy": 2.535
     },
     {
      "bar": 32,
-     "beat": 2.2369467,
+     "beat": 2.338567,
      "gx": 3.187,
      "gy": 1.178
     }
@@ -6103,6 +6103,94 @@
      "gy": -0.121
     }
    ]
+  },
+  {
+   "bar": 4,
+   "beat": 3.873563,
+   "hand": "right",
+   "gx": 0.7547,
+   "gy": -2.367,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 2.123563,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 2.920438,
+   "hand": "right",
+   "gx": 1.291,
+   "gy": 2.086,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 3.123563,
+   "hand": "left",
+   "gx": -1.4706,
+   "gy": 1.8022,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 1.904813,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 4.998563,
+   "hand": "right",
+   "gx": -0.6671,
+   "gy": -1.7236,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 3.092313,
+   "hand": "left",
+   "gx": -2.0088,
+   "gy": -0.2758,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 2.326688,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 31,
+   "beat": 2.092313,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 2.342313,
+   "hand": "right",
+   "gx": 0.035,
+   "gy": -1.2627,
+   "tap": true
+  },
+  {
+   "bar": 22,
+   "beat": 1.107938,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": -2.0,
+   "tap": true
   }
  ],
  "musicalCues": [
@@ -6172,7 +6260,7 @@
    "shape": "joined"
   }
  ],
- "status": "The bend of the local tempo determines each placement. The title returns with the other rail lead, and the short vocal group rises over the grounded bass movement.",
+ "status": "The bend of the local tempo determines each placement. The title returns with the other rail lead, and the short vocal group rises over the grounded bass movement. Give the changing bass groove a low outward step and let the snare answer above it. Keep the title curls and leave room for the final decay.",
  "walls": [
   {
    "bar": 14,
