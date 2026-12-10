@@ -1561,8 +1561,8 @@
    "bar": 68,
    "beat": 4.0937,
    "hand": "left",
-   "gx": -0.85,
-   "gy": -2.45,
+   "gx": -1.4996,
+   "gy": -3.3285,
    "rail": [
     {
      "bar": 68,
@@ -1947,5 +1947,5 @@
    "minY": 0.55
   }
  ],
- "status": "Agent 1 rework. The opening leaves staggered replies under the drum sweep. The shared vocal arc crosses to opposite sides on its two passes. The bridge hands off between long rails, then the full return opens overhead. The late backbeat has a low rail and a separate high snare reply."
+ "status": "Agent 1 rework. The opening leaves staggered replies under the drum sweep. The shared vocal arc crosses to opposite sides on its two passes. The bridge hands off between long rails, then the full return opens overhead. The late backbeat has a low rail and a separate high snare reply. Make the bridge arrive with a deeper left dip before its measured lift."
 }
