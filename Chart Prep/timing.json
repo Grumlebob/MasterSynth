@@ -1557,6 +1557,48 @@
           "cue": "Outro release"
         }
       ]
+    },
+    {
+      "videoId": "bv-behb83H8",
+      "source": "https://www.youtube.com/watch?v=bv-behb83H8",
+      "artist": "Stonebank feat. EMEL",
+      "title": "Be Alright",
+      "audio": "audio/bv-behb83H8.ogg",
+      "cover": "covers/bv-behb83H8.png",
+      "output": "Songs/Stonebank feat. EMEL - Be Alright (Master).synth",
+      "durationSeconds": 299.37068,
+      "sourceDurationSeconds": 299.37068,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2c1aaa03ec5bfa974f17aa50ec0cb8602b990adf7076e5c97418efffa8cbfe02",
+      "coverSha256": "865223967e125a3df95f5b762324fb47548abe1fcf37e2f11b039afed3d16bdf",
+      "bpm": 170,
+      "beatAnchorSeconds": 0.05,
+      "explicit": null,
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 1,
+          "endSeconds": 17,
+          "matches": 46,
+          "medianOffsetMs": 0.1,
+          "iqrMs": 2.5
+        },
+        {
+          "startSeconds": 126,
+          "endSeconds": 142,
+          "matches": 45,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 2.6
+        },
+        {
+          "startSeconds": 245,
+          "endSeconds": 261,
+          "matches": 45,
+          "medianOffsetMs": 3.3,
+          "iqrMs": 2.6
+        }
+      ],
+      "gridNotes": "170 BPM across instrumental and drop sections. The quieter vocal passages have few comparable transients. The lyric video’s captions provide approximate vocal entrances."
     }
   ]
 }

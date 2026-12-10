@@ -172,3 +172,22 @@ The 1,164-target, 392-rail Master package passes all 18 cues, including both dod
 - Package SHA-256 `c19f103c54c0d7eb3f22e405b877bec0d28ef20143d14633fb0cb45faf29d1e8`
 - Game import pending.
 - Headset play pending.
+
+## Be Alright
+
+The exact Ogg and matching cover hashes agree with the prepared manifest. The bass and snare grid supports 170 BPM. An 85 BPM draft lost drum coverage and reduced the range of the drop gestures. The retained steps use the 170 BPM grid, with turns and swings that take several beats.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:44.9–0:47.7** and **0:53.7–0:56.2** | Catch the refrain low at 45.227 s, then raise and open the hands. On the held vowel, curl outward and return with the left while the right steps lower. |
+| **1:19.8–1:32.3** | Catch and cut the matched chopped attacks at 80.352, 83.177, 85.995 and 88.820 s. Tighten the last response before the broad low landing at 90.410 s. Rise from the floor into an outward lead rail. |
+| **2:14.9–2:17.2**, **2:37.5–2:40.0**, and **3:44.5–3:48.2** | Use a high joined lift at 135.587 s and a dry low step at 158.171 s. Recall the first drop at 225.941 s on the other side and reverse the order of the later swings and stacked turns. |
+
+This was a prepared track with no recovered chart. A normalized midrange waveform comparison aligns the two closest drop landings at 90.410 and 225.941 s and locates the four chopped calls independently of the caption timecodes. The two primary-hook previews share the contact times. The chosen rail travels inward as it rises, giving both hands a diagonal approach to the split. The alternate lifts nearly vertically before the release. The opening, first vocal reply, hook, held release, chops, two entries, late drop and 293.518 s final strike ran at 1× with hand trails and locally triggered hit sounds.
+
+The 1,432-target, 416-rail Master package passes all 14 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 82.1%. No peak waivers. The change scan flags 15 candidate changes and 20 repeated four-bar blocks, including the three clearly mapped entries at 45.227, 90.410 and 225.941 s. The remaining fills and candidate boundaries still need a by-ear pass.
+
+- Local package **Songs/Stonebank feat. EMEL - Be Alright (Master).synth**
+- Package SHA-256 **80a6258b2a2c794dfc4d85ea952413d93388ccc8770d734f70926d73ff66756d**
+- Game import pending.
+- Headset play pending.

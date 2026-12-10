@@ -1,0 +1,437 @@
+{
+ "version": 2,
+ "audioSha256": "2c1aaa03ec5bfa974f17aa50ec0cb8602b990adf7076e5c97418efffa8cbfe02",
+ "bpm": 170,
+ "anchor": 0.05,
+ "videoId": "bv-behb83H8",
+ "changes": [
+  {
+   "bar": 7,
+   "time": 10.844,
+   "score": 2.69,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 8,
+   "time": 11.447,
+   "score": 2.61,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 12,
+   "time": 17.09,
+   "score": 2.59,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 16,
+   "time": 22.638,
+   "score": 1.69,
+   "kind": "midrange out, beat in, darker"
+  },
+  {
+   "bar": 21,
+   "time": 30.256,
+   "score": 2.65,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 32,
+   "time": 45.226,
+   "score": 1.08,
+   "kind": "midrange in, beat in, louder"
+  },
+  {
+   "bar": 32,
+   "time": 45.232,
+   "score": 6.47,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 47,
+   "time": 67.802,
+   "score": 6.61,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 48,
+   "time": 67.815,
+   "score": 1.28,
+   "kind": "midrange in, beat in"
+  },
+  {
+   "bar": 62,
+   "time": 88.979,
+   "score": 4.82,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 63,
+   "time": 90.233,
+   "score": 4.18,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 64,
+   "time": 90.403,
+   "score": 1.26,
+   "kind": "beat in"
+  },
+  {
+   "bar": 70,
+   "time": 100.241,
+   "score": 3.47,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 71,
+   "time": 100.287,
+   "score": 2.76,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 71,
+   "time": 101.518,
+   "score": 2.86,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 75,
+   "time": 106.463,
+   "score": 2.74,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 78,
+   "time": 111.525,
+   "score": 3.42,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 111.642,
+   "score": 4.46,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 112.803,
+   "score": 3.24,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 86,
+   "time": 122.81,
+   "score": 3.04,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 86,
+   "time": 122.834,
+   "score": 3.27,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 87,
+   "time": 124.204,
+   "score": 5.19,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 91,
+   "time": 129.869,
+   "score": 2.6,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 91,
+   "time": 129.892,
+   "score": 3.79,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 92,
+   "time": 129.932,
+   "score": 1.11,
+   "kind": "beat out"
+  },
+  {
+   "bar": 95,
+   "time": 134.188,
+   "score": 2.78,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 96,
+   "time": 135.579,
+   "score": 1.3,
+   "kind": "beat in, louder"
+  },
+  {
+   "bar": 96,
+   "time": 135.581,
+   "score": 7.81,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 99,
+   "time": 140.318,
+   "score": 2.79,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 102,
+   "time": 145.427,
+   "score": 3.14,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 103,
+   "time": 145.473,
+   "score": 4.02,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 103,
+   "time": 146.704,
+   "score": 5.35,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 108,
+   "time": 152.521,
+   "score": 1.77,
+   "kind": "beat out, quieter"
+  },
+  {
+   "bar": 108,
+   "time": 152.718,
+   "score": 3.42,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 108,
+   "time": 152.718,
+   "score": 3.84,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 143,
+   "time": 203.314,
+   "score": 3.78,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 145,
+   "time": 204.756,
+   "score": 1.04,
+   "kind": "midrange in"
+  },
+  {
+   "bar": 146,
+   "time": 207.099,
+   "score": 2.85,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 151,
+   "time": 214.529,
+   "score": 4.88,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 152,
+   "time": 214.638,
+   "score": 1.11,
+   "kind": "beat in"
+  },
+  {
+   "bar": 158,
+   "time": 224.444,
+   "score": 2.75,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 159,
+   "time": 225.744,
+   "score": 4.28,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 160,
+   "time": 225.932,
+   "score": 1.19,
+   "kind": "beat in"
+  },
+  {
+   "bar": 166,
+   "time": 235.775,
+   "score": 3.69,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 167,
+   "time": 235.822,
+   "score": 2.81,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 167,
+   "time": 237.053,
+   "score": 2.86,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 174,
+   "time": 247.06,
+   "score": 3.52,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 175,
+   "time": 247.176,
+   "score": 4.8,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 175,
+   "time": 248.337,
+   "score": 3.32,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 182,
+   "time": 258.345,
+   "score": 3.44,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 183,
+   "time": 259.738,
+   "score": 4.78,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 187,
+   "time": 265.427,
+   "score": 3.42,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 188,
+   "time": 265.462,
+   "score": 1.09,
+   "kind": "beat out"
+  },
+  {
+   "bar": 191,
+   "time": 269.723,
+   "score": 2.81,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 192,
+   "time": 271.109,
+   "score": 1.23,
+   "kind": "beat in, louder"
+  },
+  {
+   "bar": 192,
+   "time": 271.116,
+   "score": 6.22,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 198,
+   "time": 280.938,
+   "score": 2.81,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 198,
+   "time": 280.938,
+   "score": 4.61,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 199,
+   "time": 282.378,
+   "score": 4.56,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 203,
+   "time": 287.974,
+   "score": 3.34,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 203,
+   "time": 288.02,
+   "score": 3.24,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 208,
+   "time": 293.697,
+   "score": 2.45,
+   "kind": "midrange out, beat out, quieter, darker"
+  },
+  {
+   "bar": 208,
+   "time": 293.732,
+   "score": 5.94,
+   "kind": "stop",
+   "phrase": true
+  }
+ ]
+}
