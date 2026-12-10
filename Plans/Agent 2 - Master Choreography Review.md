@@ -248,3 +248,29 @@ The 822-target, 205-rail Master package passes all 14 cues, the standout peaks, 
 - Package SHA-256 **cf20985d87c2c46b881781cbacc7a8d2b0ece588023f7b32a295c92ad5cfe75c**
 - Game import pending.
 - Headset play pending.
+
+## Local integration
+
+Integrated **charts/choreography-2** into local **main** at **24c0d7f622500598beef81796006bccb674e7286**. The song commits remain on the task branch.
+
+| Chart | Commit |
+| --- | --- |
+| Girls Like | be454ed |
+| Dead Wrong Intro | 6597028 |
+| I Wanted to Leave | a12933b |
+| Sarà perché ti amo | 65d9af5 |
+| Save Me | ed25f43 |
+| We Own It (Fast & Furious) | e71875b |
+| Yes | 9f9538f |
+| Whine Dat | 5a785fd |
+| Only Be Me | dd7fee7 |
+| Be Alright | aac89a3 |
+| Просто рядом иди | b8ca252 |
+| Sweet Dreams | 07ff9fd |
+| Shooting Superstars | 6cc8a46 |
+
+All 13 exports in the primary **Songs/** directory match their verified worktree hashes. Each integrated timeline regenerates its tracked preview and packaged Master events and bookmarks. The packaged Ogg and matching artwork, cue checks, standout peaks, strong-hit checks, challenge checks and movement audits passed. The primary checkout passed all 50 tests. The 20 other local package hashes match their pre-integration values.
+
+The shared edits add **dead_wrong_pick_roll** in **Chart Prep/dance_moves.py**, register the four prepared tracks in **Chart Prep/timing.json**, and record the recovered cover metadata for Whine Dat and Only Be Me. The nine replaced packages and their pre-integration previews and timelines are in the primary **Chart Prep/history.zip** under **revisions/agent-2-choreography/primary-before/**. The task worktree retains the package handoff and comparison material.
+
+Timing used the exact local Ogg waveforms. The 1× trajectory reviews ran with locally triggered hit sounds. Direct listening confirmation remains pending. Game import and headset play are pending separately for all 13 charts.
