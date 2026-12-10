@@ -6,7 +6,7 @@
  "movementProfile": "phrase-led",
  "useMoveWalls": false,
  "useCrouchWalls": true,
- "finishSeconds": 175.346048,
+ "finishSeconds": 175.68,
  "stretch": 1.33,
  "bounce": 2.5,
  "sections": [
@@ -31,9 +31,24 @@
    "name": "Vocal shoulders"
   },
   {
+   "bar": 13,
+   "beat": 1,
+   "name": "Snare roll: alternating climb"
+  },
+  {
+   "bar": 14,
+   "beat": 4.9907,
+   "name": "Four compact kicks before the vocal stop"
+  },
+  {
    "bar": 15,
    "beat": 1,
    "name": "First drop pickup: four kicks and the vocal stop"
+  },
+  {
+   "bar": 15,
+   "beat": 1.9945,
+   "name": "Joined response in the stop"
   },
   {
    "bar": 16,
@@ -61,6 +76,11 @@
    "name": "Vocal reset"
   },
   {
+   "bar": 50,
+   "beat": 4.9898,
+   "name": "Reversed four-kick burst and second title stop"
+  },
+  {
    "bar": 51,
    "beat": 1,
    "name": "Second drop pickup"
@@ -86,19 +106,24 @@
    "name": "Space before the final pickup"
   },
   {
+   "bar": 78,
+   "beat": 1.5178,
+   "name": "Longer final kick run and two vocal attacks"
+  },
+  {
    "bar": 80,
    "beat": 1,
    "name": "Final drop · wider answer"
   },
   {
+   "bar": 87,
+   "beat": 4.9999,
+   "name": "Final drum response and decay"
+  },
+  {
    "bar": 88,
    "beat": 1,
    "name": "Final hit"
-  },
-  {
-   "bar": 13,
-   "beat": 1,
-   "name": "Snare roll: alternating climb"
   }
  ],
  "moves": [
@@ -463,12 +488,6 @@
    "move": "bow_exchange"
   },
   {
-   "bar": 51,
-   "beat": 1,
-   "move": "side_lift",
-   "mirror": true
-  },
-  {
    "bar": 52,
    "beat": 1,
    "move": "hip_sweep",
@@ -638,17 +657,6 @@
    "move": "suspended_wave"
   },
   {
-   "bar": 78,
-   "beat": 1,
-   "move": "bow_exchange",
-   "mirror": true
-  },
-  {
-   "bar": 79,
-   "beat": 1,
-   "move": "side_lift"
-  },
-  {
    "bar": 80,
    "beat": 1,
    "move": "hip_sweep",
@@ -705,20 +713,6 @@
  ],
  "accents": [
   {
-   "bar": 88,
-   "beat": 1,
-   "hand": "left",
-   "gx": -3,
-   "gy": 1
-  },
-  {
-   "bar": 88,
-   "beat": 1,
-   "hand": "right",
-   "gx": 3,
-   "gy": 2
-  },
-  {
    "bar": 0,
    "beat": 1.0,
    "hand": "left",
@@ -739,122 +733,6 @@
    "beat": 3.5,
    "hand": "both",
    "gx": 1,
-   "gy": -4,
-   "peak": true
-  },
-  {
-   "bar": 16,
-   "beat": 1.0,
-   "hand": "both",
-   "gx": 2,
-   "gy": -4,
-   "peak": true
-  },
-  {
-   "bar": 18,
-   "beat": 2.0,
-   "hand": "both",
-   "gx": 1,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 36,
-   "beat": 1.0,
-   "hand": "both",
-   "gx": -1,
-   "gy": -4,
-   "peak": true
-  },
-  {
-   "bar": 37,
-   "beat": 3,
-   "hand": "left",
-   "gx": 2.0,
-   "gy": -1.0
-  },
-  {
-   "bar": 37,
-   "beat": 3,
-   "hand": "right",
-   "gx": 4.0,
-   "gy": 1.0
-  },
-  {
-   "bar": 37,
-   "beat": 3.5,
-   "hand": "both",
-   "gx": -2,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 42,
-   "beat": 3.0,
-   "hand": "both",
-   "gx": -1,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 52,
-   "beat": 1.0,
-   "hand": "both",
-   "gx": -2,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 54,
-   "beat": 2.0,
-   "hand": "both",
-   "gx": 0,
-   "gy": -4,
-   "peak": true
-  },
-  {
-   "bar": 80,
-   "beat": 1.0,
-   "hand": "both",
-   "gx": 2,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 22,
-   "beat": 1,
-   "hand": "left",
-   "gx": -1.0,
-   "gy": -4.0
-  },
-  {
-   "bar": 22,
-   "beat": 1,
-   "hand": "right",
-   "gx": 1.0,
-   "gy": -4.0
-  },
-  {
-   "bar": 22,
-   "beat": 2.0,
-   "hand": "left",
-   "gx": -4,
-   "gy": 5,
-   "peak": true
-  },
-  {
-   "bar": 22,
-   "beat": 2.0,
-   "hand": "right",
-   "gx": 0,
-   "gy": 5,
-   "peak": true
-  },
-  {
-   "bar": 56,
-   "beat": 2.0,
-   "hand": "both",
-   "gx": -2,
    "gy": -4,
    "peak": true
   },
@@ -1018,6 +896,365 @@
    "hand": "right",
    "gx": 2.4,
    "gy": -2.6
+  },
+  {
+   "bar": 16,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": 3.45,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 16,
+   "beat": 1.4994,
+   "hand": "right",
+   "gx": 4.1,
+   "gy": -1.8
+  },
+  {
+   "bar": 18,
+   "beat": 2.0,
+   "hand": "both",
+   "gx": 1,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 22,
+   "beat": 1,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -4.0
+  },
+  {
+   "bar": 22,
+   "beat": 1,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -4.0
+  },
+  {
+   "bar": 22,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -4,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 22,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 0,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 36,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": -1,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 37,
+   "beat": 3,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -1.0
+  },
+  {
+   "bar": 37,
+   "beat": 3,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 1.0
+  },
+  {
+   "bar": 37,
+   "beat": 3.5,
+   "hand": "both",
+   "gx": -2,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 42,
+   "beat": 3.0,
+   "hand": "both",
+   "gx": -1,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 50,
+   "beat": 4.9898,
+   "hand": "right",
+   "gx": 3.3,
+   "gy": -1.7
+  },
+  {
+   "bar": 51,
+   "beat": 1.2481,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": -1.4
+  },
+  {
+   "bar": 51,
+   "beat": 1.5148,
+   "hand": "right",
+   "gx": 1.65,
+   "gy": -0.45
+  },
+  {
+   "bar": 51,
+   "beat": 1.75,
+   "hand": "left",
+   "gx": -0.7,
+   "gy": 0.45
+  },
+  {
+   "bar": 51,
+   "beat": 1.9957,
+   "hand": "both",
+   "gx": 0,
+   "gy": 1.7
+  },
+  {
+   "bar": 51,
+   "beat": 3.7513,
+   "hand": "right",
+   "gx": -0.75,
+   "gy": -0.4,
+   "rail": [
+    {
+     "bar": 51,
+     "beat": 4.0138,
+     "gx": -1.8,
+     "gy": 1.15
+    },
+    {
+     "bar": 51,
+     "beat": 4.2238,
+     "gx": -2.35,
+     "gy": 0.2
+    }
+   ]
+  },
+  {
+   "bar": 51,
+   "beat": 4.4842,
+   "hand": "right",
+   "gx": -2.7,
+   "gy": -1.05
+  },
+  {
+   "bar": 51,
+   "beat": 4.4842,
+   "hand": "left",
+   "gx": -4.2,
+   "gy": -2.7
+  },
+  {
+   "bar": 51,
+   "beat": 4.9903,
+   "hand": "both",
+   "gx": -3.45,
+   "gy": -4.0
+  },
+  {
+   "bar": 52,
+   "beat": 1.4964,
+   "hand": "left",
+   "gx": -4.35,
+   "gy": -1.8
+  },
+  {
+   "bar": 54,
+   "beat": 2.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 56,
+   "beat": 2.0,
+   "hand": "both",
+   "gx": -2,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 77,
+   "beat": 4.9991,
+   "hand": "left",
+   "gx": -3.5,
+   "gy": -2.8
+  },
+  {
+   "bar": 77,
+   "beat": 4.9991,
+   "hand": "right",
+   "gx": 1.1,
+   "gy": 1.65
+  },
+  {
+   "bar": 78,
+   "beat": 1.5178,
+   "hand": "left",
+   "gx": -2.6,
+   "gy": -1.25
+  },
+  {
+   "bar": 78,
+   "beat": 1.7803,
+   "hand": "right",
+   "gx": 2.45,
+   "gy": -1.9
+  },
+  {
+   "bar": 78,
+   "beat": 2.0218,
+   "hand": "left",
+   "gx": -1.75,
+   "gy": 0.65
+  },
+  {
+   "bar": 78,
+   "beat": 2.2612,
+   "hand": "right",
+   "gx": 3.25,
+   "gy": 0.25
+  },
+  {
+   "bar": 78,
+   "beat": 2.5132,
+   "hand": "left",
+   "gx": -0.6,
+   "gy": 1.7
+  },
+  {
+   "bar": 78,
+   "beat": 2.7652,
+   "hand": "right",
+   "gx": 2.15,
+   "gy": 1.45
+  },
+  {
+   "bar": 78,
+   "beat": 2.9962,
+   "hand": "left",
+   "gx": -0.7,
+   "gy": 2.55
+  },
+  {
+   "bar": 78,
+   "beat": 3.4834,
+   "hand": "right",
+   "gx": 3.4,
+   "gy": 2.75
+  },
+  {
+   "bar": 78,
+   "beat": 4.0021,
+   "hand": "left",
+   "gx": -3.1,
+   "gy": -1.55
+  },
+  {
+   "bar": 78,
+   "beat": 4.4935,
+   "hand": "right",
+   "gx": 2.3,
+   "gy": -2.6
+  },
+  {
+   "bar": 79,
+   "beat": 1.5309,
+   "hand": "left",
+   "gx": -2.35,
+   "gy": 3.55
+  },
+  {
+   "bar": 79,
+   "beat": 2.0433,
+   "hand": "both",
+   "gx": -0.7,
+   "gy": 1.0
+  },
+  {
+   "bar": 79,
+   "beat": 3.2487,
+   "hand": "left",
+   "gx": 0.4,
+   "gy": -1.6,
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 3.5196,
+     "gx": 1.4,
+     "gy": -0.05
+    },
+    {
+     "bar": 79,
+     "beat": 3.8136,
+     "gx": 2.75,
+     "gy": -0.85
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 4.6326,
+   "hand": "right",
+   "gx": 4.05,
+   "gy": -1.35
+  },
+  {
+   "bar": 79,
+   "beat": 4.9875,
+   "hand": "both",
+   "gx": 4.35,
+   "gy": -3.9
+  },
+  {
+   "bar": 80,
+   "beat": 1.4999,
+   "hand": "right",
+   "gx": 4.55,
+   "gy": -1.25
+  },
+  {
+   "bar": 88,
+   "beat": 1,
+   "hand": "left",
+   "gx": -3,
+   "gy": 1
+  },
+  {
+   "bar": 88,
+   "beat": 1,
+   "hand": "right",
+   "gx": 3,
+   "gy": 2
+  },
+  {
+   "bar": 88,
+   "beat": 1.422,
+   "hand": "right",
+   "gx": 2.15,
+   "gy": -0.35
+  },
+  {
+   "bar": 88,
+   "beat": 1.653,
+   "hand": "left",
+   "gx": -0.95,
+   "gy": -1.65
   }
  ],
  "walls": [
@@ -1101,6 +1338,12 @@
  ],
  "musicalCues": [
   {
+   "name": "First alternating snare roll comes forward",
+   "time": 32.486,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "Kick pickup",
    "time": 36.293,
    "hand": "left",
@@ -1137,6 +1380,102 @@
    "hand": "right",
    "kind": "hit",
    "shape": "joined"
+  },
+  {
+   "name": "First drop leans under the next beat",
+   "time": 38.44,
+   "hand": "right",
+   "kind": "dodge"
+  },
+  {
+   "name": "Second kick burst begins on the right",
+   "time": 104.864,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Second kick burst alternates left",
+   "time": 104.98700000000001,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Second kick burst returns right",
+   "time": 105.114,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Second kick burst closes left",
+   "time": 105.226,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Returned title joins in the stop",
+   "time": 105.343,
+   "hand": "right",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Second drop lands low on the left",
+   "time": 106.769,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Second drop turns under the opposite wall",
+   "time": 107.01,
+   "hand": "left",
+   "kind": "dodge"
+  },
+  {
+   "name": "Final pickup begins its longer kick run",
+   "time": 156.544,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Final build has a separate high vocal pickup",
+   "time": 158.455,
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.42
+  },
+  {
+   "name": "Final title lands together in the stop",
+   "time": 158.699,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Last drop catches the widest low stance",
+   "time": 160.101,
+   "hand": "right",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Last drop leans toward the open side",
+   "time": 160.345,
+   "hand": "right",
+   "kind": "dodge"
+  },
+  {
+   "name": "Last sung hit",
+   "time": 175.345,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Trailing kick threads under the sung hit",
+   "time": 175.656,
+   "hand": "left",
+   "kind": "hit"
   }
- ]
+ ],
+ "status": "Distinct roll, kick run, vocal stop and low drop actions, with different preparations for the two returns."
 }

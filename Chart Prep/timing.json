@@ -502,6 +502,8 @@
       "artist": "Kongsted",
       "title": "Whine Dat (feat. Andre “GC” Fennell)",
       "audio": "audio/vLim2Uxn5DM.ogg",
+      "cover": "covers/vLim2Uxn5DM.png",
+      "coverSha256": "bebe222a57a9769b9b276a5532c0b05d1fb5135cb5b1648c1cd5df825f659a0b",
       "output": "Songs/Kongsted - Whine Dat (feat. Andre “GC” Fennell) (Master).synth",
       "durationSeconds": 182.439184,
       "sourceDurationSeconds": 182.439184,
@@ -705,6 +707,8 @@
       "artist": "DROELOE",
       "title": "Only Be Me",
       "audio": "audio/DkWqeSZYl1c.ogg",
+      "cover": "covers/DkWqeSZYl1c.png",
+      "coverSha256": "7833c87ea0b25c0d3fa1c002dcae2fea59e8570f00bd63fdfa229484db243d84",
       "output": "Songs/DROELOE - Only Be Me (Master).synth",
       "durationSeconds": 208.329433,
       "sourceDurationSeconds": 208.329433,
@@ -1989,6 +1993,175 @@
       "gridStatus": "waveform-checked for choreography",
       "beatsPerBar": 4,
       "audioName": "Son of Man.ogg"
+    },
+    {
+      "videoId": "bv-behb83H8",
+      "source": "https://www.youtube.com/watch?v=bv-behb83H8",
+      "artist": "Stonebank feat. EMEL",
+      "title": "Be Alright",
+      "audio": "audio/bv-behb83H8.ogg",
+      "cover": "covers/bv-behb83H8.png",
+      "output": "Songs/Stonebank feat. EMEL - Be Alright (Master).synth",
+      "durationSeconds": 299.37068,
+      "sourceDurationSeconds": 299.37068,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2c1aaa03ec5bfa974f17aa50ec0cb8602b990adf7076e5c97418efffa8cbfe02",
+      "coverSha256": "865223967e125a3df95f5b762324fb47548abe1fcf37e2f11b039afed3d16bdf",
+      "bpm": 170,
+      "beatAnchorSeconds": 0.05,
+      "explicit": null,
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 1,
+          "endSeconds": 17,
+          "matches": 46,
+          "medianOffsetMs": 0.1,
+          "iqrMs": 2.5
+        },
+        {
+          "startSeconds": 126,
+          "endSeconds": 142,
+          "matches": 45,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 2.6
+        },
+        {
+          "startSeconds": 245,
+          "endSeconds": 261,
+          "matches": 45,
+          "medianOffsetMs": 3.3,
+          "iqrMs": 2.6
+        }
+      ],
+      "gridNotes": "170 BPM across instrumental and drop sections. The quieter vocal passages have few comparable transients. The lyric video’s captions provide approximate vocal entrances."
+    },
+    {
+      "videoId": "0HsybYhItKI",
+      "source": "https://www.youtube.com/watch?v=0HsybYhItKI",
+      "artist": "Вирус",
+      "title": "Просто рядом иди",
+      "audio": "audio/0HsybYhItKI.ogg",
+      "audioName": "Virus - Prosto Ryadom Idi.ogg",
+      "cover": "covers/0HsybYhItKI.png",
+      "output": "Songs/Вирус - Просто рядом иди (Master).synth",
+      "durationSeconds": 210.047732,
+      "sourceDurationSeconds": 210.047732,
+      "sourceStartCutSeconds": 0,
+      "sha256": "22f92ef14c597c69b83db7cce38ced3a2726b2b2de65061c2947836c5c60dc0a",
+      "coverSha256": "0746aa2e75227f47cc98343f928f90b6c166792369227d7b2b30e7bce6946abd",
+      "bpm": 140.09,
+      "beatAnchorSeconds": 14.274,
+      "explicit": null,
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 43.49,
+          "endSeconds": 59.49,
+          "matches": 37,
+          "medianOffsetMs": 0.5,
+          "iqrMs": 3.9
+        },
+        {
+          "startSeconds": 105.5,
+          "endSeconds": 121.5,
+          "matches": 38,
+          "medianOffsetMs": -0.1,
+          "iqrMs": 4.4
+        },
+        {
+          "startSeconds": 167.51,
+          "endSeconds": 183.51,
+          "matches": 26,
+          "medianOffsetMs": 2.0,
+          "iqrMs": 5.7
+        }
+      ],
+      "gridNotes": "The bass and clap support a 140.09 BPM grid in the main dance sections. Audition the very quiet and less regular lead-in before choosing the chart entrance."
+    },
+    {
+      "videoId": "JlxByc0-V40",
+      "source": "https://www.youtube.com/watch?v=JlxByc0-V40",
+      "artist": "Beyoncé",
+      "title": "Sweet Dreams",
+      "audio": "audio/JlxByc0-V40.ogg",
+      "cover": "covers/JlxByc0-V40.png",
+      "output": "Songs/Beyoncé - Sweet Dreams (Master).synth",
+      "durationSeconds": 242.996848,
+      "sourceDurationSeconds": 242.996848,
+      "sourceStartCutSeconds": 0,
+      "sha256": "7f510aa25f02ce7def023060ad00833f3f142a64f0f9690d02c3201208b084d8",
+      "coverSha256": "fb1d70c4ff2818a12624897950365c7974000e551582434949fbe961ef98cad2",
+      "bpm": 121.99,
+      "beatAnchorSeconds": 42.076,
+      "explicit": null,
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 44.46,
+          "endSeconds": 60.46,
+          "matches": 27,
+          "medianOffsetMs": 4.1,
+          "iqrMs": 8.1
+        },
+        {
+          "startSeconds": 117.0,
+          "endSeconds": 133.0,
+          "matches": 27,
+          "medianOffsetMs": -0.5,
+          "iqrMs": 3.5
+        },
+        {
+          "startSeconds": 189.54,
+          "endSeconds": 205.54,
+          "matches": 30,
+          "medianOffsetMs": -2.9,
+          "iqrMs": 3.2
+        }
+      ],
+      "gridNotes": "The working anchor is the beat near the first verse. The music-video intro has a separate sound-design passage. Vocal caption timecodes indicate phrases and can lead or lag the true attack."
+    },
+    {
+      "videoId": "ho7wc9PGGE0",
+      "source": "https://www.youtube.com/watch?v=ho7wc9PGGE0",
+      "artist": "The White Panda",
+      "title": "Shooting Superstars",
+      "audio": "audio/ho7wc9PGGE0.ogg",
+      "cover": "covers/ho7wc9PGGE0.png",
+      "output": "Songs/The White Panda - Shooting Superstars (Master).synth",
+      "durationSeconds": 200.190862,
+      "sourceDurationSeconds": 200.190862,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2dcca88802566bb72cf0c28360c34347d52bf2afa48ae896f7057b1edc65ffa8",
+      "coverSha256": "567459b12d218a7c444418c42f10bdf7066d65de31e542d27ce642586fdabe07",
+      "bpm": 124.965,
+      "beatAnchorSeconds": 0.412,
+      "explicit": null,
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 16.24,
+          "endSeconds": 32.24,
+          "matches": 31,
+          "medianOffsetMs": 5.8,
+          "iqrMs": 3.7
+        },
+        {
+          "startSeconds": 88.0,
+          "endSeconds": 104.0,
+          "matches": 33,
+          "medianOffsetMs": -11.6,
+          "iqrMs": 6.1
+        },
+        {
+          "startSeconds": 159.76,
+          "endSeconds": 175.76,
+          "matches": 34,
+          "medianOffsetMs": -7.8,
+          "iqrMs": 8.3
+        }
+      ],
+      "gridNotes": "The opening pulse and longer synth pattern agree near 124.965 BPM. Later sections have weaker onset matches in the same band. Check the bass and backbeat before locking the final phrases."
     }
   ]
 }

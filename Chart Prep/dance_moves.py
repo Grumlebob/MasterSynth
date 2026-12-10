@@ -1280,6 +1280,25 @@ MOVES = {
         'events': chains([(0, -2, 0), (.5, 1.5, 3), (1, -2, 0), (1.5, 1.5, -2)],
                          [(0, 2, 0), (.5, -1.5, -2), (1, 2, 0), (1.5, -1.5, 3)], bend=.3, loop=2),
     },
+    'dead_wrong_pick_roll': {
+        'beats': 4, 'feel': 'any', 'energy': 2, 'follow': 'mirror', 'shaped': True,
+        'technique': 'Reach around the two guitar contacts while the other hand follows the bass underneath. '
+                     'The picked phrase folds across the center and passes to the other hand on the answer.',
+        'events': [
+            ('note', 0, 'L', -2, 1, [(.27, -4.1, 1.8), (.56, -3.4, 3.9), (.77, -2.05, 2.9)]),
+            ('note', 0, 'R', .65, -2.45, None),
+            ('note', .5, 'R', -.45, -1.65, None),
+            ('note', 1, 'L', -1.15, 2.35, [(1.26, -.8, 3.25), (1.55, .7, 4.2), (1.78, 1.95, 1.9)]),
+            ('note', 1, 'R', .7, -2.65, None),
+            ('note', 1.5, 'R', 2.85, -1.8, None),
+            ('note', 2, 'L', 1.7, .8, None),
+            ('note', 2, 'R', 3.55, 1.85, [(2.27, 4.65, 3.95), (2.54, 2.9, 4.15), (2.77, 1.3, 2.9)]),
+            ('note', 2.5, 'L', .35, -1.9, None),
+            ('note', 3, 'R', 1.35, 2.0, [(3.27, 2.95, .6), (3.53, 3.45, -1.6), (3.7, 1.65, -1.92)]),
+            ('note', 3, 'L', -1.35, -2.15, None),
+            ('note', 3.5, 'L', -2.55, -1.3, None),
+        ],
+    },
     'disco_point': {
         'beats': 4, 'feel': 'any', 'energy': 2, 'follow': 'same', 'shaped': True, 'figure': True,
         'technique': "Stayin' Alive: one arm points high out to its side while the other rests on the hip; on "
