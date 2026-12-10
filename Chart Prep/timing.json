@@ -1900,6 +1900,95 @@
       "gridStatus": "waveform-checked for choreography",
       "beatsPerBar": 4,
       "audioName": "Grease.ogg"
+    },
+    {
+      "videoId": "tiBaBca7-rY",
+      "source": "https://www.youtube.com/watch?v=tiBaBca7-rY",
+      "artist": "Phil Collins",
+      "title": "Son of Man",
+      "audio": "audio/tiBaBca7-rY.ogg",
+      "output": "Songs/Phil Collins - Son of Man (Master).synth",
+      "durationSeconds": 163.533333,
+      "sourceDurationSeconds": 163.533333,
+      "sourceStartCutSeconds": 0,
+      "sha256": "458818c44ccb9d6892d7e14df7566862b229e506c2df76a946210731db1a8cb4",
+      "explicit": null,
+      "phaseCheckBand": "hat",
+      "gridChecks": [
+        {
+          "startSeconds": 12.39,
+          "endSeconds": 28.39,
+          "matches": 37,
+          "medianOffsetMs": 2.4,
+          "iqrMs": 8.5
+        },
+        {
+          "startSeconds": 70.5,
+          "endSeconds": 86.5,
+          "matches": 38,
+          "medianOffsetMs": 3.6,
+          "iqrMs": 11.1
+        },
+        {
+          "startSeconds": 128.61,
+          "endSeconds": 144.61,
+          "matches": 37,
+          "medianOffsetMs": -1.6,
+          "iqrMs": 15.7
+        }
+      ],
+      "gridNotes": "The top percussion tracks this phase through the arrangement. Backbeat pairs support the straight four-beat count. The first phrase and last fill still need an ear check.",
+      "landmarks": [
+        {
+          "seconds": 0.48,
+          "cue": "Opening rhythmic phrase"
+        },
+        {
+          "seconds": 12.4,
+          "cue": "Percussion fills out"
+        },
+        {
+          "seconds": 27.9,
+          "cue": "Early lift"
+        },
+        {
+          "seconds": 41.4,
+          "cue": "Stronger passage"
+        },
+        {
+          "seconds": 56.5,
+          "cue": "Percussion softens"
+        },
+        {
+          "seconds": 67.7,
+          "cue": "Bright return"
+        },
+        {
+          "seconds": 97,
+          "cue": "Break"
+        },
+        {
+          "seconds": 102.7,
+          "cue": "Percussion returns"
+        },
+        {
+          "seconds": 115.5,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 151.5,
+          "cue": "Final percussion push"
+        },
+        {
+          "seconds": 157.6,
+          "cue": "Ending release"
+        }
+      ],
+      "bpm": 141.735,
+      "beatAnchorSeconds": 0.48,
+      "gridStatus": "waveform-checked for choreography",
+      "beatsPerBar": 4,
+      "audioName": "Son of Man.ogg"
     }
   ]
 }

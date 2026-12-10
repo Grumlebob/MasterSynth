@@ -109,3 +109,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. The prepared timing guide, Ogg transients and lyric windows supply cue identities. Listening confirmation remains pending. The section change tool flags four candidates, including the 1:14.49 stop and the texture change after the late title near 2:50.57.
 - Game import remains pending. Headset play remains pending. Check 0:00–0:08.057, 0:53.104–0:53.643 and 2:47.973–2:48.497.
 - Package is `Songs/Frankie Valli - Grease (Master).synth`. SHA-256 is `80442d27df116080689e66d3b66677e20ebda420151de81432105239088503ff`.
+
+## Son of Man
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline uses 141.735 BPM at 0.480 s. The three prepared phase checks have median offsets of +2.4, +3.6 and −1.6 ms.
+- The opening alternates high and low hands on the drum strokes. The lift at 11.040 s hits high left while the separate 16.148 s lift opens high and wide to the right. The first eight seconds travel 2.64 units/s across ten side changes.
+- Rising rails reach their checked positions at 35.820 and 38.153 s on the way to the high 41.735 s title over a side step. The 82.398 s return trades the high hand, and the 130.020 s title widens its release. The single-contact and traveling-rail versions ran at 1×. The traveling rail makes each title exit part of the same movement.
+- The closing calls climb at 147.375, 149.899 and 152.020 s. The free hand gets short drum answers between them. The 161.483 s contact closes the quiet release.
+- The published Master has 831 targets and 311 rails. It clears 14 musical cues, the selected standout peaks, seven full-size turn runs and 88.3% strong-hit coverage. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. The prepared lyric windows and measured onsets supply cue identities. Listening confirmation remains pending, particularly the closing calls. The section change tool still flags the texture change near 151.18 s.
+- Game import remains pending. Headset play remains pending. Check 0:11.040 and 0:16.148, the rise and title at 0:35.820–0:41.735, and the closing sequence at 2:27.375–2:32.020.
+- Package is `Songs/Phil Collins - Son of Man (Master).synth`. SHA-256 is `ee482f4358e65fd4925618614a7131742a1b9c53a376a6b4f2bbc207c7bb0fde`.
