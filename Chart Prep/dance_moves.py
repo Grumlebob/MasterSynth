@@ -580,6 +580,349 @@ MOVES = {
             pair(3, (-2, 1), (0, -1)), pair(3.5, (-5, -1), (-3, 1)),
         ),
     },
+    'power_chant': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'mirror', 'shaped': True, 'figure': True,
+        'technique': 'POWER opening chant: a full-width side landing alternates with a tight high-low stack. '
+                     'The pair steps left, centre, right, centre on the 154 BPM pulse; the stacked hand trades '
+                     'height before the next side landing.',
+        'events': flat(
+            chain('L', [(0, -5, -1), (.5, 0, 4), (1, 3, 1), (1.5, 0, -3)],
+                  bend=1.8, lead=.14, reach=.62),
+            chain('R', [(0, -3, 1), (.5, 1, -2), (1, 5, -1), (1.5, 0, 4)],
+                  bend=-1.8, lead=.14, reach=.62),
+            ('note', 2, 'B', 0, -4),
+            chain('L', [(2.5, 0, 4), (3, 3, -1), (3.5, 0, -3)],
+                  bend=1.8, lead=.14, reach=.62),
+            chain('R', [(2.5, 1, -2), (3, 5, 1), (3.5, 0, 4)],
+                  bend=-1.8, lead=.14, reach=.62),
+        ),
+    },
+    'power_chant_return': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Return to the opening chant from the right-side landing. The hands drop into a low '
+                     'centre stack, burst wide overhead on the vocal peak, then cross back out to the left.',
+        'events': flat(
+            chain('L', [(0, 5, -1), (.5, 0, -3), (1, -3, -1), (1.5, 0, -4)],
+                  bend=-1.8, lead=.14, reach=.70),
+            chain('R', [(0, 3, 1), (.5, 1, 4), (1, -5, 1), (1.5, 0, -1)],
+                  bend=1.8, lead=.14, reach=.70),
+            pair(2, (-5, 4), (5, 4)),
+            chain('L', [(2.5, 0, 3), (3, -5, 4), (3.5, 0, -3)],
+                  bend=-1.8, lead=.14, reach=.69),
+            chain('R', [(2.5, 1, -3), (3, -3, -1), (3.5, 0, 4)],
+                  bend=-1.8, lead=.14, reach=.69),
+        ),
+    },
+    'power_hook': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Reach across from a low side landing, trade the centre stack, and drive to the far side.',
+        'events': flat(
+            pair(0, (-5, -1), (-3, 5), None, [(.5, -1, 5)]),
+            ('note', .75, 'R', 0, 3),
+            ('note', 1.25, 'L', -1, -3, [(1.75, 0, 1)]),
+            ('note', 1.75, 'R', 2, 2, [(2, .5, -.5)]),
+            pair(2.25, (0, 3), (0, -2)),
+            ('note', 2.75, 'L', 2, 2), ('note', 3.25, 'R', 4, -1),
+            pair(3.5, (4, -2), (4, 2)),
+        ),
+    },
+    'power_title_step': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'POWER title call: land low and high on the far left, carry the upper hand through a '
+                     'cross-body exchange, trade the centre stack, then drive the pair to the far right.',
+        'events': flat(
+            pair(0, (-5, -1), (-3, 5), None, [(.5, -1, 5)]),
+            ('note', .75, 'R', 0, 4),
+            ('note', 1, 'R', 2, 2),
+            ('note', 1.25, 'L', 2, -3, [(1.75, 0, 1)]),
+            ('note', 1.75, 'R', 4, 2, [(2, 1, -.5)]),
+            pair(2.25, (0, 4), (0, -2)),
+            ('note', 2.5, 'R', 1, 3), ('note', 2.75, 'L', -2, 3),
+            ('note', 3, 'L', -5, 2), ('note', 3.25, 'R', -1, -1),
+            pair(3.5, (-5, -2), (-3, 2)), ('note', 3.8125, 'L', -5, 2),
+        ),
+    },
+    'power_hook_return': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Return to the title step from the right, with the left hand taking the upper route. '
+                     'Keep the vocal rhythm, drop through a reversed centre stack, and finish by driving left.',
+        'events': flat(
+            pair(0, (5, 5), (3, -1), [(.5, 1, 5)], None),
+            ('note', .75, 'L', 0, 4),
+            ('note', 1.25, 'R', -2, -3, [(1.75, -1, 1)]),
+            ('note', 1.75, 'L', -4, 2, [(2, -1, -.5)]),
+            pair(2.25, (0, -2), (0, 5)),
+            ('note', 2.75, 'R', 2, 3), ('note', 3, 'R', -2, 0),
+            ('note', 3.25, 'L', -5, -1), pair(3.5625, (-5, 2), (-3, -2)),
+        ),
+    },
+    'power_double_cross': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A four-beat cross-and-return: paired steps cross close to centre with one hand clearly high, '
+                     'then single-hand jabs catch the offbeat snare before the pair drives back across the floor.',
+        'events': flat(
+            pair(0, (-4, -1), (-2, 1)),
+            ('note', .25, 'L', -1, 3), ('note', .75, 'R', -2, -3),
+            pair(1, (1, -2), (-1, 2)), ('note', 1.25, 'R', 1, 4),
+            pair(1.5, (2, -1), (4, 1)),
+            pair(2, (2, 1), (4, -1)), ('note', 2.25, 'L', 5, 4),
+            pair(2.5, (1, 2), (-1, -2)),
+            pair(3, (-2, 1), (0, -1)), ('note', 3.25, 'R', 1, 4),
+            pair(3.5, (-5, -1), (-3, 1)),
+        ),
+    },
+    'power_fist_pump': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'mirror', 'shaped': True, 'figure': True,
+        'technique': 'Pump both fists on the eighths, and let the left hand catch the sixteenth-note vocal and '
+                     'snare replies inside the pump before it snaps toward the next sample.',
+        'events': flat(
+            chain('L', [(0, -2, 0), (.5, -3.5, 3), (.75, -2.5, 1), (1, -2, 0),
+                        (1.25, -2.5, 1), (1.5, -3.5, 3), (2.0625, -1.5, 0),
+                        (2.5, 0, 3.5), (3, -1.5, 0), (3.25, -.5, 1.75),
+                        (3.5, 0, 3.5), (3.8125, -4, 0)], bend=.8, lead=.125, reach=.55),
+            chain('R', [(0, 2, 0), (.5, .5, 3.5), (.75, 1.5, 1.5), (1, 2, 0),
+                        (1.25, 1.5, 1.5), (1.5, .5, 3.5), (2.0625, 1.5, 0),
+                        (2.25, 2, 1.5), (2.5, 3.5, 3), (3, 1.5, 0),
+                        (3.5, 3.5, 3)], bend=-.8, lead=.125, reach=.55),
+        ),
+    },
+    'power_dodge': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True,
+        'technique': 'Answer the vocal exclamation with a side-wall lean and an open-side jab. The lead hand '
+                     'snaps up; the other hand follows low, then both recoil toward the open side.',
+        'events': [
+            ('note', 0, 'L', -5, 0, [(.25, -5, 2), (.42, -4, 4)]),
+            ('note', .5, 'R', -4, -2, [(.75, -2, -1)]),
+            ('note', 1, 'L', -3, 4, [(1.25, -4, 2)]),
+            ('note', 1.5, 'R', -1, -2, [(1.75, -3, 0)]),
+        ],
+    },
+    'power_dodge_phrase': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Four quick vocal pickups sweep down the open left side, then the left hand strikes on the '
+                     'right-wall dodge. The answering hand recoils low after the shout.',
+        'events': flat(
+            ('note', 0, 'L', -1, 1),
+            chain('L', [(.568, -5, -2), (1.01, -3, 3), (1.463817, -5, 0),
+                        (3.26, -3, 4), (3.83, -3, 0)], bend=1.8, lead=.14, reach=.62),
+            ('note', .805, 'R', -1, -3), ('note', 1.266, 'R', 0, -2),
+            ('note', 2.264, 'R', 1, -2), ('note', 3.51, 'R', 2, -1),
+        ),
+    },
+    'power_dodge_phrase_return': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Repeat the vocal run on the right, keeping the left hand low on the opposite hip as the '
+                     'right hand punches out past the left-side wall.',
+        'events': flat(
+            ('note', .64, 'L', 0, -2), ('note', 1.26, 'L', 0, -1),
+            ('note', 1.52, 'L', 1, -3),
+            chain('L', [(2.31, -2, 2), (3.83, -3, 2)], bend=-1.8, lead=.14, reach=.62),
+            chain('R', [(1.01, 5, 2), (1.603017, 5, 0), (2.125, 4, -2),
+                        (2.58, 3, 2), (3.26, 3, 4)],
+                  bend=1.8, lead=.14, reach=.62),
+        ),
+    },
+    'power_rap_exchange': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A syncopated rap figure: the left hand cuts across on the eighths while the right answers '
+                     'in the sixteenth gaps. Both paths trade high and low, and the midpoint steps from hip to hip.',
+        'events': flat(
+            chain('L', [(0, -5, -1), (.5, -2, 4), (1, 3, 1), (1.5, 2, -3),
+                        (2, -5, 1), (2.5, -1, -3), (3, 5, 0), (3.5, 1, 4)],
+                  bend=.34, lead=.22, reach=.76),
+            chain('R', [(.25, -3, 1), (.75, 0, -2), (1.25, 5, 1), (1.75, 0, 4),
+                        (2.25, -3, -1), (2.75, 0, 4), (3.25, 5, -2), (3.75, 0, 4)],
+                  bend=-.34, lead=.22, reach=.76),
+        ),
+    },
+    'power_rap_return': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Return to the rap exchange from the other side. The right hand leads the low route, the '
+                     'left answers high, and both hands cross out on the second phrase.',
+        'events': flat(
+            chain('L', [(0, 5, 1), (.5, 1, -3), (1, -4, -1), (1.5, -1, 4),
+                        (2, 5, -2), (2.5, 0, 4), (3, -5, 1), (3.5, -1, -3)],
+                  bend=-.3, lead=.22, reach=.76),
+            chain('R', [(.25, 3, -1), (.75, 0, 4), (1.25, -5, 0), (1.75, -1, -3),
+                        (2.25, 3, 1), (2.75, 0, -3), (3.25, -5, -1), (3.75, -1, 4)],
+                  bend=.3, lead=.22, reach=.76),
+        ),
+    },
+    'power_drop_exchange': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Open the drop with a wide overhead V on the peak, then trade rapid low and high strikes '
+                     'across the floor on the syncopated kick and snare.',
+        'events': flat(
+            pair(0, (-5, 5), (5, 5)),
+            chain('L', [(.5, -2, 0), (1, 3, 3), (1.5, 0, -3), (2, -5, 1),
+                        (2.5, -1, -3), (3, 5, 0), (3.5, 1, 4)], bend=.34, lead=.22, reach=.76),
+            chain('R', [(.25, 4, 3), (.75, 0, -2), (1.25, 5, 1), (1.75, 0, 4),
+                        (2.25, -3, -1), (2.75, 0, 4), (3.25, 5, -2), (3.75, 0, 4)],
+                  bend=-.34, lead=.22, reach=.76),
+        ),
+    },
+    'power_peak_burst': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True, 'peak': 0,
+        'technique': 'Burst into the exposed overhead V, then mark the two quick drum accents as the hands scoop '
+                     'through chest height and land together low.',
+        'events': flat(
+            pair(0, (-5, 5), (5, 5),
+                 [(.35, -4, 4), (.65, -3, 3)], [(.35, 4, 4), (.65, 3, 3)]),
+            pair(.8, (-2, 2), (2, 2), [(1.08, -1, 0)], [(1.08, 1, 0)]),
+            pair(1.25, (-1, -2), (1, -2), [(1.35, -1, -3)], [(1.35, 1, -3)]),
+            pair(1.5, (-1, -3), (1, -3)),
+        ),
+    },
+    'power_chop_fill': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Trade a rising chop with a low guard, then cut through the three late drum pickups into the '
+                     'next side throw.',
+        'events': flat(
+            ('note', 0, 'L', -1, 3), ('note', 0, 'R', 0, -3),
+            ('note', .25, 'R', 3, 1),
+            ('note', 1, 'R', 1, 3), ('note', 1, 'L', 0, -3),
+            ('note', 1.25, 'L', -1, 1), ('note', 1.5, 'R', 4, -1),
+            ('note', 1.83, 'L', -2, -2),
+        ),
+    },
+    'power_bass_pocket': {
+        'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
+        'technique': 'Keep the low bass pair and hip rock, with clipped hand answers on the offbeat snare '
+                     'attacks; the hands stay low until the line opens.',
+        'events': flat(
+            pair(0, (-5, -3), (-3, -3)),
+            ('note', .75, 'L', -4, 1), ('note', 1, 'R', 2, 2),
+            ('note', 1.5, 'L', -1, -2), pair(2, (1, -3), (5, -2)),
+            ('note', 2.25, 'R', 4, -1), ('note', 2.75, 'R', 3, 1),
+            ('note', 3, 'L', -1, 1), ('note', 3.25, 'L', 3, -2),
+            ('note', 3.5, 'R', 1, -1), pair(3.75, (-2, -1), (0, -1)),
+        ),
+    },
+    'power_hip_sweep': {
+        'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A grounded left-to-right hip sweep with short upper-hand slashes on the syncopated snare. '
+                     'The pair steps wide on the bass, then the free hand cuts back through centre.',
+        'events': flat(
+            pair(0, (-5, -2), (-3, 0)),
+            ('note', .5, 'R', -4, 3), ('note', .75, 'L', -2, -2),
+            pair(1, (-3, -2), (-1, 2)), ('note', 1.25, 'R', 1, -2),
+            ('note', 1.5, 'R', 1, 3), pair(2, (0, -2), (3, 1)),
+            ('note', 2.25, 'L', 3, -2),
+            pair(3, (2, 1), (5, -1)), ('note', 3.5, 'L', 2, -1),
+            ('note', 3.75, 'R', 3, -2),
+        ),
+    },
+    'power_yellow_swing': {
+        'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Keep the yellow bottom-centre / high-side pendulum, and flick the free hand into the '
+                     'sixteenth pickup before each swing lands.',
+        'events': [
+            ('note', 0, 'B', 0, -3), ('note', .25, 'L', -2, 2),
+            ('note', .75, 'R', 3, 1), ('note', 1, 'B', 5, 3),
+            ('note', 1.5, 'L', 3, -2), ('note', 2, 'B', 0, -3),
+            ('note', 2.25, 'R', 2, 2), ('note', 2.75, 'L', -3, 1),
+            ('note', 3, 'B', -5, 3), ('note', 3.25, 'R', -4, 2),
+            ('note', 1.25, 'L', 4, 2), ('note', 3.5625, 'R', 0, -2),
+        ],
+    },
+    'power_lift_after': {
+        'beats': 1, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
+        'technique': 'Three clipped hand changes finish the lift on the exposed sixteenth-note fill.',
+        'events': [
+            ('note', .25, 'L', -4, 2), ('note', .5, 'R', 0, -3),
+            ('note', .75, 'L', 1, -2), ('note', .83, 'R', 0, -2),
+        ],
+    },
+    'power_slam_sync': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Land the low joined slam, rebound to opposite sides, then punch across on the offbeat '
+                     'before trading the top route.',
+        'events': flat(
+            ('note', 0, 'B', 0, -4),
+            ('note', .25, 'L', -5, -1), ('note', .75, 'R', 5, 2),
+            pair(1, (-5, 1), (5, -2)),
+            ('note', 1.25, 'L', 0, 4), ('note', 1.5, 'R', -1, -3),
+            ('note', 1.75, 'L', -1, 0),
+        ),
+    },
+    'power_cross_sync': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A short cross-punch run with one extra hit on the late syncopation before the return step.',
+        'events': flat(
+            chain('L', [(0, 2, 0), (.5, 1, 4), (1, 5, 4), (1.25, 4, -2), (1.75, -3, -1)],
+                  bend=.3, lead=.18, reach=.72),
+            chain('R', [(0, 5, 0), (.5, 0, -3), (1, -5, -2), (1.5, -2, 4)],
+                  bend=-.3, lead=.18, reach=.72),
+        ),
+    },
+    'power_cross_punch': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A compact double cross: both fists strike through the centre with a clear high-low gap, '
+                     'then the left hand catches the late syncopation before the return punch.',
+        'events': flat(
+            chain('L', [(0, -2, 0), (.5, 1.5, 3), (1, -2, 0), (1.25, 0, 1),
+                        (1.5, 1.5, 3)], bend=.55, lead=.125, reach=.70, then=(2, -1, -3)),
+            chain('R', [(0, 2, 0), (.5, -1.5, -2), (1, 2, 0), (1.5, -1.5, -2)],
+                  bend=-.35, lead=.125, reach=.70, then=(2, 1, -3)),
+        ),
+    },
+    'sample_snap': {
+        'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
+        'technique': 'Snap through syncopated high replies, land in a split, and finish with alternating jabs.',
+        'events': flat(
+            ('note', 0, 'R', -3, 0), ('note', .5, 'R', -1, 3), ('note', .75, 'L', -5, -1),
+            ('note', 1, 'R', 4, 3), pair(1.5, (-3, -3), (2, -1)),
+            ('note', 2, 'L', 0, 3), ('note', 2.5, 'L', -4, 2),
+            ('note', 3, 'R', -4, -2), ('note', 3.5, 'L', -1, -1),
+        ),
+    },
+    'power_sample_stop': {
+        'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
+        'technique': 'Hit the exposed angular sample once, cut a short diagonal rail, and release into the '
+                     'stop. The sample return uses the same answer from the other hand.',
+        'events': [
+            ('note', 0, 'L', -5, -1, [(.2, -4, 2), (.42, -2, 3)]),
+        ],
+    },
+    'power_lift': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True,
+        'technique': 'Gather at centre, open up on the chorus peak, then rebound to a low stance.',
+        'events': flat(pair(0, (-1, -1), (1, -1)), pair(.5, (-2, 1), (2, 1)),
+                       pair(1.225, (-3, 5), (3, 5)), pair(1.75, (-3, -2), (3, -2))),
+    },
+    'power_wide_lift': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True,
+        'technique': 'Prepare low and close, drive both hands wide overhead on the late chorus lift, then gather '
+                     'back to the chest.',
+        'events': flat(pair(0, (-1, -2), (1, -2)), pair(.5, (-2, 1), (2, 1)),
+                       pair(1.225, (-5, 5), (5, 5)), pair(1.75, (-4, -2), (4, -2))),
+    },
+    'power_pickup': {
+        'beats': 2, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
+        'technique': 'Step out of the verse on a low pair, send the free hand up, then arrive on the refrain side '
+                     'with the left hand already high.',
+        'events': flat(pair(0, (-4, -1), (-2, 1)), ('note', .5, 'R', 0, 3),
+                       pair(1, (2, -2), (4, 1)), ('note', 1.5, 'L', 3, 4)),
+    },
+    'power_release': {
+        'beats': 4, 'feel': 'straight', 'energy': 1, 'follow': 'same', 'shaped': True,
+        'technique': 'Close on the final hit, then let the hands fall along separated, crossing rails: the left '
+                     'hand finishes just right of centre as the right hand keeps travelling toward the far side.',
+        'events': flat(pair(0, (-5, -3), (-1, 2),
+                            [(.5, -4, -2), (1.5, -1, -3), (2.75, 2, -3)],
+                            [(.5, 0, 1.5), (1.5, 2, 0), (2.75, 5, -1)])),
+    },
+    'annie_waltz_cross': {
+        'beats': 3, 'feel': 'any', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'A joined high pickup leads into one-column crossed stacks. Trade the upper hand on each '
+                     'waltz beat and curve the lower hand around the outside between contacts.',
+        'events': flat(
+            ('note', 0, 'B', 0, 4),
+            pair(.5, (1, 5), (0, -1), [(.75, 1.4, 2)], [(.75, -.4, 2)]),
+            pair(1, (1, -1), (0, 5), [(1.5, 1.4, 2)], [(1.5, -.4, 2)]),
+            pair(2, (1, 5), (0, -1)),
+        ),
+    },
     'duck_step': {
         'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'both',
         'technique': 'Lower both hands into a duck, move sideways while low, and rise into the next step.',

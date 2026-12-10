@@ -1,0 +1,127 @@
+John Denver - Annie's Song | 147.0 BPM | anchor 0.943s | beat 0.40816s | bar 1.6327s | audio 182.253s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars   -1-  14 (   0.00s): not enough kick peaks
+  bars   15-  30 (  25.43s): not enough kick peaks
+  bars   31-  46 (  51.56s):  +12.2 ms  IQR  60.1  n=11
+  bars   47-  62 (  77.68s): not enough kick peaks
+  bars   63-  78 ( 103.80s):   +3.1 ms  IQR  49.0  n=25
+  bars   79-  94 ( 129.92s):   -9.1 ms  IQR  15.9  n=13
+  bars   95- 110 ( 156.04s):   +8.6 ms  IQR  32.7  n=12
+  bars  111- 126 ( 182.17s): not enough kick peaks
+
+bar   -1    0.000s |    |   .|....|....| /         ... ...  0.00
+bar    0    0.943s |S...|....|....|h...| / S.. ... ... h..  0.06 #
+bar    1    2.576s |....|....|....|....| / ... ... ... ...  0.06 #
+bar    2    4.208s |...s|....|....|....| / ... ... ... ...  0.07 ##
+bar    3    5.841s |....|....|....|....| / ... ... ... ...  0.07 ##
+bar    4    7.474s |....|..k.|....|..Ss| / ... ... ... ..S  0.12 ###
+bar    5    9.106s |svs.|k.s.|..s.|.hKs| / sh. k.. ... .hk  0.32 #########
+bar    6   10.739s |Ssks|s.s.|.hs.|sss.| / Sss ss. .hk ss.  0.44 #############
+bar    7   12.371s |sss.|..s.|....|..ss| / s.s ..s ... ..s  0.32 #########
+bar    8   14.004s |..K.|..v.|..vh|..K.| / ..s ... .vh ...  0.32 #########
+bar    9   15.637s |.s.s|s...|.kk.|....| / .ss s.. ... ...  0.28 ########
+bar   10   17.269s |....|..k.|....|..SS| / ... ... ... .vS  0.14 ####
+bar   11   18.902s |v.ss|.vv.|hs.h|.vks| / v.s ... h.. ..s  0.33 #########
+bar   12   20.535s |sss.|....|..S.|.sss| / s.. ... ..k .s.  0.42 ############
+bar   13   22.167s |ssss|sss.|....|..sS| / sss sk. ... ..S  0.30 #########
+bar   14   23.800s |..vk|.v..|....|.ssK| / ..k .vs ... .sK  0.31 #########
+bar   15   25.433s |ksss|skss|skss|ssss| / kss sks sss sss  0.46 #############
+bar   16   27.065s |k...|...k|....|...S| / k.. ..k ... ..S  0.26 #######
+bar   17   28.698s |Svhs|...v|....|.v.S| / Shh ... ... .v.  0.38 ###########
+bar   18   30.331s |.kss|s...|...h|kk..| / ..s s.. ..h k..  0.49 ##############
+bar   19   31.963s |....|...v|k...|...v| / ... ... k.. ...  0.32 #########
+bar   20   33.596s |S.hh|k...|k.v.|....| / Svh k.. k.. ...  0.28 ########
+bar   21   35.229s |v..h|hk..|....|....| / v.. h.. ... ...  0.31 #########
+bar   22   36.861s |....|....|....|....| / ... ... ... ...  0.21 ######
+bar   23   38.494s |.Sss|hks.|s...|v..S| / .S. hs. s.. v.S  0.39 ###########
+bar   24   40.127s |vks.|....|...h|hk.k| / v.s ... .sh h.k  0.47 ##############
+bar   25   41.759s |....|....|...h|....| / ... ... ..h ...  0.35 ##########
+bar   26   43.392s |.s..|hKKk|.s.k|...S| / ... hKk ... ..s  0.34 ##########
+bar   27   45.025s |sKKk|kksk|k.s.|ssks| / sKK kks kK. sks  0.50 ###############
+bar   28   46.657s |.ss.|ss.s|.KKk|kkKk| / .ss ss. .KK ksk  0.50 ##############
+bar   29   48.290s |.sk.|.hsk|k.s.|.Sk.| / .s. .Sk ks. .Sk  0.41 ############
+bar   30   49.922s |skKk|ksks|K.s.|kvKK| / sKk ksK K.. k.K  0.51 ###############
+bar   31   51.555s |kss.|kkk.|K.KK|k.k.| / kss kk. KKK kkk  0.39 ###########
+bar   32   53.188s |..Ss|SsKK|kkss|v.KK| / .vS SkK k.s v.K  0.43 ############
+bar   33   54.820s |vkKK|kkSs|....|k.kK| / v.k kSs ... k.K  0.40 ###########
+bar   34   56.453s |k...|..KK|..KK|..k.| / k.. ... ..K ...  0.29 ########
+bar   35   58.086s |K.S.|SsKk|ssk.|k.k.| / K.s SsK ss. k..  0.38 ###########
+bar   36   59.718s |KvKk|SsKs|skks|vsKk| / KkK Sss ssk vkk  0.51 ###############
+bar   37   61.351s |skks|ssKk|k.KK|KkKK| / sk. ssk k.K KKK  0.50 ##############
+bar   38   62.984s |k.Sk|K.Ks|sKsk|SKKk| / kSk Khk skk SsK  0.44 #############
+bar   39   64.616s |KsKK|SsKv|kKSk|skKk| / KsK Sss kkk skK  0.70 #####################
+bar   40   66.249s |SSS.|Ssss|K.KK|ssSk| / SSs Sss KKK sss  0.67 ####################
+bar   41   67.882s |kkSk|skKK|SkKK|SkKK| / kkk ssK SSK SsK  0.49 ##############
+bar   42   69.514s |kKKK|SkKS|SkSS|skSK| / kKK SSS SkS ssK  0.55 ################
+bar   43   71.147s |Kkss|ssKk|s.KK|k...| / Kss ssk s.K k.k  0.51 ###############
+bar   44   72.780s |.khS|hskk|kkkk|sssK| / ..S hvK kks ssK  0.51 ###############
+bar   45   74.412s |kksK|ksSS|sk.k|.K.K| / kkK kSS ssk .KK  0.43 ############
+bar   46   76.045s |Kv.k|.k.K|.KKK|kk.k| / Kvs ..K .KK kkK  0.25 #######
+bar   47   77.678s |...k|..sK|kvvS|sk.K| / ..k ..K k.S skK  0.33 #########
+bar   48   79.310s |kkKK|kkks|skks|sskK| / kkK ksk s.k ssK  0.66 ###################
+bar   49   80.943s |ksKs|ssss|.KkK|.skK| / ksk ssk .sK .kk  0.48 ##############
+bar   50   82.576s |s.sS|skvS|Ksks|sksK| / s.S s.K Kks skK  0.49 ##############
+bar   51   84.208s |kKsK|KSKK|kSSS|SKkK| / kKK KKK kSk SSS  0.69 ####################
+bar   52   85.841s |kKSK|KSsS|sKKK|KKsk| / kKK KsS sKK Kkk  0.73 #####################
+bar   53   87.474s |kKsK|KKkK|KSKK|KKkK| / kKk KKK KSK KKK  0.74 ######################
+bar   54   89.106s |KKsK|KksS|kSkK|KKSK| / Kks Kks kSk KKS  0.57 #################
+bar   55   90.739s |KSSS|KKsK|KKKK|KssS| / KSS KSK KKK KSS  0.59 #################
+bar   56   92.371s |SSSK|kKkK|SSSK|SKSK| / SSK kKK SSK SSK  0.55 ################
+bar   57   94.004s |KKKK|KKkS|SSsK|SSsK| / KKK KKK SSK SSK  0.55 ################
+bar   58   95.637s |kSsS|SKKK|SKsK|KksS| / ksk SKK SKK KkK  0.57 #################
+bar   59   97.269s |sSsK|sSsK|SssS|SSSs| / ssK ssK SSK SsS  0.49 ##############
+bar   60   98.902s |SKkK|kSkS|sksk|sSsK| / SKK kSK skS ssK  0.55 ################
+bar   61  100.535s |kSSS|SSsS|kkKk|kkKK| / kSS SsS kkK kkK  0.51 ###############
+bar   62  102.167s |SSss|kSSK|SSSS|sSSS| / SSK kSK SSS sSS  0.52 ###############
+bar   63  103.800s |SsKK|KssS|sSsS|SsSK| / SsK KsK sSK SSK  0.46 #############
+bar   64  105.433s |SSSS|SSSS|KKKS|KSSS| / SSk SkS KSK KSK  0.52 ###############
+bar   65  107.065s |SSSS|SKKK|KSKK|SSSK| / SSK SKK KSK SSK  0.69 ####################
+bar   66  108.698s |KKKK|sskk|sSKK|KSKK| / KKK ssK sSK KSK  0.66 ###################
+bar   67  110.331s |SSSS|SSKK|KKKK|SkKS| / SSS SSK KKK SSS  0.68 ####################
+bar   68  111.963s |SSKK|KKKS|SSKS|KKKK| / SSK KkK SSK KKK  0.61 ##################
+bar   69  113.596s |SkKK|vvSS|KKSS|SKKK| / SkK vsS KSs SKK  0.56 ################
+bar   70  115.229s |SSKs|SsSs|KKKk|skSs| / SSS Sss KKk shs  0.45 #############
+bar   71  116.861s |KkKS|KKKS|SSSS|KKSK| / KSs KSK SSS KKK  0.52 ###############
+bar   72  118.494s |KKSS|SSSS|SKKS|KKKS| / KKS SSS SSS KKK  0.73 ######################
+bar   73  120.127s |SSSS|KSSK|KKSS|SSKK| / SKS KKS KKS SSS  0.63 ##################
+bar   74  121.759s |KKSK|KKKK|KKSK|SKKK| / KKS KKK KKK SKS  0.66 ###################
+bar   75  123.392s |SKKK|KSSK|KSSK|KKKS| / SKK KSK KSK KSS  0.68 ####################
+bar   76  125.025s |sSkK|KSkK|KKKS|SSSS| / sSK KSK KKk SSK  0.69 ####################
+bar   77  126.657s |kSSK|KKKS|sSKK|KkKS| / kSK KKS sKK KKK  0.77 #######################
+bar   78  128.290s |vKKS|kSSs|SKKs|KSKS| / vKS kSs SKk KKK  0.72 #####################
+bar   79  129.922s |sKSK|SKKS|KKKs|kskK| / sKK SKK KKK ks.  0.63 ##################
+bar   80  131.555s |.KSK|KKSs|SKKS|SkKk| / .Kk KKk SKS SKk  0.51 ###############
+bar   81  133.188s |KKKk|ssss|h.kh|.kKk| / KKk sss hkh .Kk  0.44 #############
+bar   82  134.820s |kkv.|k.v.|kKKk|.hss| / kv. ks. kKk .ss  0.24 #######
+bar   83  136.453s |skKs|kKKK|kkks|SSkS| / sSS kKK kks SSK  0.52 ###############
+bar   84  138.086s |SKSK|SSSS|SSSS|kSSS| / SKS SSS SSS kKS  0.81 ########################
+bar   85  139.718s |SSSS|SSSS|SKKK|KSKs| / SSS SSS SKS KSs  0.62 ##################
+bar   86  141.351s |KsSK|kkKS|SSSs|SSSS| / KSS kkK SSS SSS  0.58 #################
+bar   87  142.984s |SkKS|KSKK|KSKS|SKKK| / SSK KSK KSK SKK  0.88 ##########################
+bar   88  144.616s |KSSS|KKSS|KKKK|KSSS| / KSS KKK KKK KSK  0.91 ###########################
+bar   89  146.249s |KKSS|KKKK|KSSK|SSKK| / KKS KSK KSK SSK  0.85 #########################
+bar   90  147.882s |SSSK|SSSS|SSSK|SKKK| / SSK SSK SSS SKk  0.81 ########################
+bar   91  149.514s |KSsS|SkSK|KKkK|Kvv.| / KSS SkK KKK Kkk  0.70 #####################
+bar   92  151.147s |....|..ss|S.hh|..ss| / ... ..s Shh .ss  0.30 #########
+bar   93  152.780s |.s.s|....|..Kk|.s.s| / ..s ... ..v .ss  0.39 ###########
+bar   94  154.412s |....|....|....|....| / ... ... ... ...  0.27 ########
+bar   95  156.045s |....|....|.k.S|SvhS| / ..S ... ..S SvS  0.23 ######
+bar   96  157.678s |sS.s|v..s|.shK|kss.| / sss v.s .Sh kks  0.50 ###############
+bar   97  159.310s |...s|..hS|Kk.s|.k..| / ... ..h Kks ...  0.54 ################
+bar   98  160.943s |.s.k|Kkkk|k.k.|Svkh| / .s. Kk. kk. Svh  0.33 #########
+bar   99  162.576s |Kkkk|ksk.|kKSk|KKKk| / Kkk ksk kKK KKS  0.47 ##############
+bar  100  164.208s |KkKK|KkkK|kKks|kskK| / KkK KSK kKs kKK  0.56 ################
+bar  101  165.841s |kkss|KKks|skkk|skKk| / kkk Kks skK ssk  0.57 #################
+bar  102  167.474s |KkSk|ssKK|KsKK|KKss| / Kkk ssK KkK KKk  0.58 #################
+bar  103  169.106s |ssK.|kkKK|KkKK|KskK| / ssk ksK KKk KKK  0.38 ###########
+bar  104  170.739s |K..k|kKKK|KKKk|kkkk| / Kkk kKK KKk kkk  0.28 ########
+bar  105  172.371s |kkkk|kkkk|k.kk|.kkk| / kkk kkk kkk .kk  0.11 ###
+bar  106  174.004s |kkk.|kk..|k...|....| / k.k k.k k.. ...  0.06 #
+bar  107  175.637s |....|....|k...|....| / ... ... k.. ...  0.04 #
+bar  108  177.269s |....|....|....|....| / ... ... ... ...  0.01
+bar  109  178.902s |....|....|....|....| / ... ... ... ...  0.00
+bar  110  180.535s |....|....|....|....| / ... ... ... ...  0.00
+bar  111  182.167s |.   |    |    |    | / .                0.00

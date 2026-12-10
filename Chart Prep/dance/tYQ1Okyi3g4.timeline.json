@@ -1,0 +1,2205 @@
+{
+ "videoId": "tYQ1Okyi3g4",
+ "bpm": 86,
+ "anchor": 0.071,
+ "feel": "straight",
+ "movementProfile": "phrase-led",
+ "useMoveWalls": false,
+ "useCrouchWalls": true,
+ "finishSeconds": 226.61517,
+ "stretch": 1.33,
+ "bounce": 2.5,
+ "figureGoal": 25,
+ "figurePool": [
+  "steering_wheel",
+  "cross_punch",
+  "disco_point",
+  "fist_pump",
+  "seesaw_flap",
+  "butterfly",
+  "double_windmill",
+  "hands_up_wave"
+ ],
+ "status": "Low steering turns set the verse groove; title pickups pay off in joined outside landings and reverse steps.",
+ "sections": [
+  {
+   "bar": -1,
+   "beat": 4.898233,
+   "name": "Opening vocal replies"
+  },
+  {
+   "bar": 5,
+   "beat": 2.398233,
+   "name": "Low verse groove"
+  },
+  {
+   "bar": 15,
+   "beat": 3.9649,
+   "name": "Chorus pickup"
+  },
+  {
+   "bar": 22,
+   "beat": 4.631567,
+   "name": "First joined title"
+  },
+  {
+   "bar": 26,
+   "beat": 4.398233,
+   "name": "Verse release"
+  },
+  {
+   "bar": 42,
+   "beat": 3.4649,
+   "name": "Later title answer"
+  },
+  {
+   "bar": 51,
+   "beat": 4.731567,
+   "name": "Verse return"
+  },
+  {
+   "bar": 66,
+   "beat": 2.0649,
+   "name": "Closing title run"
+  },
+  {
+   "bar": 77,
+   "beat": 1.0649,
+   "name": "Final wide landing"
+  },
+  {
+   "bar": 79,
+   "beat": 4.531567,
+   "name": "Drum release"
+  }
+ ],
+ "walls": [
+  {
+   "bar": 23,
+   "beat": 4.2849,
+   "side": "left"
+  },
+  {
+   "bar": 24,
+   "beat": 4.2849,
+   "side": "right"
+  },
+  {
+   "bar": 56,
+   "beat": 4.2849,
+   "side": "left"
+  },
+  {
+   "bar": 57,
+   "beat": 4.2849,
+   "side": "right"
+  }
+ ],
+ "lights": [],
+ "effects": [],
+ "musicalCues": [
+  {
+   "name": "Opening vocal reply",
+   "time": 12.626,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Joined title landing",
+   "time": 64.957,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Later title response",
+   "time": 120.920384,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Last complete title",
+   "time": 214.956,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  }
+ ],
+ "moves": [
+  {
+   "bar": 0,
+   "beat": 1.1849,
+   "move": "sweep_exchange",
+   "mirror": true,
+   "skip": [
+    1.0,
+    1.75
+   ]
+  },
+  {
+   "bar": 1,
+   "beat": 1.1849,
+   "move": "spring_step",
+   "mirror": true
+  },
+  {
+   "bar": 2,
+   "beat": 1.1849,
+   "move": "pendulum_rails"
+  },
+  {
+   "bar": 3,
+   "beat": 3.995499,
+   "move": "bass_pocket",
+   "skip": [
+    1,
+    3.0
+   ]
+  },
+  {
+   "bar": 4,
+   "beat": 4.1849,
+   "move": "power_hook",
+   "mirror": true,
+   "skip": [
+    2.75
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 4.1849,
+   "move": "skate_turn",
+   "skip": [
+    0.0,
+    0.75,
+    1.25,
+    2.0,
+    2.75,
+    3.5
+   ]
+  },
+  {
+   "bar": 7,
+   "beat": 4.0,
+   "move": "arm_circles"
+  },
+  {
+   "bar": 8,
+   "beat": 4.0,
+   "move": "tilt_cross"
+  },
+  {
+   "bar": 9,
+   "beat": 4.0,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 10,
+   "beat": 4.0,
+   "move": "double_cross",
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 11,
+   "beat": 4.0,
+   "move": "riff_rail_exchange"
+  },
+  {
+   "bar": 12,
+   "beat": 4.0,
+   "move": "tilt_cross",
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 13,
+   "beat": 4.0,
+   "move": "windmill_sway",
+   "repeat": 2
+  },
+  {
+   "bar": 14,
+   "beat": 4.1849,
+   "move": "fist_pump",
+   "mirror": true,
+   "skip": [
+    0.5,
+    1.0,
+    1.5,
+    2.0
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 4.1849,
+   "move": "pendulum_roll",
+   "skip": [
+    1.0,
+    1.5
+   ]
+  },
+  {
+   "bar": 16,
+   "beat": 2.1849,
+   "move": "chop_rotation",
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 17,
+   "beat": 4.0,
+   "move": "bow_exchange",
+   "skip": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "bar": 18,
+   "beat": 4.0,
+   "move": "arc_handoff"
+  },
+  {
+   "bar": 19,
+   "beat": 4.0,
+   "move": "hip_sweep"
+  },
+  {
+   "bar": 20,
+   "beat": 4.0,
+   "move": "sample_snap"
+  },
+  {
+   "bar": 22,
+   "beat": 2.1849,
+   "move": "double_windmill",
+   "skip": [
+    0.0,
+    0.5,
+    1.0
+   ]
+  },
+  {
+   "bar": 22,
+   "beat": 4.1849,
+   "move": "yellow_swing",
+   "mirror": true
+  },
+  {
+   "bar": 23,
+   "beat": 4.1849,
+   "move": "double_windmill",
+   "mirror": true,
+   "skip": [
+    0.0,
+    1,
+    1.5
+   ]
+  },
+  {
+   "bar": 24,
+   "beat": 4.0,
+   "move": "riff_rail_exchange",
+   "skip": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "bar": 25,
+   "beat": 4.0,
+   "move": "chop_rotation",
+   "repeat": 2
+  },
+  {
+   "bar": 26,
+   "beat": 4.0,
+   "move": "rail_rebound"
+  },
+  {
+   "bar": 27,
+   "beat": 4.0,
+   "move": "cross_punch",
+   "repeat": 2
+  },
+  {
+   "bar": 28,
+   "beat": 4.0,
+   "move": "cross_glide",
+   "mirror": true
+  },
+  {
+   "bar": 29,
+   "beat": 4.0,
+   "move": "chorus_bloom"
+  },
+  {
+   "bar": 30,
+   "beat": 4.0,
+   "move": "tilt_cross"
+  },
+  {
+   "bar": 31,
+   "beat": 4.0,
+   "move": "shoulder_step",
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 32,
+   "beat": 4.0,
+   "move": "window_arm",
+   "walls": true,
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 33,
+   "beat": 4.0,
+   "move": "side_stride",
+   "skip": [
+    2.5
+   ]
+  },
+  {
+   "bar": 34,
+   "beat": 4.0,
+   "move": "tilt_cross"
+  },
+  {
+   "bar": 35,
+   "beat": 4.0,
+   "move": "hands_up_wave"
+  },
+  {
+   "bar": 36,
+   "beat": 4.0,
+   "move": "compact_handoff"
+  },
+  {
+   "bar": 37,
+   "beat": 4.0,
+   "move": "lateral_sweep"
+  },
+  {
+   "bar": 38,
+   "beat": 4.0,
+   "move": "echo_step"
+  },
+  {
+   "bar": 39,
+   "beat": 4.0,
+   "move": "steering_wheel"
+  },
+  {
+   "bar": 40,
+   "beat": 4.0,
+   "move": "vocal_ribbon"
+  },
+  {
+   "bar": 41,
+   "beat": 4.1849,
+   "move": "bass_pocket",
+   "skip": [
+    0.75,
+    2.0,
+    2.75
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 4.1849,
+   "move": "cross_punch",
+   "mirror": true,
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 43,
+   "beat": 2.1849,
+   "move": "cross_punch",
+   "mirror": true,
+   "skip": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "bar": 43,
+   "beat": 4.1849,
+   "move": "yellow_swing"
+  },
+  {
+   "bar": 45,
+   "beat": 4.0,
+   "move": "double_windmill",
+   "repeat": 2
+  },
+  {
+   "bar": 46,
+   "beat": 4.0,
+   "move": "yellow_swing"
+  },
+  {
+   "bar": 47,
+   "beat": 4.0,
+   "move": "scoop_pendulum",
+   "skip": [
+    3.0
+   ]
+  },
+  {
+   "bar": 48,
+   "beat": 4.0,
+   "move": "stack_and_glide"
+  },
+  {
+   "bar": 49,
+   "beat": 4.0,
+   "move": "bass_pocket",
+   "skip": [
+    3.0
+   ]
+  },
+  {
+   "bar": 51,
+   "beat": 1.1849,
+   "move": "yellow_swing",
+   "mirror": true
+  },
+  {
+   "bar": 52,
+   "beat": 1.1849,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 53,
+   "beat": 1.1849,
+   "move": "brass_sweep",
+   "skip": [
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "bar": 54,
+   "beat": 4.0,
+   "move": "rail_cross_step"
+  },
+  {
+   "bar": 55,
+   "beat": 4.0,
+   "move": "arm_circles"
+  },
+  {
+   "bar": 56,
+   "beat": 4.0,
+   "move": "double_windmill",
+   "repeat": 2
+  },
+  {
+   "bar": 57,
+   "beat": 4.0,
+   "move": "yellow_swing"
+  },
+  {
+   "bar": 58,
+   "beat": 4.0,
+   "move": "seesaw_flap",
+   "repeat": 2
+  },
+  {
+   "bar": 59,
+   "beat": 4.0,
+   "move": "pendulum",
+   "repeat": 2
+  },
+  {
+   "bar": 60,
+   "beat": 4.0,
+   "move": "diagonal_turn"
+  },
+  {
+   "bar": 61,
+   "beat": 4.0,
+   "move": "double_windmill",
+   "repeat": 2
+  },
+  {
+   "bar": 62,
+   "beat": 4.0,
+   "move": "seesaw_flap",
+   "repeat": 2
+  },
+  {
+   "bar": 63,
+   "beat": 4.0,
+   "move": "hip_sweep"
+  },
+  {
+   "bar": 64,
+   "beat": 4.0,
+   "move": "disco_point"
+  },
+  {
+   "bar": 65,
+   "beat": 4.1849,
+   "move": "b_boy_cross",
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 66,
+   "beat": 2.1849,
+   "move": "b_boy_cross"
+  },
+  {
+   "bar": 66,
+   "beat": 4.1849,
+   "move": "disco_point",
+   "skip": [
+    0.0,
+    1.0,
+    2.0
+   ]
+  },
+  {
+   "bar": 68,
+   "beat": 4.0,
+   "move": "tilt_cross",
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 69,
+   "beat": 4.0,
+   "move": "yellow_swing"
+  },
+  {
+   "bar": 70,
+   "beat": 4.0,
+   "move": "riff_rail_exchange"
+  },
+  {
+   "bar": 71,
+   "beat": 4.0,
+   "move": "swoop_rotation",
+   "repeat": 2
+  },
+  {
+   "bar": 72,
+   "beat": 4.0,
+   "move": "hands_up_wave"
+  },
+  {
+   "bar": 73,
+   "beat": 4.0,
+   "move": "steering_wheel"
+  },
+  {
+   "bar": 74,
+   "beat": 4.0,
+   "move": "upper_hook_return"
+  },
+  {
+   "bar": 76,
+   "beat": 2.1849,
+   "move": "finger_guns"
+  },
+  {
+   "bar": 76,
+   "beat": 4.1849,
+   "move": "propeller",
+   "mirror": true,
+   "skip": [
+    1
+   ]
+  },
+  {
+   "bar": 77,
+   "beat": 2.1849,
+   "move": "butterfly",
+   "mirror": true,
+   "skip": [
+    0.0,
+    0.5
+   ]
+  },
+  {
+   "bar": 78,
+   "beat": 4.0,
+   "move": "bass_pocket"
+  },
+  {
+   "bar": 79,
+   "beat": 4.0,
+   "move": "scoop_carry"
+  }
+ ],
+ "accents": [
+  {
+   "bar": 23,
+   "beat": 2.003267,
+   "hand": "both",
+   "gx": -0.5,
+   "gy": -2.5
+  },
+  {
+   "bar": 77,
+   "beat": 1.001833,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": 0.5
+  },
+  {
+   "bar": 4,
+   "beat": 3.0,
+   "hand": "left",
+   "gx": -1,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 4,
+   "beat": 3.0,
+   "hand": "right",
+   "gx": 3,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 6,
+   "beat": 3.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 14,
+   "beat": 4.6849,
+   "hand": "right",
+   "gx": 3.5,
+   "gy": 4.0
+  },
+  {
+   "bar": 14,
+   "beat": 4.6849,
+   "hand": "left",
+   "gx": -0.5,
+   "gy": 4.0
+  },
+  {
+   "bar": 15,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": 1,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 22,
+   "beat": 3.0,
+   "hand": "both",
+   "gx": -2,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 53,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 66,
+   "beat": 4.1849,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 4.0
+  },
+  {
+   "bar": 66,
+   "beat": 4.1849,
+   "hand": "right",
+   "gx": 1.5,
+   "gy": -3.0
+  },
+  {
+   "bar": 67,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 4,
+   "beat": 1.023233,
+   "hand": "right",
+   "gx": 1.083,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 4,
+   "beat": 1.507608,
+   "hand": "left",
+   "gx": -0.561,
+   "gy": -2.048,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 2.741983,
+   "hand": "left",
+   "gx": -1.228,
+   "gy": -2.386,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 1.007608,
+   "hand": "right",
+   "gx": 0.468,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 1.507608,
+   "hand": "left",
+   "gx": -0.258,
+   "gy": -2.355,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 1.023233,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -0.955,
+   "tap": true
+  },
+  {
+   "bar": 42,
+   "beat": 1.538858,
+   "hand": "left",
+   "gx": -1.067,
+   "gy": -1.416,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 3.507608,
+   "hand": "right",
+   "gx": 2.079,
+   "gy": 3.032,
+   "tap": true
+  },
+  {
+   "bar": 53,
+   "beat": 2.1849,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 53,
+     "beat": 2.241984,
+     "gx": -0.893,
+     "gy": 0.014
+    },
+    {
+     "bar": 53,
+     "beat": 2.366983,
+     "gx": -0.386,
+     "gy": -0.161
+    },
+    {
+     "bar": 53,
+     "beat": 2.429484,
+     "gx": -0.001,
+     "gy": -0.376
+    },
+    {
+     "bar": 53,
+     "beat": 2.554483,
+     "gx": 0.893,
+     "gy": -0.882
+    },
+    {
+     "bar": 53,
+     "beat": 2.616984,
+     "gx": 1.29,
+     "gy": -1.039
+    },
+    {
+     "bar": 53,
+     "beat": 2.741983,
+     "gx": 1.801,
+     "gy": -0.937
+    },
+    {
+     "bar": 53,
+     "beat": 2.804484,
+     "gx": 1.887,
+     "gy": -0.65
+    },
+    {
+     "bar": 53,
+     "beat": 2.929483,
+     "gx": 1.786,
+     "gy": 0.307
+    },
+    {
+     "bar": 53,
+     "beat": 2.991984,
+     "gx": 1.718,
+     "gy": 0.864
+    },
+    {
+     "bar": 53,
+     "beat": 3.116984,
+     "gx": 1.805,
+     "gy": 1.843
+    },
+    {
+     "bar": 53,
+     "beat": 3.179484,
+     "gx": 2.018,
+     "gy": 2.187
+    },
+    {
+     "bar": 53,
+     "beat": 3.304484,
+     "gx": 2.78,
+     "gy": 2.494
+    },
+    {
+     "bar": 53,
+     "beat": 3.429483,
+     "gx": 3.698,
+     "gy": 2.558
+    },
+    {
+     "bar": 53,
+     "beat": 3.491984,
+     "gx": 4.084,
+     "gy": 2.624
+    },
+    {
+     "bar": 53,
+     "beat": 3.616983,
+     "gx": 4.219,
+     "gy": 3.38
+    },
+    {
+     "bar": 53,
+     "beat": 3.679484,
+     "gx": 4.0,
+     "gy": 3.99
+    }
+   ]
+  },
+  {
+   "bar": 53,
+   "beat": 2.1849,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": -1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 53,
+     "beat": 2.241984,
+     "gx": -2.895,
+     "gy": -1.002
+    },
+    {
+     "bar": 53,
+     "beat": 2.366983,
+     "gx": -2.402,
+     "gy": -1.238
+    },
+    {
+     "bar": 53,
+     "beat": 2.429484,
+     "gx": -2.029,
+     "gy": -1.493
+    },
+    {
+     "bar": 53,
+     "beat": 2.554483,
+     "gx": -1.165,
+     "gy": -2.089
+    },
+    {
+     "bar": 53,
+     "beat": 2.616984,
+     "gx": -0.779,
+     "gy": -2.288
+    },
+    {
+     "bar": 53,
+     "beat": 2.741983,
+     "gx": -0.276,
+     "gy": -2.255
+    },
+    {
+     "bar": 53,
+     "beat": 2.804484,
+     "gx": -0.183,
+     "gy": -1.99
+    },
+    {
+     "bar": 53,
+     "beat": 2.929483,
+     "gx": -0.257,
+     "gy": -1.054
+    },
+    {
+     "bar": 53,
+     "beat": 2.991984,
+     "gx": -0.309,
+     "gy": -0.497
+    },
+    {
+     "bar": 53,
+     "beat": 3.116984,
+     "gx": -0.198,
+     "gy": 0.488
+    },
+    {
+     "bar": 53,
+     "beat": 3.179484,
+     "gx": 0.018,
+     "gy": 0.833
+    },
+    {
+     "bar": 53,
+     "beat": 3.287608,
+     "gx": 0.659,
+     "gy": 1.108
+    }
+   ]
+  },
+  {
+   "bar": 53,
+   "beat": 3.507608,
+   "hand": "left",
+   "gx": 2.107,
+   "gy": 1.309,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 53,
+     "beat": 3.554483,
+     "gx": 2.285,
+     "gy": 1.457
+    },
+    {
+     "bar": 53,
+     "beat": 3.616983,
+     "gx": 2.199,
+     "gy": 2.032
+    },
+    {
+     "bar": 53,
+     "beat": 3.679484,
+     "gx": 2.0,
+     "gy": 2.66
+    }
+   ]
+  },
+  {
+   "bar": 77,
+   "beat": 2.78125,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": 2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 77,
+     "beat": 2.90625,
+     "gx": -3.8003,
+     "gy": 2.5267
+    },
+    {
+     "bar": 77,
+     "beat": 3.03125,
+     "gx": -2.5999,
+     "gy": 1.9949
+    }
+   ]
+  },
+  {
+   "bar": 77,
+   "beat": 2.78125,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 77,
+     "beat": 2.90625,
+     "gx": 3.8003,
+     "gy": 2.5267
+    },
+    {
+     "bar": 77,
+     "beat": 3.03125,
+     "gx": 2.5999,
+     "gy": 1.9949
+    }
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 3.03125,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 43,
+   "beat": 2.78125,
+   "hand": "left",
+   "gx": 1.4996,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 43,
+     "beat": 2.90625,
+     "gx": 0.3007,
+     "gy": -2.2078
+    },
+    {
+     "bar": 43,
+     "beat": 3.03125,
+     "gx": -0.5999,
+     "gy": -1.0636
+    }
+   ]
+  },
+  {
+   "bar": 43,
+   "beat": 2.78125,
+   "hand": "right",
+   "gx": -1.4996,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 43,
+     "beat": 2.90625,
+     "gx": -0.6452,
+     "gy": 2.4901
+    },
+    {
+     "bar": 43,
+     "beat": 3.03125,
+     "gx": 0.5999,
+     "gy": 1.5962
+    }
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 1.03125,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 77,
+   "beat": 4.28125,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 77,
+   "beat": 4.28125,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 1.53125,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 1.53125,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 5.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 1.515625,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 5.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 1.515625,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 1.015625,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 1.015625,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 67,
+     "beat": 4.125,
+     "gx": -2.6277,
+     "gy": 0.5889
+    },
+    {
+     "bar": 67,
+     "beat": 4.25,
+     "gx": -2.0132,
+     "gy": -0.4236
+    },
+    {
+     "bar": 67,
+     "beat": 4.375,
+     "gx": -1.2619,
+     "gy": -1.6028
+    },
+    {
+     "bar": 67,
+     "beat": 4.5,
+     "gx": -0.5369,
+     "gy": -2.2319
+    },
+    {
+     "bar": 67,
+     "beat": 4.625,
+     "gx": 0.1002,
+     "gy": -1.8581
+    },
+    {
+     "bar": 67,
+     "beat": 4.75,
+     "gx": 0.6906,
+     "gy": -0.7015
+    },
+    {
+     "bar": 67,
+     "beat": 4.875,
+     "gx": 1.3007,
+     "gy": 0.5867
+    },
+    {
+     "bar": 68,
+     "beat": 1.0,
+     "gx": 2.0,
+     "gy": 1.3299
+    },
+    {
+     "bar": 68,
+     "beat": 1.12,
+     "gx": 2.7103,
+     "gy": 1.3189
+    },
+    {
+     "bar": 68,
+     "beat": 1.24,
+     "gx": 3.5355,
+     "gy": 1.0015
+    },
+    {
+     "bar": 68,
+     "beat": 1.36,
+     "gx": 4.2963,
+     "gy": 0.8734
+    },
+    {
+     "bar": 68,
+     "beat": 1.48,
+     "gx": 4.8361,
+     "gy": 1.3014
+    },
+    {
+     "bar": 68,
+     "beat": 1.6,
+     "gx": 5.0,
+     "gy": 2.6598
+    }
+   ]
+  },
+  {
+   "bar": 77,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 77,
+     "beat": 2.125,
+     "gx": -2.4396,
+     "gy": -1.2238
+    },
+    {
+     "bar": 77,
+     "beat": 2.25,
+     "gx": -3.4001,
+     "gy": 0.3987
+    }
+   ]
+  },
+  {
+   "bar": 77,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 77,
+     "beat": 2.125,
+     "gx": 2.4396,
+     "gy": -1.2238
+    },
+    {
+     "bar": 77,
+     "beat": 2.25,
+     "gx": 3.4001,
+     "gy": 0.3987
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 1.5,
+   "hand": "left",
+   "gx": -0.4996,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 1.625,
+     "gx": -0.2231,
+     "gy": 3.0388
+    },
+    {
+     "bar": 15,
+     "beat": 1.75,
+     "gx": -1.1002,
+     "gy": 1.8617
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 1.5,
+   "hand": "right",
+   "gx": 3.4996,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 1.625,
+     "gx": 2.4009,
+     "gy": 3.2356
+    },
+    {
+     "bar": 15,
+     "beat": 1.75,
+     "gx": 2.2999,
+     "gy": 1.5962
+    }
+   ]
+  },
+  {
+   "bar": 6,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 5.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 6,
+     "beat": 4.5,
+     "gx": -1.0,
+     "gy": 5.0
+    }
+   ]
+  },
+  {
+   "bar": 22,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 22,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -0.0,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 16,
+     "beat": 2.35,
+     "gx": -3.4996,
+     "gy": 1.3299
+    },
+    {
+     "bar": 16,
+     "beat": 2.75,
+     "gx": -3.0,
+     "gy": -3.9898
+    }
+   ]
+  },
+  {
+   "bar": 16,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": -0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 65,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": 1.4996,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 65,
+     "beat": 4.14,
+     "gx": -0.0571,
+     "gy": 1.673
+    },
+    {
+     "bar": 65,
+     "beat": 4.28,
+     "gx": -1.4996,
+     "gy": 2.5267
+    }
+   ]
+  },
+  {
+   "bar": 65,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": -1.4996,
+   "gy": -2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 65,
+     "beat": 4.14,
+     "gx": 0.1251,
+     "gy": -0.6064
+    },
+    {
+     "bar": 65,
+     "beat": 4.28,
+     "gx": 1.4996,
+     "gy": 1.1968
+    }
+   ]
+  },
+  {
+   "bar": 6,
+   "beat": 3.5,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 3.5,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 42,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 42,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -4.4996,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 67,
+     "beat": 2.375,
+     "gx": -2.4221,
+     "gy": 1.7008
+    },
+    {
+     "bar": 67,
+     "beat": 2.75,
+     "gx": -2.1002,
+     "gy": -1.8617
+    }
+   ]
+  },
+  {
+   "bar": 67,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 1.4996,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 67,
+     "beat": 2.375,
+     "gx": 3.5779,
+     "gy": -1.0358
+    },
+    {
+     "bar": 67,
+     "beat": 2.75,
+     "gx": 3.8998,
+     "gy": 2.5267
+    }
+   ]
+  },
+  {
+   "bar": 24,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 42,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 42,
+     "beat": 4.125,
+     "gx": -0.801,
+     "gy": -0.4521
+    },
+    {
+     "bar": 42,
+     "beat": 4.25,
+     "gx": 0.1002,
+     "gy": -1.5962
+    }
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 42,
+     "beat": 4.125,
+     "gx": 1.1448,
+     "gy": 1.5004
+    },
+    {
+     "bar": 42,
+     "beat": 4.25,
+     "gx": -0.1002,
+     "gy": 2.3943
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 2.0,
+   "hand": "left",
+   "gx": -1.4996,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 2.125,
+     "gx": -2.5991,
+     "gy": 0.7542
+    },
+    {
+     "bar": 15,
+     "beat": 2.25,
+     "gx": -2.7001,
+     "gy": 2.3943
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 2.0,
+   "hand": "right",
+   "gx": 1.4996,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 2.125,
+     "gx": 1.6013,
+     "gy": 1.7103
+    },
+    {
+     "bar": 15,
+     "beat": 2.25,
+     "gx": 0.5999,
+     "gy": 2.793
+    }
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 2.9919,
+   "hand": "right",
+   "gx": 4,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 43,
+   "beat": 2.21745,
+   "hand": "left",
+   "gx": -2,
+   "gy": 0
+  },
+  {
+   "bar": 11,
+   "beat": 1.0,
+   "hand": "left",
+   "gx": -2,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 11,
+   "beat": 1.0,
+   "hand": "right",
+   "gx": 2,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 13,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": -2,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 17,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 4.0
+  },
+  {
+   "bar": 18,
+   "beat": 1.0,
+   "hand": "left",
+   "gx": -1,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 18,
+   "beat": 1.0,
+   "hand": "right",
+   "gx": 3,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 24,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": -3.0
+  },
+  {
+   "bar": 25,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": 1,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 32,
+   "beat": 1.0,
+   "hand": "left",
+   "gx": -1,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 32,
+   "beat": 1.0,
+   "hand": "right",
+   "gx": 3,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 34,
+   "beat": 2.5,
+   "hand": "both",
+   "gx": 1,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 48,
+   "beat": 3.0,
+   "hand": "left",
+   "gx": -2,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 48,
+   "beat": 3.0,
+   "hand": "right",
+   "gx": 2,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 50,
+   "beat": 3.0,
+   "hand": "both",
+   "gx": 1,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 69,
+   "beat": 1.0,
+   "hand": "both",
+   "gx": -1,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 7,
+   "beat": 1.007608,
+   "hand": "right",
+   "gx": -0.706,
+   "gy": 4.265,
+   "tap": true
+  },
+  {
+   "bar": 7,
+   "beat": 1.507608,
+   "hand": "left",
+   "gx": -3.492,
+   "gy": -0.623,
+   "tap": true
+  },
+  {
+   "bar": 7,
+   "beat": 3.023233,
+   "hand": "right",
+   "gx": 0.443,
+   "gy": 1.392,
+   "tap": true
+  },
+  {
+   "bar": 17,
+   "beat": 1.023233,
+   "hand": "left",
+   "gx": -0.316,
+   "gy": -1.155,
+   "tap": true
+  },
+  {
+   "bar": 17,
+   "beat": 1.507608,
+   "hand": "right",
+   "gx": 1.837,
+   "gy": -0.892,
+   "tap": true
+  },
+  {
+   "bar": 17,
+   "beat": 1.991983,
+   "hand": "left",
+   "gx": -0.483,
+   "gy": 0.345,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 3.038858,
+   "hand": "right",
+   "gx": 3.867,
+   "gy": 1.511,
+   "tap": true
+  },
+  {
+   "bar": 25,
+   "beat": 4.273233,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -1.814,
+   "tap": true
+  },
+  {
+   "bar": 27,
+   "beat": 1.163858,
+   "hand": "right",
+   "gx": 1.104,
+   "gy": 1.655,
+   "tap": true
+  },
+  {
+   "bar": 34,
+   "beat": 1.757608,
+   "hand": "right",
+   "gx": -0.061,
+   "gy": -0.485,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 2.257608,
+   "hand": "right",
+   "gx": -1.454,
+   "gy": 2.576,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 1.038858,
+   "hand": "right",
+   "gx": 2.433,
+   "gy": 2.552,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 1.304483,
+   "hand": "left",
+   "gx": -0.054,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 2.007608,
+   "hand": "right",
+   "gx": 0.656,
+   "gy": 2.044,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 2.773233,
+   "hand": "left",
+   "gx": -2.749,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 68,
+   "beat": 2.007608,
+   "hand": "right",
+   "gx": 3.777,
+   "gy": 2.195,
+   "tap": true
+  },
+  {
+   "bar": 71,
+   "beat": 4.273233,
+   "hand": "left",
+   "gx": -0.366,
+   "gy": 0.273,
+   "tap": true
+  },
+  {
+   "bar": 76,
+   "beat": 1.038858,
+   "hand": "right",
+   "gx": 0.281,
+   "gy": 1.854,
+   "tap": true
+  },
+  {
+   "bar": 77,
+   "beat": 4.007608,
+   "hand": "right",
+   "gx": 0.671,
+   "gy": -0.918,
+   "tap": true
+  },
+  {
+   "bar": 78,
+   "beat": 2.007608,
+   "hand": "right",
+   "gx": -2.536,
+   "gy": -1.393,
+   "tap": true
+  },
+  {
+   "bar": 33,
+   "beat": 1.0,
+   "hand": "right",
+   "gx": 5.5,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 33,
+     "beat": 1.070108,
+     "gx": 5.154,
+     "gy": 0.43
+    },
+    {
+     "bar": 33,
+     "beat": 1.132609,
+     "gx": 4.856,
+     "gy": 0.966
+    },
+    {
+     "bar": 33,
+     "beat": 1.273233,
+     "gx": 4.9,
+     "gy": 2.394
+    }
+   ]
+  },
+  {
+   "bar": 33,
+   "beat": 1.0,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 33,
+     "beat": 1.070108,
+     "gx": 1.875,
+     "gy": -0.98
+    },
+    {
+     "bar": 33,
+     "beat": 1.132609,
+     "gx": 1.716,
+     "gy": -0.947
+    },
+    {
+     "bar": 33,
+     "beat": 1.257608,
+     "gx": 1.351,
+     "gy": -0.895
+    },
+    {
+     "bar": 33,
+     "beat": 1.320109,
+     "gx": 1.193,
+     "gy": -0.911
+    },
+    {
+     "bar": 33,
+     "beat": 1.445108,
+     "gx": 1.028,
+     "gy": -1.113
+    },
+    {
+     "bar": 33,
+     "beat": 1.507609,
+     "gx": 1.012,
+     "gy": -1.318
+    },
+    {
+     "bar": 33,
+     "beat": 1.537608,
+     "gx": 1.017,
+     "gy": -1.435
+    }
+   ]
+  },
+  {
+   "bar": 33,
+   "beat": 1.757608,
+   "hand": "left",
+   "gx": 1.096,
+   "gy": -2.217,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 3.999999,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 67,
+     "beat": 4.070108,
+     "gx": -4.82,
+     "gy": -1.238
+    },
+    {
+     "bar": 67,
+     "beat": 4.132609,
+     "gx": -4.576,
+     "gy": -1.609
+    },
+    {
+     "bar": 67,
+     "beat": 4.195109,
+     "gx": -4.263,
+     "gy": -2.173
+    },
+    {
+     "bar": 67,
+     "beat": 4.320109,
+     "gx": -3.494,
+     "gy": -3.511
+    },
+    {
+     "bar": 67,
+     "beat": 4.445108,
+     "gx": -2.688,
+     "gy": -4.0
+    },
+    {
+     "bar": 67,
+     "beat": 4.507609,
+     "gx": -2.323,
+     "gy": -4.0
+    },
+    {
+     "bar": 67,
+     "beat": 4.632608,
+     "gx": -1.709,
+     "gy": -3.977
+    },
+    {
+     "bar": 67,
+     "beat": 4.695109,
+     "gx": -1.441,
+     "gy": -3.769
+    },
+    {
+     "bar": 67,
+     "beat": 4.818858,
+     "gx": -0.923,
+     "gy": -2.77
+    }
+   ]
+  },
+  {
+   "bar": 68,
+   "beat": 1.038858,
+   "hand": "left",
+   "gx": 0.231,
+   "gy": -1.241,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 68,
+     "beat": 1.070109,
+     "gx": 0.418,
+     "gy": -1.171
+    },
+    {
+     "bar": 68,
+     "beat": 1.195108,
+     "gx": 1.278,
+     "gy": -1.138
+    },
+    {
+     "bar": 68,
+     "beat": 1.257609,
+     "gx": 1.731,
+     "gy": -1.123
+    },
+    {
+     "bar": 68,
+     "beat": 1.382608,
+     "gx": 2.518,
+     "gy": -0.826
+    },
+    {
+     "bar": 68,
+     "beat": 1.445109,
+     "gx": 2.802,
+     "gy": -0.467
+    },
+    {
+     "bar": 68,
+     "beat": 1.585733,
+     "gx": 3.0,
+     "gy": 1.33
+    }
+   ]
+  }
+ ]
+}

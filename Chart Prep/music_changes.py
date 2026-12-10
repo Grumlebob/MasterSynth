@@ -7,14 +7,16 @@ mix gets louder or quieter, or the sound gets brighter or darker. Each bar is de
 energy in 24 log-spaced bands, its onset strength in the kick, snare, voice and hat bands, and its
 loudness. The novelty at a boundary compares the 2 and 4 bars before it with the 2 and 4 bars after.
 
-The chart answers a change when a move it has not used in the previous four bars starts within a
-bar of it, when its target density moves with the loudness, or when a wall, duck or peak accent
-marks it. A repeat is a four-bar block whose moves, start beats and mirrors match an earlier block.
+Within bars, spectral and percussion contrasts flag possible vocal entries, fills and stops.
+The chart answers a change through a new move family, a shift in target height or density, or an
+obstacle. Repeated blocks compare move families and timing across mirrors.
 
 Usage (from the workspace root):
     python "Chart Prep/music_changes.py" E2oArmXzPfo        changes, answers and repeated blocks
 """
 import argparse
+import contextlib
+import io
 import json
 import math
 import subprocess
@@ -24,7 +26,7 @@ import numpy as np
 from scipy import signal
 
 PREP = Path(__file__).resolve().parent
-CHANGE_VERSION = 1
+CHANGE_VERSION = 2
 RATE, WINDOW, HOP = 22050, 2048, 512
 TOP_SHARE = .12  # boundaries kept as changes: the strongest eighth of them, at least 4 bars apart
 MIN_APART = 4
@@ -53,7 +55,45 @@ def bar_features(audio_path, anchor, bar_seconds, first_bar, last_bar):
                      'onsets': {name: float(np.percentile(curve[lo:hi], 90)) for name, curve in onsets.items()},
                      'level': float(level[lo:hi].mean()),
                      'voice': float(bands[(edges[:-1] >= 250) & (edges[1:] <= 3200)][:, lo:hi].mean())})
-    return [row for row in rows if row is not None]
+    mids = ((freqs >= 300) & (freqs <= 2500))
+    voice = np.log1p(100 * mag[mids]).mean(axis=0)
+    events = phrase_events(times, voice, level, onsets, bar_seconds / 4)
+    return [row for row in rows if row is not None], events
+
+
+def phrase_events(times, voice, level, onsets, beat):
+    """Local audio candidates. Midrange changes can include lead instruments."""
+    hop = times[1] - times[0]
+    frame = np.arange(len(times))
+
+    def average(curve, start, stop):
+        prefix = np.r_[0, np.cumsum(curve)]
+        lo = np.clip(frame + round(start * beat / hop), 0, len(curve))
+        hi = np.clip(frame + round(stop * beat / hop), 0, len(curve))
+        return (prefix[hi] - prefix[lo]) / np.maximum(1, hi - lo)
+
+    percussion = sum(curve / max(np.quantile(curve, .97), 1e-6)
+                     for curve in (onsets['kick'], onsets['snare']))
+    lead = voice - level
+    before = average(level, -1.5, 0)
+    after = average(level, 0, .75)
+    scores = {
+        'midrange entry': (average(lead, 0, .75) - average(lead, -.75, 0)) * after,
+        'drum fill': (average(percussion, 0, 1) - average(percussion, -3, 0)) * after,
+        'stop': (before - after) / np.maximum(before, .35) * before,
+    }
+    active = (times >= 3 * beat) & (times < times[-1] - 3 * beat)
+    found = []
+    for kind, score in scores.items():
+        if not active.any():
+            continue
+        typical = np.median(score[active])
+        spread = max(np.quantile(score[active], .90) - typical, .025)
+        peaks, _ = signal.find_peaks(np.where(active, score, 0), height=typical + 2.5 * spread,
+                                     distance=max(1, int(8 * beat / hop)))
+        for i in peaks:
+            found.append((float(times[i]), float((score[i] - typical) / spread), kind))
+    return sorted(found)
 
 
 def novelty(rows):
@@ -85,7 +125,7 @@ def describe(before, after):
     level = mean(after, 'level') - mean(before, 'level')
     bright = np.mean([np.mean(r['bands'][16:]) for r in after]) - np.mean([np.mean(r['bands'][16:]) for r in before])
     if abs(voice) > .25:
-        words.append('voice in' if voice > 0 else 'voice out')
+        words.append('midrange in' if voice > 0 else 'midrange out')
     if abs(kick) + abs(snare) > .12:
         words.append('beat in' if kick + snare > 0 else 'beat out')
     if abs(level) > .3:
@@ -106,16 +146,19 @@ def changes(video_id, track, timeline, save=True):
             return data['changes']
     first = math.floor(-timeline['anchor'] / bar_seconds)
     last = math.floor((track['durationSeconds'] - timeline['anchor']) / bar_seconds) - 1
-    rows = bar_features(PREP / track['audio'], timeline['anchor'], bar_seconds, first, last)
-    scored = novelty(rows)
+    rows, events = bar_features(PREP / track['audio'], timeline['anchor'], bar_seconds, first, last)
+    scored = novelty(rows) if len(rows) >= 4 else []
     values = np.array([score for _, score, _ in scored])
-    cut = np.quantile(values, 1 - TOP_SHARE)
+    cut = np.quantile(values, 1 - TOP_SHARE) if scored else math.inf
     picked = []
     for bar, score, words in sorted(scored, key=lambda item: -item[1]):
         if score >= cut and all(abs(bar - other['bar']) >= MIN_APART for other in picked):
             picked.append({'bar': bar, 'time': round(timeline['anchor'] + bar * bar_seconds, 3),
                            'score': round(score, 2), 'kind': words})
-    picked.sort(key=lambda change: change['bar'])
+    picked.extend({'bar': math.floor((seconds - timeline['anchor']) / bar_seconds),
+                   'time': round(seconds, 3), 'score': round(score, 2), 'kind': kind, 'phrase': True}
+                  for seconds, score, kind in events)
+    picked.sort(key=lambda change: change['time'])
     if save:
         path.write_text(json.dumps({**key, 'videoId': video_id, 'changes': picked}, indent=1), encoding='utf-8')
     return picked
@@ -126,46 +169,60 @@ def move_bars(timeline):
     from dance_moves import move as definition
     bars = {}
     for entry in timeline['moves']:
-        beats = definition(entry['move'])['beats']
+        move = definition(entry['move'])
+        beats = move['beats']
+        alternate = entry.get('alternate', move['follow'] == 'mirror')
         start = entry['bar'] * 4 + entry.get('beat', 1) - 1
         for k in range(entry.get('repeat', 1)):
-            mirror = bool(entry.get('mirror')) ^ (bool(entry.get('alternate')) and k % 2 == 1)
+            mirror = bool(entry.get('mirror')) ^ (alternate and k % 2 == 1)
             at = start + k * beats
             bars.setdefault(math.floor(at / 4), []).append((round(at % 4, 3), entry['move'], mirror))
     return bars
 
 
-def answered(change, timeline, notes):
-    """How the chart marks a change at its bar, or '' when it carries on unchanged."""
-    bar = change['bar']
-    bars = move_bars(timeline)
-    recent = {move for b in range(bar - 4, bar) for _, move, _ in bars.get(b, [])}
-    fresh = [move for b in (bar - 1, bar) for beat, move, _ in bars.get(b, [])
-             if move not in recent and (b == bar or beat >= 2)]
-    if fresh:
-        return 'new move ' + fresh[0]
+def answered(change, timeline, notes, walls=(), crouches=(), bars=None):
+    """How the rendered choreography changes near an audio change."""
+    from dance_moves import MOVE_FAMILIES
+
     seconds = change['time']
-    bar_seconds = 4 * 60 / timeline['bpm']
-    before = sum(seconds - 2 * bar_seconds <= n['time'] < seconds for n in notes)
-    after = sum(seconds <= n['time'] < seconds + 2 * bar_seconds for n in notes)
-    if before and abs(after - before) / before >= .35:
-        return f'density {before} -> {after} targets'
-    if any(abs(w['time'] - seconds) < .3 for w in timeline.get('_walls', ())):
-        return 'wall'
     beat = 60 / timeline['bpm']
-    if any(a.get('peak') and abs(timeline['anchor'] + (a['bar'] * 4 + a.get('beat', 1) - 1) * beat - seconds) < .5 * bar_seconds
-           for a in timeline.get('accents', ())):
-        return 'peak accent'
+    phrase = change.get('phrase')
+    width = beat * (1 if phrase else 8)
+    before = [n for n in notes if seconds - width <= n['time'] < seconds]
+    after = [n for n in notes if seconds <= n['time'] < seconds + width]
+    if max(len(before), len(after)) >= (2 if phrase else 4) and abs(len(after) - len(before)) >= .35 * max(len(before), len(after)):
+        return f'density {len(before)} → {len(after)} targets'
+    if before and after:
+        heights = [float(np.median([n['y'] for n in part])) for part in (before, after)]
+        if abs(heights[0] - heights[1]) >= .24:
+            return f'height {heights[0]:+.2f} → {heights[1]:+.2f}'
+    obstacle_times = [w['time'] for w in walls] + [c['time'] for c in crouches]
+    if any(abs(t - seconds) <= .55 * beat for t in obstacle_times):
+        if not any(seconds - 4 * beat <= t < seconds - .55 * beat for t in obstacle_times):
+            return 'obstacle enters'
+    bars = move_bars(timeline) if bars is None else bars
+    boundary = (seconds - timeline['anchor']) / beat
+    starts = [(4 * b + offset, MOVE_FAMILIES.get(move, move))
+              for b in range(change['bar'] - 4, change['bar'] + 2)
+              for offset, move, _ in bars.get(b, ())]
+    radius = .5 if phrase else 1
+    recent = {family for pos, family in starts if -16 <= pos - boundary < -radius}
+    for pos, family in starts:
+        if abs(pos - boundary) <= radius and family not in recent:
+            return 'new move family ' + family
     return ''
 
 
 def repeats(timeline, block=4):
-    """[(later first bar, earlier first bar)] for four-bar blocks whose moves match an earlier block."""
+    """[(later first bar, earlier first bar)] for blocks matching an earlier set of gestures."""
+    from dance_moves import MOVE_FAMILIES
+
     bars = move_bars(timeline)
     signatures = {}
     found = []
     for first in sorted(bars):
-        signature = tuple(tuple(sorted(bars.get(b, []))) for b in range(first, first + block))
+        signature = tuple(tuple(sorted((beat, MOVE_FAMILIES.get(name, name)) for beat, name, _ in bars.get(b, ())))
+                          for b in range(first, first + block))
         if any(not part for part in signature):
             continue
         if signature in signatures and first - signatures[signature] >= block:
@@ -174,16 +231,16 @@ def repeats(timeline, block=4):
     return found
 
 
-def review(video_id, track, timeline, notes, walls=(), save=True):
+def review(video_id, track, timeline, notes, walls=(), save=True, *, crouches=()):
     """Print every change with its answer and the repeated blocks; return (unanswered, repeated bars)."""
     found = changes(video_id, track, timeline, save=save)
-    timeline = {**timeline, '_walls': list(walls)}
+    bars = move_bars(timeline)
     first, last = min(n['time'] for n in notes), max(n['time'] for n in notes)
     missed = []
     for change in found:
         if not first <= change['time'] <= last:
             continue
-        how = answered(change, timeline, notes)
+        how = answered(change, timeline, notes, walls, crouches, bars)
         mmss = f"{int(change['time'] // 60)}:{change['time'] % 60:05.2f}"
         print(f"  {'ok  ' if how else 'MISS'} change bar {change['bar']:4d} {mmss} ({change['score']:.2f}, {change['kind']})"
               f" | {how or 'the chart carries on unchanged'}")
@@ -191,7 +248,7 @@ def review(video_id, track, timeline, notes, walls=(), save=True):
             missed.append(change)
     blocks = repeats(timeline)
     for later, earlier in blocks:
-        print(f'  repeat bars {later}-{later + 3} copy bars {earlier}-{earlier + 3} move for move')
+        print(f'  repeat bars {later}-{later + 3} and {earlier}-{earlier + 3} use the same move families and rhythm')
     return missed, blocks
 
 
@@ -202,20 +259,10 @@ def main():
     args = parser.parse_args()
     track = bd.manifest_track(args.id)
     timeline = json.loads((PREP / 'dance' / f'{args.id}.timeline.json').read_text(encoding='utf-8-sig'))
-    with bd.contextlib.redirect_stdout(bd.io.StringIO()) if hasattr(bd, 'contextlib') else _quiet():
+    with contextlib.redirect_stdout(io.StringIO()):
         source = bd.render_source(args.id, timeline, track)[0]
-    missed, blocks = review(args.id, track, timeline, source['notes'], source['walls'])
+    missed, blocks = review(args.id, track, timeline, source['notes'], source['walls'], crouches=source['crouches'])
     print(f'{len(missed)} changes the chart does not mark; {len(blocks)} repeated four-bar blocks')
-
-
-class _quiet:
-    def __enter__(self):
-        import contextlib, io  # noqa: E401
-        self._ctx = contextlib.redirect_stdout(io.StringIO())
-        return self._ctx.__enter__()
-
-    def __exit__(self, *exc):
-        return self._ctx.__exit__(*exc)
 
 
 if __name__ == '__main__':

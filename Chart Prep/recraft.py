@@ -915,11 +915,16 @@ class Recraft:
         return out
 
     def drop_stubs(self):
-        """Remove rails shorter than an eighth of a beat from added targets: a stub reads as a glitch."""
+        """Remove tap rails shorter than eight ticks after the build rounds their endpoints."""
+        ticks_per_second = 64 / self.beat
         dropped = 0
         for accent in self.timeline.get('accents', []):
             rail = accent.get('rail')
-            if accent.get('tap') and rail and (start(rail[-1]) - start(accent)) < 1 / 8:
+            if not accent.get('tap') or not rail:
+                continue
+            first = round(self.seconds(start(accent)) * ticks_per_second)
+            last = math.floor(self.seconds(start(rail[-1])) * ticks_per_second + 1e-6)
+            if last - first < 8:
                 del accent['rail']
                 dropped += 1
         return dropped

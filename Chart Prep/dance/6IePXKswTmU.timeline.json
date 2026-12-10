@@ -1,5 +1,9 @@
 {
  "videoId": "6IePXKswTmU",
+ "final": {
+  "date": "2026-12-09",
+  "reason": "Round 4 timing cleanup: preserve the played choreography and gate waivers."
+ },
  "bpm": 122.0,
  "anchor": 55.203,
  "feel": "straight",
@@ -234,7 +238,10 @@
   {
    "bar": -3,
    "beat": 1,
-   "move": "vocal_ribbon"
+   "move": "vocal_ribbon",
+   "skip": [
+    2.999999
+   ]
   },
   {
    "bar": -2,
@@ -1160,6 +1167,14 @@
    "gx": 4,
    "gy": 5,
    "peak": true
+  },
+  {
+   "bar": -3,
+   "beat": 4.03515,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": -3.0,
+   "tap": true
   }
  ],
  "walls": [

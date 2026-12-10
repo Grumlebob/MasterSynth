@@ -1,0 +1,40 @@
+Ernar Kaldynov - Freestylo | 138.0 BPM | anchor 0.537s | beat 0.43478s | bar 1.7391s | audio 54.010s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars   -1-  14 (   0.00s):  +12.4 ms  IQR  65.0  n=26
+  bars   15-  30 (  26.62s):  -41.2 ms  IQR  27.9  n=19
+
+bar   -1    0.000s |    |    |    |.s..| /             .K.  0.40 ############
+bar    0    0.537s |K..k|.kK.|.K..|K...| / K.k .k. ... KkK  0.69 ####################
+bar    1    2.276s |kk.k|...K|.kS.|.K..| / kK. ..s ..K .k.  0.64 ###################
+bar    2    4.016s |K.kK|.K.K|k.kS|KSK.| / K.K .KK kS. Kk.  0.74 ######################
+bar    3    5.755s |.S..|kk.K|.k..|..k.| / .s. kkK .K. ...  0.60 #################
+bar    4    7.494s |k.kK|kkk.|k.kK|..K.| / k.K kk. k.k .k.  0.65 ###################
+bar    5    9.233s |.K.K|kskk|KK.K|hKsk| / ..k kK. K.K hSK  0.86 #########################
+bar    6   10.972s |.Ks.|k.kK|..K.|.KkK| / .Ss kkk ... ..S  0.79 #######################
+bar    7   12.711s |.hKh|K.KK|ksSh|.sSk| / .K. K.K kSh ...  0.72 #####################
+bar    8   14.450s |....|KKkS|..S.|.ssS| / ... KKk .s. .s.  0.72 #####################
+bar    9   16.189s |ksK.|KS.S|KKKs|sS.s| / k.. KK. KKs ssk  0.86 #########################
+bar   10   17.929s |K.Kk|sSk.|KKKK|KKss| / Ksk skk KsK Kks  0.84 #########################
+bar   11   19.668s |..KS|Kk.K|KKSK|KkkK| / ..s K.S KSK KKS  0.85 #########################
+bar   12   21.407s |.KK.|SsSK|sSkS|kSkk| / .K. SsK sKk kSK  0.79 #######################
+bar   13   23.146s |KK.S|K.Kk|kKkK|kkKk| / KK. K.K kk. kk.  0.48 ##############
+bar   14   24.885s |KkK.|KkS.|K.Kk|K.Kk| / K.. K.. Kk. Kk.  0.54 ################
+bar   15   26.624s |..KS|K.KS|kKK.|....| / ... K.k kKk .Sk  0.59 #################
+bar   16   28.363s |..kS|.kk.|..KS|..Kk| / .Sk .Sk .S. .Sk  0.56 ################
+bar   17   30.102s |..k.|k.K.|K.kk|..Ks| / .S. kk. KS. ...  0.58 #################
+bar   18   31.842s |..K.|...K|ssSk|.SsK| / ... ... sKs .K.  0.60 ##################
+bar   19   33.581s |.SkK|S.kK|.SkK|hKKK| / .SK SKK .KS hKk  0.77 #######################
+bar   20   35.320s |kKkK|SSkK|.k.K|.K.K| / kKS SSS .kK .Ks  0.76 ######################
+bar   21   37.059s |hSsS|vKkS|sKkS|.K.K| / hss vKS sKS .KS  0.77 ######################
+bar   22   38.798s |.KsS|SK.K|kS.k|kKkK| / .KS SKK kkk kkK  0.79 #######################
+bar   23   40.537s |sss.|sShs|.shK|.KKK| / sKK sKK .kK .KK  0.84 #########################
+bar   24   42.276s |Ss.K|SK.K|.SkK|.S.k| / SsK SKK .sK ..S  0.79 #######################
+bar   25   44.016s |ss.K|.KkS|sKKK|.SKK| / ssK .KK s.K ..K  0.86 #########################
+bar   26   45.755s |sK.K|SKkK|kKKK|.K.S| / skK SsK kKK .KK  0.67 ####################
+bar   27   47.494s |.KkK|sKsK|.K.K|sK.K| / .KK sKk .K. sKk  0.77 ######################
+bar   28   49.233s |kS.K|ss.k|kkkS|kkkS| / kKk sKK kKk kKk  0.61 ##################
+bar   29   50.972s |.kk.|.kkk|.SK.|KkK.| / .KK .Sk .Kk Kk.  0.75 ######################
+bar   30   52.711s |K.Ks|KkK.|Kkkk|    | / Ks. K.. KkK      0.50 ##############

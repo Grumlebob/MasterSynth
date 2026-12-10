@@ -15,6 +15,7 @@ from audit_charts import movement
 from dance_metrics import (challenge_report, figure_windows, load_synth, rail_only_windows, same_spot,
                            swing_runs, turn_runs)
 import dance_moves
+import music_changes
 import music_peaks
 import pack_synth
 import recraft
@@ -401,6 +402,60 @@ class ChartWorkflowTests(unittest.TestCase):
         self.assertEqual([(point['gx'], point['gy']) for point in head['rail']], [(4, 0)])
         self.assertTrue(first['tap'] and head['tap'])  # taps never hold a move against later swaps
         self.assertIsNone(job.split_rail(job.timeline, [rendered], rendered, .05))  # too soon after the head
+
+    def test_stub_length_uses_the_exported_ticks_and_keeps_each_head(self):
+        job = object.__new__(recraft.Recraft)
+        job.beat = .5
+        job.timeline = {'anchor': .005, 'accents': [
+            recraft.at(0, hand='left', gx=-2, gy=0, tap=True, rail=[recraft.at(.126, gx=-3, gy=1)]),
+            recraft.at(1, hand='right', gx=2, gy=0, tap=True, rail=[recraft.at(1.14, gx=3, gy=1)]),
+            recraft.at(2, hand='left', gx=-2, gy=0, rail=[recraft.at(2.10, gx=-3, gy=1)]),
+        ]}
+        self.assertEqual(job.drop_stubs(), 1)
+        short, long, authored = job.timeline['accents']
+        self.assertEqual(short['hand'], 'left')
+        self.assertNotIn('rail', short)
+        self.assertIn('rail', long)
+        self.assertIn('rail', authored)
+        self.assertEqual(job.drop_stubs(), 0)
+
+    def test_detach_keeps_the_other_hand_at_a_paired_move_contact(self):
+        job = object.__new__(recraft.Recraft)
+        job.beat = .5
+        job.timeline = {'anchor': 0, 'moves': [recraft.at(0, move='double_windmill', repeat=2)]}
+        left = {'time': 1, 'hand': 'left', 'x': -.41, 'y': 0}
+        right = {'time': 1, 'hand': 'right', 'x': -.14, 'y': 0}
+        detached = job.detach(job.timeline, [left, right], left)
+        self.assertEqual(len(job.timeline['moves']), 1)
+        self.assertEqual(detached['moves'][1]['skip'], [0])
+        self.assertEqual([a['hand'] for a in detached['accents']], ['right'])
+
+    def test_amplify_peak_preserves_contact_timing_and_the_rail_tail(self):
+        job = object.__new__(recraft.Recraft)
+        job.beat = .5
+        original = {'time': 1, 'hand': 'left', 'x': -.41, 'y': .25, 'rail': [[1.25, -.27, .14]]}
+        job.timeline = {'anchor': 0, 'moves': [], 'accents': []}
+        job.timeline['accents'].append(job.as_accent(original))
+        with patch.object(job, 'render', return_value=({'notes': [original]}, [])):
+            raised = job.amplified([original], 5, True)['accents'][0]
+        self.assertEqual(recraft.start(raised), 2)
+        self.assertAlmostEqual(raised['gy'], 5)
+        self.assertTrue(raised['peak'])
+        self.assertEqual(raised['rail'][-1], job.timeline['accents'][0]['rail'][-1])
+
+    def test_music_change_needs_a_new_family_or_a_rendered_change(self):
+        timeline = {'bpm': 120, 'anchor': 0, 'moves': [
+            recraft.at(0, move='pendulum', repeat=2),
+            recraft.at(4, move='pendulum_sway', repeat=2),
+        ]}
+        boundary = {'bar': 1, 'time': 2}
+        notes = [{'time': time, 'y': 0} for time in (0, .5, 1, 1.5, 2, 2.5, 3, 3.5)]
+        self.assertEqual(music_changes.answered(boundary, timeline, notes), '')
+        self.assertEqual(music_changes.answered(boundary, timeline, notes, crouches=[{'time': 2}]),
+                         'obstacle enters')
+        for note in notes[4:]:
+            note['y'] = .3
+        self.assertTrue(music_changes.answered(boundary, timeline, notes).startswith('height '))
 
     def test_the_move_check_flags_rails_that_pass_too_close(self):
         crossing = dance_moves.flat(

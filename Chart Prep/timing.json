@@ -936,6 +936,623 @@
       "bpm": 77,
       "beatAnchorSeconds": 0.181,
       "audioName": "POWER.ogg"
+    },
+    {
+      "videoId": "RNOTF-znQyw",
+      "source": "https://www.youtube.com/watch?v=RNOTF-znQyw",
+      "artist": "John Denver",
+      "title": "Annie's Song",
+      "audio": "audio/RNOTF-znQyw.ogg",
+      "output": "Songs/John Denver - Annie's Song (Master).synth",
+      "durationSeconds": 182.253424,
+      "sourceDurationSeconds": 182.253424,
+      "sourceStartCutSeconds": 0,
+      "sha256": "612ff02581d31b6bcf36938e2ccf4e900d81c24964d9aba50648048d18cd3621",
+      "explicit": null,
+      "bpm": 147,
+      "beatAnchorSeconds": 0.9429,
+      "landmarks": [
+        {
+          "seconds": 0.928,
+          "cue": "Quiet picking entrance"
+        },
+        {
+          "seconds": 8.4,
+          "cue": "First large lift"
+        },
+        {
+          "seconds": 38.3,
+          "cue": "Brighter section"
+        },
+        {
+          "seconds": 116.9,
+          "cue": "Upper layer lifts"
+        },
+        {
+          "seconds": 136.5,
+          "cue": "Larger return"
+        },
+        {
+          "seconds": 150.8,
+          "cue": "Short release"
+        },
+        {
+          "seconds": 157,
+          "cue": "Closing lift"
+        },
+        {
+          "seconds": 171.8,
+          "cue": "Final phrase eases"
+        },
+        {
+          "seconds": 176.2,
+          "cue": "Main audio fades"
+        }
+      ],
+      "audioName": "Annies Song.ogg"
+    },
+    {
+      "videoId": "8wA_0lSxkG8",
+      "source": "https://www.youtube.com/watch?v=8wA_0lSxkG8",
+      "artist": "Ricchi e Poveri",
+      "title": "Sarà perché ti amo",
+      "audio": "audio/8wA_0lSxkG8.ogg",
+      "output": "Songs/Ricchi e Poveri - Sarà perché ti amo (Master).synth",
+      "durationSeconds": 183.716304,
+      "sourceDurationSeconds": 183.716304,
+      "sourceStartCutSeconds": 0,
+      "sha256": "1ae3f32b1c5ea4adb310c4fd1f6f8851cab5afcd24fb189064f2247b01a49bf3",
+      "bpm": 122.715,
+      "beatAnchorSeconds": 0.374,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 17,
+          "cue": "Opening title step"
+        },
+        {
+          "seconds": 25,
+          "cue": "Opening title step"
+        },
+        {
+          "seconds": 47,
+          "cue": "Rising ‘vola’ calls"
+        },
+        {
+          "seconds": 59,
+          "cue": "Rising ‘vola’ calls"
+        },
+        {
+          "seconds": 127,
+          "cue": "Late refrain returns"
+        },
+        {
+          "seconds": 154,
+          "cue": "Late refrain returns"
+        }
+      ]
+    },
+    {
+      "videoId": "OEiva3cMv6k",
+      "source": "https://www.youtube.com/watch?v=OEiva3cMv6k",
+      "artist": "Tinie Tempah feat. Zara Larsson",
+      "title": "Girls Like",
+      "audio": "audio/OEiva3cMv6k.ogg",
+      "output": "Songs/Tinie Tempah feat. Zara Larsson - Girls Like (Master).synth",
+      "durationSeconds": 202.745057,
+      "sourceDurationSeconds": 202.745057,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2ced7a1f45ac22970e984cff726b80d3f695d104a8a1acdbaeed9b2f491a395e",
+      "bpm": 120,
+      "beatAnchorSeconds": 0.176,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 11,
+          "cue": "Opening rap accent"
+        },
+        {
+          "seconds": 20,
+          "cue": "Opening rap accent"
+        },
+        {
+          "seconds": 46,
+          "cue": "First sung hook"
+        },
+        {
+          "seconds": 60,
+          "cue": "First sung hook"
+        },
+        {
+          "seconds": 117,
+          "cue": "Vocal exchange"
+        },
+        {
+          "seconds": 132,
+          "cue": "Vocal exchange"
+        },
+        {
+          "seconds": 174,
+          "cue": "Late hook return"
+        },
+        {
+          "seconds": 190,
+          "cue": "Late hook return"
+        }
+      ]
+    },
+    {
+      "videoId": "JUwRVQsLnrU",
+      "source": "https://www.youtube.com/watch?v=JUwRVQsLnrU",
+      "artist": "Listenbee feat. Naz Tokio",
+      "title": "Save Me",
+      "audio": "audio/JUwRVQsLnrU.ogg",
+      "output": "Songs/Listenbee feat. Naz Tokio - Save Me (Master).synth",
+      "durationSeconds": 208.515215,
+      "sourceDurationSeconds": 208.515215,
+      "sourceStartCutSeconds": 0,
+      "sha256": "d395c3a290aa43ca11a2dbcf1b68de150d9f0d561057b05552f121c69820ca5f",
+      "bpm": 122,
+      "beatAnchorSeconds": 0.046,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Picked guitar opening"
+        },
+        {
+          "seconds": 16,
+          "cue": "Picked guitar opening"
+        },
+        {
+          "seconds": 30,
+          "cue": "Title calls"
+        },
+        {
+          "seconds": 49,
+          "cue": "Title calls"
+        },
+        {
+          "seconds": 46,
+          "cue": "Full-band entrance"
+        },
+        {
+          "seconds": 66,
+          "cue": "Full-band entrance"
+        },
+        {
+          "seconds": 94,
+          "cue": "Title return"
+        },
+        {
+          "seconds": 112,
+          "cue": "Title return"
+        },
+        {
+          "seconds": 157,
+          "cue": "Later full-band return"
+        },
+        {
+          "seconds": 175,
+          "cue": "Later full-band return"
+        }
+      ]
+    },
+    {
+      "videoId": "oofjc-hZni0",
+      "source": "https://www.youtube.com/watch?v=oofjc-hZni0",
+      "artist": "Wait What",
+      "title": "Dead Wrong Intro (Notorious B.I.G. vs. The xx)",
+      "audio": "audio/oofjc-hZni0.ogg",
+      "output": "Songs/Wait What - Dead Wrong Intro (Notorious B.I.G. vs. The xx) (Master).synth",
+      "durationSeconds": 237.842018,
+      "sourceDurationSeconds": 237.842018,
+      "sourceStartCutSeconds": 0,
+      "sha256": "81f58cf7eba665767ca908583888e9de727dd8fd9e1c8f8372e16ab212cc27b6",
+      "bpm": 92,
+      "beatAnchorSeconds": 0.11,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Exposed guitar riff"
+        },
+        {
+          "seconds": 10,
+          "cue": "Exposed guitar riff"
+        },
+        {
+          "seconds": 20,
+          "cue": "Fuller riff"
+        },
+        {
+          "seconds": 27,
+          "cue": "Fuller riff"
+        },
+        {
+          "seconds": 39,
+          "cue": "Rap and backbeat"
+        },
+        {
+          "seconds": 48,
+          "cue": "Rap and backbeat"
+        },
+        {
+          "seconds": 103,
+          "cue": "Thin break and return"
+        },
+        {
+          "seconds": 133,
+          "cue": "Thin break and return"
+        },
+        {
+          "seconds": 208,
+          "cue": "Final guitar and rap"
+        },
+        {
+          "seconds": 237,
+          "cue": "Final guitar and rap"
+        }
+      ]
+    },
+    {
+      "videoId": "tYQ1Okyi3g4",
+      "source": "https://www.youtube.com/watch?v=tYQ1Okyi3g4",
+      "artist": "2 Chainz & Wiz Khalifa",
+      "title": "We Own It (Fast & Furious)",
+      "audio": "audio/tYQ1Okyi3g4.ogg",
+      "output": "Songs/2 Chainz & Wiz Khalifa - We Own It (Fast & Furious) (Master).synth",
+      "durationSeconds": 226.61517,
+      "sourceDurationSeconds": 226.61517,
+      "sourceStartCutSeconds": 0,
+      "sha256": "7fc917f7557096dcea04fa462e2df962d6d96a2bff10e5b45121765f53892f1b",
+      "bpm": 86,
+      "beatAnchorSeconds": 0.071,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 4,
+          "cue": "Opening vocal replies"
+        },
+        {
+          "seconds": 15,
+          "cue": "Opening vocal replies"
+        },
+        {
+          "seconds": 44,
+          "cue": "First chorus pickup"
+        },
+        {
+          "seconds": 58,
+          "cue": "First chorus pickup"
+        },
+        {
+          "seconds": 63,
+          "cue": "Title landing"
+        },
+        {
+          "seconds": 69,
+          "cue": "Title landing"
+        },
+        {
+          "seconds": 119,
+          "cue": "Later title answer"
+        },
+        {
+          "seconds": 123,
+          "cue": "Later title answer"
+        },
+        {
+          "seconds": 185,
+          "cue": "Closing title run"
+        },
+        {
+          "seconds": 223,
+          "cue": "Closing title run"
+        }
+      ]
+    },
+    {
+      "videoId": "nXPT8sw_FjU",
+      "source": "https://www.youtube.com/watch?v=nXPT8sw_FjU",
+      "artist": "LMFAO",
+      "title": "Yes",
+      "audio": "audio/nXPT8sw_FjU.ogg",
+      "output": "Songs/LMFAO - Yes (Master).synth",
+      "durationSeconds": 189.881202,
+      "sourceDurationSeconds": 189.881202,
+      "sourceStartCutSeconds": 0,
+      "sha256": "d977b054e55713c3e6cd2878a4372623b0d721a282d6892d36a515bc1006155c",
+      "bpm": 128,
+      "beatAnchorSeconds": 0.138,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Opening dream refrain"
+        },
+        {
+          "seconds": 13,
+          "cue": "Opening dream refrain"
+        },
+        {
+          "seconds": 14,
+          "cue": "First groove"
+        },
+        {
+          "seconds": 30,
+          "cue": "First groove"
+        },
+        {
+          "seconds": 57,
+          "cue": "Short replies and chant return"
+        },
+        {
+          "seconds": 89,
+          "cue": "Short replies and chant return"
+        },
+        {
+          "seconds": 132,
+          "cue": "Late response run"
+        },
+        {
+          "seconds": 177,
+          "cue": "Late response run"
+        }
+      ]
+    },
+    {
+      "videoId": "jVoyuNsAcg8",
+      "source": "https://www.youtube.com/watch?v=jVoyuNsAcg8",
+      "artist": "SYML",
+      "title": "I Wanted to Leave",
+      "audio": "audio/jVoyuNsAcg8.ogg",
+      "output": "Songs/SYML - I Wanted to Leave (Master).synth",
+      "durationSeconds": 203.917664,
+      "sourceDurationSeconds": 203.917664,
+      "sourceStartCutSeconds": 0,
+      "sha256": "0eb6790c287d6afc6013162be08e36d1a225c74a5c532800b1506e738e6f8bbb",
+      "bpm": 169.0,
+      "beatAnchorSeconds": 0.379,
+      "explicit": null,
+      "landmarks": [
+        {
+          "seconds": 0,
+          "cue": "Opening piano attacks"
+        },
+        {
+          "seconds": 8,
+          "cue": "Opening piano attacks"
+        },
+        {
+          "seconds": 23,
+          "cue": "Early motif"
+        },
+        {
+          "seconds": 29,
+          "cue": "Early motif"
+        },
+        {
+          "seconds": 65,
+          "cue": "Motif return"
+        },
+        {
+          "seconds": 72,
+          "cue": "Motif return"
+        },
+        {
+          "seconds": 84,
+          "cue": "High attack"
+        },
+        {
+          "seconds": 89,
+          "cue": "High attack"
+        },
+        {
+          "seconds": 128,
+          "cue": "Late high passage"
+        },
+        {
+          "seconds": 145,
+          "cue": "Late high passage"
+        },
+        {
+          "seconds": 188,
+          "cue": "Cadence and decay"
+        },
+        {
+          "seconds": 204,
+          "cue": "Cadence and decay"
+        }
+      ]
+    },
+    {
+      "videoId": "r2QlrxIkwjw",
+      "source": "https://www.youtube.com/watch?v=r2QlrxIkwjw",
+      "artist": "Ernar Kaldynov",
+      "title": "Freestylo",
+      "audio": "audio/r2QlrxIkwjw.ogg",
+      "audioName": "Freestylo.ogg",
+      "output": "Songs/Ernar Kaldynov - Freestylo (Master).synth",
+      "durationSeconds": 54.009637,
+      "sourceDurationSeconds": 54.009637,
+      "sourceStartCutSeconds": 0,
+      "sha256": "08cd0758ec543827ecf8a6e025d40931440c88cf3d73c2c2c201f62f5e1c380d",
+      "explicit": null,
+      "bpm": 138.0,
+      "beatAnchorSeconds": 0.537273913043478,
+      "gridStatus": "variable timing guide; opening strums near 95 BPM, free-time middle, later groove near 138 BPM",
+      "landmarks": [
+        {
+          "seconds": 0.5474,
+          "cue": "Opening strums begin"
+        },
+        {
+          "seconds": 1.806,
+          "cue": "Opening high peak"
+        },
+        {
+          "seconds": 6.79,
+          "cue": "Contrasting low peak"
+        },
+        {
+          "seconds": 8.7022,
+          "cue": "Free-time middle begins"
+        },
+        {
+          "seconds": 9.024,
+          "cue": "First bright live accent"
+        },
+        {
+          "seconds": 17.281,
+          "cue": "Exposed middle accent"
+        },
+        {
+          "seconds": 22.414,
+          "cue": "Pre-break accent"
+        },
+        {
+          "seconds": 24.365,
+          "cue": "Pickup into faster groove"
+        },
+        {
+          "seconds": 24.8851,
+          "cue": "Faster groove and paired return"
+        },
+        {
+          "seconds": 32.666,
+          "cue": "Percussion lift"
+        },
+        {
+          "seconds": 38.698,
+          "cue": "Later groove pulse reset"
+        },
+        {
+          "seconds": 50.256,
+          "cue": "Closing weight-shift peak"
+        },
+        {
+          "seconds": 53.5809,
+          "cue": "Measured closing strum"
+        }
+      ]
+    },
+    {
+      "videoId": "kc7WnIPIMsw",
+      "source": "https://www.youtube.com/watch?v=kc7WnIPIMsw",
+      "artist": "Charli XCX",
+      "title": "Move Me (Gravagerz Remix)",
+      "audio": "audio/kc7WnIPIMsw.ogg",
+      "audioName": "Move Me.ogg",
+      "output": "Songs/Charli XCX - Move Me (Gravagerz Remix) (Master).synth",
+      "durationSeconds": 127.175714,
+      "sourceDurationSeconds": 127.175714,
+      "sourceStartCutSeconds": 0,
+      "sha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
+      "explicit": null,
+      "bpm": 145,
+      "beatAnchorSeconds": 1.89,
+      "beatsPerBar": 4,
+      "gridStatus": "checked at 145 BPM and 1.890 s; stable bass phase in three windows",
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 24.56,
+          "endSeconds": 40.56,
+          "matches": 21,
+          "medianOffsetMs": 0.2,
+          "iqrMs": 4.8
+        },
+        {
+          "startSeconds": 62.0,
+          "endSeconds": 78.0,
+          "matches": 37,
+          "medianOffsetMs": 1.3,
+          "iqrMs": 4.0
+        },
+        {
+          "startSeconds": 99.44,
+          "endSeconds": 115.44,
+          "matches": 38,
+          "medianOffsetMs": 1.2,
+          "iqrMs": 3.3
+        }
+      ],
+      "gridNotes": "The main bass groove holds this phase. Kick-only drift grows later as the arrangement shifts; the short lead-in and final decay have fewer comparable attacks.",
+      "landmarks": [
+        {
+          "seconds": 0.2348,
+          "cue": "Opening vocal attack"
+        },
+        {
+          "seconds": 1.891,
+          "cue": "First strong low attack"
+        },
+        {
+          "seconds": 6.555,
+          "cue": "Measured first title-vocal onset"
+        },
+        {
+          "seconds": 13.18,
+          "cue": "Measured returning title-vocal onset"
+        },
+        {
+          "seconds": 25.4,
+          "cue": "Low end thins"
+        },
+        {
+          "seconds": 28.371,
+          "cue": "Strong low hit after the thinner break"
+        },
+        {
+          "seconds": 53.2,
+          "cue": "Break"
+        },
+        {
+          "seconds": 57.338,
+          "cue": "Bass re-entry"
+        },
+        {
+          "seconds": 60.857,
+          "cue": "Main bass phrase"
+        },
+        {
+          "seconds": 61.889,
+          "cue": "Exposed return hit"
+        },
+        {
+          "seconds": 81.3,
+          "cue": "Top percussion thins"
+        },
+        {
+          "seconds": 97.0,
+          "cue": "Later bass lift"
+        },
+        {
+          "seconds": 100.581,
+          "cue": "Returning main bass phrase"
+        },
+        {
+          "seconds": 101.614,
+          "cue": "Exposed repeated hit"
+        },
+        {
+          "seconds": 107.82,
+          "cue": "Late bass peak"
+        },
+        {
+          "seconds": 112.375,
+          "cue": "Late vocal accent"
+        },
+        {
+          "seconds": 116.51,
+          "cue": "Outro peak"
+        },
+        {
+          "seconds": 121.3,
+          "cue": "Outro release"
+        }
+      ]
     }
   ]
 }

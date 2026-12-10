@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "audioSha256": "882a3129bf2d47ee14121d00a97fbe10a8c2f67d693113feea1640b9ce406070",
  "bpm": 96,
  "anchor": 0.482,
@@ -12,10 +12,38 @@
    "kind": "new texture"
   },
   {
+   "bar": 7,
+   "time": 20.317,
+   "score": 4.11,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
    "bar": 8,
    "time": 20.482,
    "score": 1.67,
    "kind": "beat in"
+  },
+  {
+   "bar": 11,
+   "time": 29.838,
+   "score": 3.38,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 14,
+   "time": 37.477,
+   "score": 2.83,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 20,
+   "time": 52.106,
+   "score": 2.81,
+   "kind": "midrange entry",
+   "phrase": true
   },
   {
    "bar": 24,
@@ -30,10 +58,31 @@
    "kind": "new texture"
   },
   {
+   "bar": 35,
+   "time": 89.908,
+   "score": 3.1,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
    "bar": 64,
    "time": 160.482,
    "score": 1.23,
    "kind": "beat in"
+  },
+  {
+   "bar": 75,
+   "time": 189.986,
+   "score": 3.37,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 200.295,
+   "score": 2.85,
+   "kind": "drum fill",
+   "phrase": true
   },
   {
    "bar": 88,
@@ -42,10 +91,24 @@
    "kind": "new texture"
   },
   {
+   "bar": 89,
+   "time": 224.955,
+   "score": 2.59,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
    "bar": 112,
    "time": 280.482,
    "score": 3.76,
-   "kind": "voice out, beat out, quieter"
+   "kind": "midrange out, beat out, quieter"
+  },
+  {
+   "bar": 112,
+   "time": 280.59,
+   "score": 6.12,
+   "kind": "stop",
+   "phrase": true
   }
  ]
 }

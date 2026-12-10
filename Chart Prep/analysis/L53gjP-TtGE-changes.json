@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "audioSha256": "afb773ed80ab9a7c348dee878bf1bd60118ace80bd3972a01a19a3cbee8c80de",
+ "bpm": 77,
+ "anchor": 0.181,
+ "videoId": "L53gjP-TtGE",
+ "changes": [
+  {
+   "bar": 7,
+   "time": 25.101,
+   "score": 3.21,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 11,
+   "time": 34.876,
+   "score": 2.66,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 11,
+   "time": 37.57,
+   "score": 4.37,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 27,
+   "time": 84.73,
+   "score": 3.16,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 28,
+   "time": 87.454,
+   "score": 2.2,
+   "kind": "midrange out, beat out, quieter"
+  }
+ ]
+}

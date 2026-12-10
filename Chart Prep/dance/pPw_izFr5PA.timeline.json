@@ -1,5 +1,9 @@
 {
  "videoId": "pPw_izFr5PA",
+ "final": {
+  "date": "2026-12-09",
+  "reason": "Round 4 final pass: mark the early kick answers and keep the HUH peak."
+ },
  "bpm": 89.0,
  "anchor": 5.484,
  "feel": "straight",
@@ -840,6 +844,38 @@
    "hand": "right",
    "gx": 1.53,
    "gy": -2.262,
+   "tap": true
+  },
+  {
+   "bar": 2,
+   "beat": 1.5529,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.423,
+   "tap": true
+  },
+  {
+   "bar": 2,
+   "beat": 2.5529,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 0.423,
+   "tap": true
+  },
+  {
+   "bar": 2,
+   "beat": 3.5529,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.423,
+   "tap": true
+  },
+  {
+   "bar": 2,
+   "beat": 4.5529,
+   "hand": "left",
+   "gx": -1.106,
+   "gy": -1.788,
    "tap": true
   }
  ],

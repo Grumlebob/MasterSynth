@@ -9,12 +9,12 @@
  "stretch": 1.33,
  "widen": 1.25,
  "bounce": 2.5,
- "status": "Phrase-led Master draft centered on three cue-checked title-call passes; both upper-hand crossover directions remain in the groove.",
+ "status": "Cue-first Master with a pitch-led opening sway, three title-call climbs and separate rail paths for the softer returns.",
  "sections": [
   {
    "bar": 0,
    "beat": 1,
-   "name": "Opening pulse and first rotation"
+   "name": "Opening pulse: scooped leads and a stacked hand trade"
   },
   {
    "bar": 4,
@@ -99,21 +99,6 @@
  ],
  "moves": [
   {
-   "bar": 0,
-   "beat": 1,
-   "move": "double_windmill"
-  },
-  {
-   "bar": 0,
-   "beat": 3,
-   "move": "pendulum_sway"
-  },
-  {
-   "bar": 1,
-   "beat": 1,
-   "move": "lateral_sweep"
-  },
-  {
    "bar": 2,
    "beat": 1,
    "move": "echo_step"
@@ -121,7 +106,8 @@
   {
    "bar": 3,
    "beat": 1,
-   "move": "fist_pump"
+   "move": "rail_rebound",
+   "why": "Send the rising bass replies through a rail led by one hand."
   },
   {
    "bar": 4,
@@ -197,7 +183,8 @@
   {
    "bar": 11,
    "beat": 1,
-   "move": "arm_circles"
+   "move": "riff_rail_exchange",
+   "why": "Carry the beat through a traveling rail while the other hand answers the percussion."
   },
   {
    "bar": 12,
@@ -272,7 +259,8 @@
   {
    "bar": 22,
    "beat": 1,
-   "move": "arm_circles",
+   "move": "vocal_ribbon",
+   "why": "Let one hand hold through the bass drop while the other picks out the quiet replies.",
    "skip": [
     2
    ]
@@ -288,12 +276,14 @@
   {
    "bar": 24,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "scoop_pendulum",
+   "why": "Turn the kick and snare reply into a scooping side-to-side step before the band opens."
   },
   {
    "bar": 25,
    "beat": 1,
-   "move": "fist_pump"
+   "move": "bow_exchange",
+   "why": "Leave space for the vocal pickup before the returning drums, with a rail lead and an offbeat answer."
   },
   {
    "bar": 26,
@@ -402,8 +392,8 @@
   {
    "bar": 39,
    "beat": 1,
-   "move": "double_windmill",
-   "repeat": 2
+   "move": "hip_sweep",
+   "why": "Give the second chorus release a low travelling step into the higher rail handoff."
   },
   {
    "bar": 40,
@@ -423,7 +413,10 @@
   {
    "bar": 42,
    "beat": 1,
-   "move": "riff_rail_exchange"
+   "move": "riff_rail_exchange",
+   "skip": [
+    2.0
+   ]
   },
   {
    "bar": 43,
@@ -449,7 +442,9 @@
   {
    "bar": 45,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "butterfly",
+   "why": "Give the last push to the title phrase a distinct side-to-side figure.",
+   "repeat": 2
   },
   {
    "bar": 46,
@@ -488,12 +483,14 @@
   {
    "bar": 51,
    "beat": 1,
-   "move": "arm_circles"
+   "move": "bow_exchange",
+   "why": "Follow the outro voice with a slow rail lead and isolated replies as the beat thins."
   },
   {
    "bar": 52,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "vocal_ribbon",
+   "why": "Follow the narrower outro with a different arm path from the chorus."
   },
   {
    "bar": 53,
@@ -2258,6 +2255,306 @@
      "gy": 5.0
     }
    ]
+  },
+  {
+   "bar": 0,
+   "beat": 1.003866,
+   "hand": "left",
+   "gx": -5,
+   "gy": 0,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 1.343866,
+     "gx": -4.95,
+     "gy": -3.0
+    },
+    {
+     "bar": 0,
+     "beat": 1.723866,
+     "gx": -3.1,
+     "gy": -0.6
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 1.003866,
+   "hand": "right",
+   "gx": -2.6,
+   "gy": 0.6,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 1.293865,
+     "gx": -1.9,
+     "gy": 3.8
+    },
+    {
+     "bar": 0,
+     "beat": 1.643865,
+     "gx": 0.2,
+     "gy": 1.6
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 2.05074,
+   "hand": "right",
+   "gx": 2.45,
+   "gy": 1.75
+  },
+  {
+   "bar": 0,
+   "beat": 2.51949,
+   "hand": "left",
+   "gx": 0,
+   "gy": 4.35,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 2.839491,
+     "gx": -2.7,
+     "gy": 4.85
+    },
+    {
+     "bar": 0,
+     "beat": 3.169491,
+     "gx": -3.5,
+     "gy": 1.0
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 2.51949,
+   "hand": "right",
+   "gx": 0,
+   "gy": -3.7
+  },
+  {
+   "bar": 0,
+   "beat": 3.503865,
+   "hand": "right",
+   "gx": 0.3,
+   "gy": -4
+  },
+  {
+   "bar": 0,
+   "beat": 4.01949,
+   "hand": "left",
+   "gx": -5.3,
+   "gy": 0.1,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 4.249491,
+     "gx": -4.9,
+     "gy": -3.35
+    },
+    {
+     "bar": 0,
+     "beat": 4.52949,
+     "gx": -2.5,
+     "gy": -1.1
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 4.01949,
+   "hand": "right",
+   "gx": -2.9,
+   "gy": 0.8,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 4.239491,
+     "gx": -2.6,
+     "gy": 3.65
+    },
+    {
+     "bar": 0,
+     "beat": 4.509491,
+     "gx": -0.5,
+     "gy": 1.8
+    }
+   ]
+  },
+  {
+   "bar": 1,
+   "beat": 1.003865,
+   "hand": "left",
+   "gx": 3.2,
+   "gy": -0.4
+  },
+  {
+   "bar": 1,
+   "beat": 1.003865,
+   "hand": "right",
+   "gx": 5.45,
+   "gy": 1.1
+  },
+  {
+   "bar": 1,
+   "beat": 1.316366,
+   "hand": "right",
+   "gx": 4.2,
+   "gy": 2.6
+  },
+  {
+   "bar": 1,
+   "beat": 2.503865,
+   "hand": "left",
+   "gx": -4.9,
+   "gy": -1
+  },
+  {
+   "bar": 1,
+   "beat": 2.503865,
+   "hand": "right",
+   "gx": -2.55,
+   "gy": 0.65
+  },
+  {
+   "bar": 1,
+   "beat": 3.097615,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": 2.3
+  },
+  {
+   "bar": 1,
+   "beat": 3.753865,
+   "hand": "right",
+   "gx": 3.35,
+   "gy": 2.65
+  },
+  {
+   "bar": 1,
+   "beat": 4.01949,
+   "hand": "left",
+   "gx": 0.4,
+   "gy": -3.15
+  },
+  {
+   "bar": 1,
+   "beat": 4.660115,
+   "hand": "left",
+   "gx": -0.7,
+   "gy": -0.85
+  },
+  {
+   "bar": 26,
+   "beat": 2.753866,
+   "hand": "left",
+   "gx": 2.5,
+   "gy": -1.2
+  },
+  {
+   "bar": 42,
+   "beat": 3.0,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": 3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 42,
+     "beat": 3.066365,
+     "gx": 1.928,
+     "gy": 3.116
+    },
+    {
+     "bar": 42,
+     "beat": 3.128866,
+     "gx": 1.799,
+     "gy": 3.337
+    },
+    {
+     "bar": 42,
+     "beat": 3.253866,
+     "gx": 1.329,
+     "gy": 4.194
+    },
+    {
+     "bar": 42,
+     "beat": 3.26824,
+     "gx": 1.26,
+     "gy": 4.301
+    }
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 3.488241,
+   "hand": "right",
+   "gx": 0.353,
+   "gy": 5.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 42,
+     "beat": 3.503866,
+     "gx": 0.308,
+     "gy": 5.0
+    },
+    {
+     "bar": 42,
+     "beat": 3.628865,
+     "gx": 0.221,
+     "gy": 5.0
+    },
+    {
+     "bar": 42,
+     "beat": 3.753865,
+     "gx": 0.398,
+     "gy": 4.974
+    },
+    {
+     "bar": 42,
+     "beat": 3.816366,
+     "gx": 0.486,
+     "gy": 4.535
+    },
+    {
+     "bar": 42,
+     "beat": 3.941366,
+     "gx": 0.464,
+     "gy": 3.595
+    },
+    {
+     "bar": 42,
+     "beat": 4.066365,
+     "gx": 0.071,
+     "gy": 3.083
+    },
+    {
+     "bar": 42,
+     "beat": 4.128866,
+     "gx": -0.233,
+     "gy": 2.989
+    },
+    {
+     "bar": 42,
+     "beat": 4.253866,
+     "gx": -0.892,
+     "gy": 2.922
+    },
+    {
+     "bar": 42,
+     "beat": 4.378865,
+     "gx": -1.292,
+     "gy": 2.569
+    },
+    {
+     "bar": 42,
+     "beat": 4.488241,
+     "gx": -1.0,
+     "gy": 1.33
+    }
+   ]
   }
  ],
  "musicalCues": [
@@ -2330,6 +2627,72 @@
    "hand": "right",
    "kind": "hit",
    "minY": 0.12
+  },
+  {
+   "name": "First exposed attack",
+   "time": 0.589,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "High answer",
+   "time": 1.641,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Left sway landing",
+   "time": 2.694,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Opposite sway landing",
+   "time": 3.382,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Opening left return",
+   "time": 4.43,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Bass pickup rises",
+   "time": 5.298,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Percussion return: syncopated kick",
+   "time": 74.376,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Opening pitched attack: change weight",
+   "time": 2.694,
+   "hand": "left",
+   "kind": "dodge"
+  },
+  {
+   "name": "Opening pitched attack: change weight",
+   "time": 3.382,
+   "hand": "right",
+   "kind": "dodge"
+  }
+ ],
+ "walls": [
+  {
+   "bar": 0,
+   "beat": 4.01949,
+   "side": "right"
+  },
+  {
+   "bar": 1,
+   "beat": 1.003865,
+   "side": "left"
   }
  ]
 }

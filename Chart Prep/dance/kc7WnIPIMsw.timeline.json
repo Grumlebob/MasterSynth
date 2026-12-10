@@ -1,0 +1,738 @@
+{
+  "videoId": "kc7WnIPIMsw",
+  "artist": "Charli XCX",
+  "title": "Move Me (Gravagerz Remix)",
+  "audioSha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
+  "bpm": 145.0,
+  "anchor": 1.89,
+  "feel": "straight",
+  "movementProfile": "balanced",
+  "finishSeconds": 123.1,
+  "sections": [
+    {
+      "bar": -2,
+      "beat": 4.9999333,
+      "name": "Opening vocal pickup"
+    },
+    {
+      "bar": 0,
+      "beat": 1.0,
+      "name": "First kick: side-to-side turn"
+    },
+    {
+      "bar": 2,
+      "beat": 4.2785833,
+      "name": "Title switch, first pass"
+    },
+    {
+      "bar": 6,
+      "beat": 4.2785833,
+      "name": "Title switch, opposite lead"
+    },
+    {
+      "bar": 14,
+      "beat": 1.5089167,
+      "name": "Bass thins: fold low"
+    },
+    {
+      "bar": 16,
+      "beat": 1.0,
+      "name": "Wide peak after the break"
+    },
+    {
+      "bar": 31,
+      "beat": 1.0,
+      "name": "Break: carry the vocal curl"
+    },
+    {
+      "bar": 33,
+      "beat": 3.0,
+      "name": "Bass returns: pendulum opens"
+    },
+    {
+      "bar": 35,
+      "beat": 3.5,
+      "name": "Main bass phrase"
+    },
+    {
+      "bar": 40,
+      "beat": 1.0,
+      "name": "Late peak chain"
+    },
+    {
+      "bar": 48,
+      "beat": 1.0,
+      "name": "Top percussion thins"
+    },
+    {
+      "bar": 57,
+      "beat": 3.0,
+      "name": "Later bass lift"
+    },
+    {
+      "bar": 59,
+      "beat": 3.5,
+      "name": "Main bass phrase, opposite hand high"
+    },
+    {
+      "bar": 64,
+      "beat": 1.0,
+      "name": "Strongest late peak"
+    },
+    {
+      "bar": 69,
+      "beat": 2.0,
+      "name": "Last wide burst"
+    },
+    {
+      "bar": 72,
+      "beat": 1.5596667,
+      "name": "Outro release"
+    }
+  ],
+  "moves": [
+    {
+      "bar": 0,
+      "beat": 1.0,
+      "move": "pendulum_roll",
+      "why": "First kick opens the full-size side and high-low turn."
+    },
+    {
+      "bar": 0,
+      "beat": 3.0,
+      "move": "sweep_exchange"
+    },
+    {
+      "bar": 1,
+      "beat": 3.0,
+      "move": "side_stride"
+    },
+    {
+      "bar": 2,
+      "beat": 3.0,
+      "move": "side_land"
+    },
+    {
+      "bar": 2,
+      "beat": 4.2785833,
+      "move": "chop_rotation",
+      "why": "First title call switches the high hand on the next beat."
+    },
+    {
+      "bar": 3,
+      "beat": 2.2785833,
+      "move": "cross_step"
+    },
+    {
+      "bar": 4,
+      "beat": 3.0,
+      "move": "yellow_swing",
+      "why": "Carry the title energy into a wide high-low pendulum."
+    },
+    {
+      "bar": 5,
+      "beat": 3.0,
+      "move": "stack_and_glide"
+    },
+    {
+      "bar": 6,
+      "beat": 3.0,
+      "move": "gather"
+    },
+    {
+      "bar": 6,
+      "beat": 4.2785833,
+      "move": "chop_rotation",
+      "mirror": true,
+      "why": "The same title switch returns with the other hand leading."
+    },
+    {
+      "bar": 7,
+      "beat": 2.2785833,
+      "move": "scoop_pendulum"
+    },
+    {
+      "bar": 8,
+      "beat": 2.2785833,
+      "move": "rail_rebound"
+    },
+    {
+      "bar": 9,
+      "beat": 2.2785833,
+      "move": "heel_turn"
+    },
+    {
+      "bar": 10,
+      "beat": 2.2785833,
+      "move": "spring_step"
+    },
+    {
+      "bar": 11,
+      "beat": 2.2785833,
+      "move": "double_windmill"
+    },
+    {
+      "bar": 12,
+      "beat": 1.0,
+      "move": "yellow_swing",
+      "why": "A low-high pendulum answers the fuller phrase."
+    },
+    {
+      "bar": 13,
+      "beat": 1.0,
+      "move": "fist_pump"
+    },
+    {
+      "bar": 14,
+      "beat": 1.5089167,
+      "move": "floor_slam",
+      "why": "Fold low on the snare as the bass thins."
+    },
+    {
+      "bar": 14,
+      "beat": 3.5089167,
+      "move": "slow_wave"
+    },
+    {
+      "bar": 15,
+      "beat": 3.5089167,
+      "move": "lift_gather"
+    },
+    {
+      "bar": 16,
+      "beat": 1.0,
+      "move": "sky_burst",
+      "why": "Open the thinner passage with an overhead burst."
+    },
+    {
+      "bar": 16,
+      "beat": 3.0,
+      "move": "arm_circles"
+    },
+    {
+      "bar": 17,
+      "beat": 3.0,
+      "move": "offbeat_stride"
+    },
+    {
+      "bar": 18,
+      "beat": 3.0,
+      "move": "bass_pocket"
+    },
+    {
+      "bar": 19,
+      "beat": 3.0,
+      "move": "upper_hook_return"
+    },
+    {
+      "bar": 20,
+      "beat": 3.0,
+      "move": "double_cross"
+    },
+    {
+      "bar": 21,
+      "beat": 3.0,
+      "move": "sweep_exchange"
+    },
+    {
+      "bar": 22,
+      "beat": 3.0,
+      "move": "side_stride"
+    },
+    {
+      "bar": 23,
+      "beat": 3.0,
+      "move": "pendulum_roll"
+    },
+    {
+      "bar": 24,
+      "beat": 1.0,
+      "move": "yellow_swing",
+      "why": "Keep a distinct pendulum shape inside the main groove."
+    },
+    {
+      "bar": 25,
+      "beat": 1.0,
+      "move": "cross_step"
+    },
+    {
+      "bar": 26,
+      "beat": 1.0,
+      "move": "stack_and_glide"
+    },
+    {
+      "bar": 27,
+      "beat": 1.0,
+      "move": "scoop_pendulum"
+    },
+    {
+      "bar": 28,
+      "beat": 1.0,
+      "move": "rail_rebound"
+    },
+    {
+      "bar": 29,
+      "beat": 1.0,
+      "move": "yellow_swing",
+      "why": "Return the pendulum before the break."
+    },
+    {
+      "bar": 30,
+      "beat": 1.0,
+      "move": "heel_turn"
+    },
+    {
+      "bar": 31,
+      "beat": 1.0,
+      "move": "scoop_carry",
+      "why": "Fold through the break and carry the low scoop into the re-entry."
+    },
+    {
+      "bar": 32,
+      "beat": 1.0,
+      "move": "vocal_ribbon"
+    },
+    {
+      "bar": 33,
+      "beat": 1.0,
+      "move": "side_circle"
+    },
+    {
+      "bar": 33,
+      "beat": 3.0,
+      "move": "yellow_swing",
+      "why": "Bass re-entry lands low, then swings to the first high side."
+    },
+    {
+      "bar": 34,
+      "beat": 3.0,
+      "move": "yellow_swing",
+      "why": "Repeat the four-beat pendulum to make the return recognizable."
+    },
+    {
+      "bar": 35,
+      "beat": 3.5,
+      "move": "pendulum_roll",
+      "repeat": 2,
+      "why": "Main bass phrase: side, stacked turn, and the exposed low-high payoff."
+    },
+    {
+      "bar": 36,
+      "beat": 3.5,
+      "move": "spring_step"
+    },
+    {
+      "bar": 37,
+      "beat": 3.5,
+      "move": "fist_pump"
+    },
+    {
+      "bar": 38,
+      "beat": 3.5,
+      "move": "arm_circles"
+    },
+    {
+      "bar": 39,
+      "beat": 3.5,
+      "move": "side_land",
+      "mirror": true
+    },
+    {
+      "bar": 40,
+      "beat": 1.0,
+      "move": "sky_burst",
+      "why": "Give the first late peak a full overhead opening."
+    },
+    {
+      "bar": 40,
+      "beat": 3.0,
+      "move": "offbeat_stride"
+    },
+    {
+      "bar": 41,
+      "beat": 3.0,
+      "move": "chop_rotation"
+    },
+    {
+      "bar": 42,
+      "beat": 1.0,
+      "move": "gather"
+    },
+    {
+      "bar": 42,
+      "beat": 2.0,
+      "move": "chop_rotation",
+      "why": "Let the upper hand trade on the following accent."
+    },
+    {
+      "bar": 42,
+      "beat": 4.0,
+      "move": "bass_pocket"
+    },
+    {
+      "bar": 43,
+      "beat": 4.0,
+      "move": "swoop_rotation"
+    },
+    {
+      "bar": 44,
+      "beat": 2.0,
+      "move": "lift_gather"
+    },
+    {
+      "bar": 44,
+      "beat": 3.0,
+      "move": "side_throw",
+      "why": "Throw low from one hip across the late peak."
+    },
+    {
+      "bar": 45,
+      "beat": 1.0,
+      "move": "upper_hook_return"
+    },
+    {
+      "bar": 46,
+      "beat": 1.0,
+      "move": "butterfly"
+    },
+    {
+      "bar": 46,
+      "beat": 3.0,
+      "move": "yellow_swing",
+      "why": "Catch the peak at the low center and reverse into the thinner section."
+    },
+    {
+      "bar": 47,
+      "beat": 3.0,
+      "move": "seesaw_flap"
+    },
+    {
+      "bar": 48,
+      "beat": 1.0,
+      "move": "vocal_ribbon",
+      "why": "Thin the texture to a one-hand vocal lead."
+    },
+    {
+      "bar": 49,
+      "beat": 1.0,
+      "move": "rail_rebound"
+    },
+    {
+      "bar": 50,
+      "beat": 1.0,
+      "move": "bass_pocket"
+    },
+    {
+      "bar": 51,
+      "beat": 1.0,
+      "move": "scoop_carry"
+    },
+    {
+      "bar": 52,
+      "beat": 1.0,
+      "move": "mellow_handoff"
+    },
+    {
+      "bar": 53,
+      "beat": 1.0,
+      "move": "yellow_swing",
+      "why": "Let the pendulum rise back into the last bass lift."
+    },
+    {
+      "bar": 54,
+      "beat": 1.0,
+      "move": "stack_and_glide"
+    },
+    {
+      "bar": 55,
+      "beat": 1.0,
+      "move": "bow_exchange"
+    },
+    {
+      "bar": 56,
+      "beat": 1.0,
+      "move": "slow_wave"
+    },
+    {
+      "bar": 57,
+      "beat": 1.0,
+      "move": "chop_rotation"
+    },
+    {
+      "bar": 57,
+      "beat": 3.0,
+      "move": "side_stride",
+      "why": "The later bass lift restores the wide step."
+    },
+    {
+      "bar": 58,
+      "beat": 3.0,
+      "move": "double_cross"
+    },
+    {
+      "bar": 59,
+      "beat": 3.5,
+      "move": "pendulum_roll",
+      "repeat": 2,
+      "mirror": true,
+      "why": "The main bass phrase returns with the upper hand reversed."
+    },
+    {
+      "bar": 60,
+      "beat": 3.5,
+      "move": "sweep_exchange"
+    },
+    {
+      "bar": 61,
+      "beat": 3.5,
+      "move": "side_stride"
+    },
+    {
+      "bar": 62,
+      "beat": 3.5,
+      "move": "cross_step"
+    },
+    {
+      "bar": 63,
+      "beat": 3.5,
+      "move": "side_land"
+    },
+    {
+      "bar": 64,
+      "beat": 1.0,
+      "move": "punch_rise",
+      "why": "The strongest late peak punches overhead and curls back down."
+    },
+    {
+      "bar": 65,
+      "beat": 1.0,
+      "move": "yellow_swing",
+      "why": "Keep the bass pulse moving under the late vocal accents."
+    },
+    {
+      "bar": 66,
+      "beat": 1.0,
+      "move": "side_circle"
+    },
+    {
+      "bar": 66,
+      "beat": 3.0,
+      "move": "gather"
+    },
+    {
+      "bar": 66,
+      "beat": 4.0,
+      "move": "side_land",
+      "why": "A wide side landing answers the next late peak."
+    },
+    {
+      "bar": 67,
+      "beat": 1.0,
+      "move": "stack_and_glide"
+    },
+    {
+      "bar": 68,
+      "beat": 1.0,
+      "move": "scoop_pendulum"
+    },
+    {
+      "bar": 69,
+      "beat": 1.0,
+      "move": "lift_gather"
+    },
+    {
+      "bar": 69,
+      "beat": 2.0,
+      "move": "sky_burst",
+      "why": "Release the final standout peak overhead."
+    },
+    {
+      "bar": 69,
+      "beat": 4.0,
+      "move": "rail_rebound"
+    },
+    {
+      "bar": 70,
+      "beat": 4.0,
+      "move": "heel_turn"
+    },
+    {
+      "bar": 71,
+      "beat": 4.0,
+      "move": "side_land",
+      "mirror": true
+    },
+    {
+      "bar": 72,
+      "beat": 1.5596667,
+      "move": "slow_wave",
+      "why": "Follow the outro vocal into a slow rail release."
+    }
+  ],
+  "accents": [
+    {
+      "bar": -2,
+      "beat": 4.9999333,
+      "hand": "L",
+      "gx": -3,
+      "gy": 1,
+      "rail": [
+        {
+          "bar": -1,
+          "beat": 2.0033333,
+          "gx": -4,
+          "gy": 2
+        },
+        {
+          "bar": -1,
+          "beat": 3.4533333,
+          "gx": -1,
+          "gy": 2
+        },
+        {
+          "bar": 0,
+          "beat": 1.0,
+          "gx": 3,
+          "gy": 0
+        }
+      ]
+    }
+  ],
+  "musicalCues": [
+    {
+      "time": 0.2348,
+      "name": "Opening vocal pickup",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.1
+    },
+    {
+      "time": 1.891,
+      "name": "First strong kick: wide side landing",
+      "hand": "left",
+      "kind": "hit"
+    },
+    {
+      "time": 6.555,
+      "name": "First title vocal: left hand takes the high route",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.4
+    },
+    {
+      "time": 13.18,
+      "name": "Returning title vocal: right hand takes the high route",
+      "hand": "right",
+      "kind": "hit",
+      "minY": 0.4
+    },
+    {
+      "time": 25.273,
+      "name": "Snare accent as the bass thins",
+      "hand": "left",
+      "kind": "hit",
+      "minY": -0.5
+    },
+    {
+      "time": 28.371,
+      "name": "Low hit reopens the groove",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.6
+    },
+    {
+      "time": 53.194,
+      "name": "Break vocal accent",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.1
+    },
+    {
+      "time": 57.355,
+      "name": "Bass re-entry starts the pendulum",
+      "hand": "left",
+      "kind": "hit"
+    },
+    {
+      "time": 60.857,
+      "name": "Main bass phrase: first side landing",
+      "hand": "left",
+      "kind": "hit"
+    },
+    {
+      "time": 61.889,
+      "name": "Main bass payoff: stacked hand exchange",
+      "hand": "left",
+      "kind": "hit",
+      "minY": -0.42
+    },
+    {
+      "time": 68.095,
+      "name": "Late peak: overhead burst",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.6
+    },
+    {
+      "time": 71.822,
+      "name": "Late peak: high hand exchange",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.4
+    },
+    {
+      "time": 75.543,
+      "name": "Late peak: low hip throw",
+      "hand": "left",
+      "kind": "hit"
+    },
+    {
+      "time": 78.856,
+      "name": "Late peak: yellow pendulum lands low",
+      "hand": "left",
+      "kind": "hit",
+      "minY": -0.42
+    },
+    {
+      "time": 100.581,
+      "name": "Main bass phrase returns with the other lead",
+      "hand": "right",
+      "kind": "hit"
+    },
+    {
+      "time": 101.614,
+      "name": "Repeated bass payoff: upper hand reverses",
+      "hand": "right",
+      "kind": "hit",
+      "minY": -0.42
+    },
+    {
+      "time": 107.82,
+      "name": "Strongest late peak: paired punch rise",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.6
+    },
+    {
+      "time": 112.375,
+      "name": "Late peak: wide side landing",
+      "hand": "right",
+      "kind": "hit",
+      "minY": 0.1
+    },
+    {
+      "time": 116.51,
+      "name": "Outro peak: overhead release",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.6
+    },
+    {
+      "time": 121.294,
+      "name": "Outro vocal: falling release",
+      "hand": "left",
+      "kind": "hit",
+      "minY": 0.1
+    }
+  ]
+}
