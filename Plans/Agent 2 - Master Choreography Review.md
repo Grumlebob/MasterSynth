@@ -39,3 +39,22 @@ The 984-target, 377-rail Master package passes all 16 packaged cues, the standou
 - Package SHA-256 `6583930b9623607fd1b906257ed3ce82e999f7c098cceac05791f716a998bfd2`
 - Game import pending.
 - Headset play pending.
+
+## I Wanted to Leave
+
+The prepared Ogg and matching cover match their manifest hashes. The local spectrum shows the two upper strikes at 2.3571 and 2.5367 s as G4 and F4. The 169 BPM editor grid encodes the measured attacks and rail waypoints. The piano's three-count phrasing and flexible timing come from the recording.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:00.382–0:03.627** | Keep the opening chord joined. Let the left hand move through the bass and take the separate G4 and F4 contacts with the right. The right hand falls outward through the F4 while the left plays underneath. |
+| **0:25.622–0:26.483** and **1:08.026–1:10.285** | Curve the first melody hand toward the center between F4 and G4. Give each following bass attack a separate low contact. The left takes the returning high B-flat and both hands descend together. |
+| **2:08.169–2:09.376** and **3:10.642–3:16.379** | Trade from the late B-flat octave to a separate upper F. In the cadence keep the upper E-flat apart from its bass answer. Bring both hands in at the closing chord, hand off the two low strikes, and leave the decay open. |
+
+The recovered opening placed the first upper strike low and the second higher. The chosen prototype uses the same attack times as the inward prototype and continues outward as the melody falls. It reads more directly in the 1× trajectory preview. At 53.005–54.384 s, the low notes draw the hands together while the pitched chords carry the step from side to side. The high entrance at 85.092 s keeps its joined contact. The late high G and octave figures at 140.850, 141.214 and 144.397 s have individual cue checks. The opening, motif, return, crest and cadence ran at 1× with hand trails and locally triggered hit sounds.
+
+The 813-target, 139-rail Master package passes all 16 cues, the standout peaks, the challenge checks and the hand-path audit. Every source head coincides with a measured attack and every packaged head falls within 2.771 ms of one. The final target is at 196.379 s in source against the 203.918 s recording. Strong-transient coverage is 94.2%. No peak waivers. The change scan still flags 56.26 and 152.33 s. The automatic tap suggestions were left out pending piano-attack confirmation. Pitch and phrasing were checked with the local spectrum and trajectory preview. Verification by ear is pending.
+
+- Local package `Songs/SYML - I Wanted to Leave (Master).synth`
+- Package SHA-256 `c934920c8106279bcc76f4c53506f9e153a1db3059fc8d1d0532ac1394f61a6d`
+- Game import pending.
+- Headset play pending.
