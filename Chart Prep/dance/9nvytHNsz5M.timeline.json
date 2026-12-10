@@ -90,8 +90,16 @@
    "bar": 9,
    "beat": 1,
    "move": "pendulum",
-   "repeat": 2,
    "mirror": true
+  },
+  {
+   "bar": 9,
+   "beat": 3,
+   "move": "pendulum",
+   "mirror": true,
+   "skip": [
+    1.500001
+   ]
   },
   {
    "bar": 10,
@@ -111,7 +119,10 @@
   {
    "bar": 11,
    "beat": 3,
-   "move": "double_windmill"
+   "move": "double_windmill",
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 12,
@@ -130,7 +141,10 @@
   {
    "bar": 13,
    "beat": 3,
-   "move": "double_windmill"
+   "move": "double_windmill",
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 14,
@@ -218,8 +232,15 @@
   {
    "bar": 27,
    "beat": 1,
+   "move": "pendulum_sway"
+  },
+  {
+   "bar": 27,
+   "beat": 3,
    "move": "pendulum_sway",
-   "repeat": 2
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 28,
@@ -1369,6 +1390,94 @@
    "gx": 2,
    "gy": 4,
    "peak": true
+  },
+  {
+   "bar": 13,
+   "beat": 4.338801,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 13,
+   "beat": 4.338801,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 5.0,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 4.338801,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 4.338801,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 27,
+   "beat": 4.338801,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 27,
+   "beat": 4.338801,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 11,
+   "beat": 4.338801,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 11,
+   "beat": 4.338801,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 5.0,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 1.995051,
+   "hand": "right",
+   "gx": 1.4428,
+   "gy": 0.9708,
+   "tap": true
+  },
+  {
+   "bar": 12,
+   "beat": 2.010676,
+   "hand": "left",
+   "gx": -0.2909,
+   "gy": -2.314,
+   "tap": true
+  },
+  {
+   "bar": 20,
+   "beat": 1.495051,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -1.0,
+   "tap": true
   }
  ],
  "musicalCues": [
@@ -1462,5 +1571,5 @@
    "reason": "Later onset in the separate end-card audio after the musical finish."
   }
  ],
- "status": "The bass entrances use wide side travel, the sung title answers low to high, and the slower weight shifts carry the double-time drum replies. The chart finishes in the main fade before the separate end-card audio."
+ "status": "The bass entrances use wide side travel, the sung title answers low to high, and the slower weight shifts carry the double-time drum replies. The chart finishes in the main fade before the separate end-card audio. Keep the slower bass step distinct from the double-time drum accents. Give the strongest replies the free hand and keep the ending in the musical fade."
 }
