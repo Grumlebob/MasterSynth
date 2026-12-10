@@ -134,3 +134,22 @@ The 1,011-target, 368-rail Master package passes all 16 cues, the standout peaks
 - Package SHA-256 `d92ed271606977d59ba03e7e0bba819a5279f8dc04ee9d9b87a317046efbcccc`
 - Game import pending.
 - Headset play pending.
+
+## Whine Dat
+
+The Ogg hash matches the manifest. The local cover matches the recovered package, and its hash is now recorded in the track's manifest row. The second build repeats the four-kick spacing and the vocal stop 68.571 s later. Its title and drop align at 105.343 and 106.769 s. The final build has a longer drum run and separate voice-band attacks at 158.455 and 158.699 s.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:32.486–0:38.678** | Keep the alternating snare climb and the four compact kicks from 36.293 to 36.654 s. Join on the call at 36.771 s, leave a gap before the two quiet replies, and hit the drop low on the right at 38.198 s. Lean further right on the next beat. |
+| **1:44.864–1:47.250** | Reverse the kick-run lead, join in the stop, and take the drop low on the left. The wall falls on the opposite side to the first drop. |
+| **2:36.544–2:40.583** | Give the longer drum run its own rise. Strike the high pickup separately before bringing both hands in at 158.699 s. Save the widest low stance for 160.101 s and lean right on the next beat. |
+
+The recovered first build already captured the four kicks and vocal stop. The selected prototype places the first drop farther outside than the second prototype, leaving a shorter approach to the checked lean. The last two builds now have distinct drum and vocal lead-ins in place of the repeated slow lift. The last vocal release at 175.345 s gets a separate trailing kick reply. The opening, first build and drop, both returns, and ending ran at 1× with hand trails and locally triggered hit sounds.
+
+The 846-target, 212-rail Master package passes all 21 cues, including three dodges, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 78.5%. No peak waivers. The change scan still flags 36.30, 69.52, 79.06, 116.47 and 164.40 s. All four kick heads at the first flagged change pass their timing checks. Verification of vocal phrasing by ear is pending.
+
+- Local package `Songs/Kongsted - Whine Dat (feat. Andre “GC” Fennell) (Master).synth`
+- Package SHA-256 `52fa245ee3849940456a3da1d911065cb3820ac997d5b05938d8e2862aef226b`
+- Game import pending.
+- Headset play pending.

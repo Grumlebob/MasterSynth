@@ -502,6 +502,8 @@
       "artist": "Kongsted",
       "title": "Whine Dat (feat. Andre “GC” Fennell)",
       "audio": "audio/vLim2Uxn5DM.ogg",
+      "cover": "covers/vLim2Uxn5DM.png",
+      "coverSha256": "bebe222a57a9769b9b276a5532c0b05d1fb5135cb5b1648c1cd5df825f659a0b",
       "output": "Songs/Kongsted - Whine Dat (feat. Andre “GC” Fennell) (Master).synth",
       "durationSeconds": 182.439184,
       "sourceDurationSeconds": 182.439184,
