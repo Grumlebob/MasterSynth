@@ -71,7 +71,9 @@ The rounds are in the order the user played them. All dates are 2026.
 - **Round 4:** make it final, "really nice and clean". Keep it difficult, and "give them a bit juice" if they feel too samey.
 - **What we learned:** the fourth build's rail splits left 13 rails shorter than ⅛ beat. Two fell below the cutoff only after rounding. `recraft.drop_stubs()` now uses the exported tick lengths.
 
-## Yale Yale (`mHodVJy4eXQ`), final
+## Yale Yale (`mHodVJy4eXQ`), reopened
+
+- **Dec 10, reopened.** Strong-hit coverage rose from 149/187 (79.7%) to 160/187 (85.6%). The four yellow swing targets at 1:21.410, 1:21.904, 1:22.383 and 1:22.862 now land on the offbeats. The last left reach comes in slightly to set up the next right-hand sweep. The opening dodges, high chant, pre-drop suspension and 1:42.188 flap remain. The export passes all seven musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Published the 1:42.188 flap fix. At 2:07.326, the right hand rises and the left stays near its reset before the fist pump. Removed both rail stubs. The opening gets right, left and right dodges at 0:03.816, 0:05.735 and 0:08.885. The played high chant at 0:13.5 stays in place. The late yellow run opens into a broader arc around 1:54. The calm pre-drop keeps its suspension and marks three audible attacks at 1:28.654, 1:29.132 and 1:29.492.
 
