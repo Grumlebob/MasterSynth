@@ -77,3 +77,22 @@ The 823-target, 320-rail Master package passes all 13 cues, the standout peaks, 
 - Package SHA-256 `c8039ff7cffcfc90a7d2d8bc5fed27be23a5388ecb014649cae838ffdbc315d6`
 - Game import pending.
 - Headset play pending.
+
+## Save Me
+
+The prepared Ogg and matching cover match their manifest hashes. The median offsets in the early, middle and late voice-band grid checks stay within 2 ms. The pick, vocal and band anchors below follow the measured attacks in the local Ogg.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:00.045–0:06.931** | Pass short guitar arcs between the hands. Let the low hand shift the weight beneath each stroke. The accents at 1.028 and 5.948 s give the percussion its own body movement. |
+| **0:36.203–0:37.955** and **0:44.329–0:48.317** | Begin the title rail low and let the left hand rise before moving outward. On the answer the right hand rises across the chest while the left plays underneath. Dip ahead of the joined outside attack at 47.258 s. |
+| **1:49.726–1:50.732** and **2:35.457–2:37.423** | Trade the title rail back to the left before the high break. The later band entrance lands low on the opposite side and opens into broad alternating arcs. |
+
+The recovered title started the left hand high. Both prototypes catch the same low attack. The selected path lifts more directly before it sweeps across, so the change of height is clearer in the 1× trajectory preview. The later joined landing at 52.940 s stays low, with a higher accent on the following attack. The chart follows the last clear vocal accent at 204.146 s into a short low rail and leaves the remaining decay open. The opening, title, first entrance, returning vocal, later band entrance and ending ran at 1× with hand trails and locally triggered hit sounds.
+
+The 1,122-target, 490-rail Master package passes all 14 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 86.9%. No peak waivers. The change scan still flags 4.64, 15.78, 19.39, 67.15, 78.73, 102.10, 134.07, 173.16 and 202.36 s. Verification of the vocal stresses by ear is pending.
+
+- Local package `Songs/Listenbee feat. Naz Tokio - Save Me (Master).synth`
+- Package SHA-256 `913cbffc65bf8f1e29191430cb24c2a20c4e0e532173cdecfe9610ea54e90297`
+- Game import pending.
+- Headset play pending.
