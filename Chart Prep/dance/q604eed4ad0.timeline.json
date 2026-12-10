@@ -7,7 +7,7 @@
  "finishSeconds": 187.0,
  "stretch": 1.33,
  "bounce": 3.0,
- "status": "Reopened for headset review. The sustain scoop, triplet snare, and stomp walls carry the choruses. The final butterfly and yellow swings follow the late offbeat drums.",
+ "status": "Reopened for headset review. The sustain scoop, triplet snare, and stomp walls carry the choruses. The final butterfly and yellow swings follow the late offbeat drums. Give the drum fills a compact step around the tall sustain scoop and retain the stomp walls and closing offbeats. Leave the trailing hand room to settle after the short percussion stop.",
  "sections": [
   {
    "bar": -29,
@@ -184,16 +184,6 @@
    "bar": -24,
    "beat": 1,
    "move": "butterfly"
-  },
-  {
-   "bar": -24,
-   "beat": 3,
-   "move": "side_throw",
-   "why": "The triplet pickup sets the stack toward the next side.",
-   "skip": [
-    0.666667,
-    1
-   ]
   },
   {
    "bar": -23,
@@ -495,6 +485,7 @@
    "move": "wall_step",
    "why": "Both hands lead the alternating lean, then release together toward center.",
    "skip": [
+    2.0,
     3
    ]
   },
@@ -4645,6 +4636,206 @@
    "hand": "right",
    "gx": 2.891,
    "gy": -0.473,
+   "tap": true
+  },
+  {
+   "bar": -24,
+   "beat": 3.126973,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": -24,
+     "beat": 3.207071,
+     "gx": 2.249,
+     "gy": -2.856
+    },
+    {
+     "bar": -24,
+     "beat": 3.285195,
+     "gx": 2.593,
+     "gy": -2.614
+    },
+    {
+     "bar": -24,
+     "beat": 3.36332,
+     "gx": 2.939,
+     "gy": -2.092
+    },
+    {
+     "bar": -24,
+     "beat": 3.441444,
+     "gx": 3.236,
+     "gy": -1.238
+    },
+    {
+     "bar": -24,
+     "beat": 3.519571,
+     "gx": 3.534,
+     "gy": -0.053
+    },
+    {
+     "bar": -24,
+     "beat": 3.597695,
+     "gx": 3.805,
+     "gy": 1.143
+    },
+    {
+     "bar": -24,
+     "beat": 3.67582,
+     "gx": 4.0,
+     "gy": 1.995
+    }
+   ]
+  },
+  {
+   "bar": -24,
+   "beat": 3.126973,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": -24,
+     "beat": 3.207071,
+     "gx": 0.249,
+     "gy": -2.856
+    },
+    {
+     "bar": -24,
+     "beat": 3.285195,
+     "gx": 0.593,
+     "gy": -2.614
+    },
+    {
+     "bar": -24,
+     "beat": 3.36332,
+     "gx": 0.939,
+     "gy": -2.092
+    },
+    {
+     "bar": -24,
+     "beat": 3.441444,
+     "gx": 1.236,
+     "gy": -1.238
+    },
+    {
+     "bar": -24,
+     "beat": 3.519571,
+     "gx": 1.534,
+     "gy": -0.053
+    },
+    {
+     "bar": -24,
+     "beat": 3.597695,
+     "gx": 1.805,
+     "gy": 1.143
+    },
+    {
+     "bar": -24,
+     "beat": 3.67582,
+     "gx": 2.0,
+     "gy": 1.995
+    }
+   ]
+  },
+  {
+   "bar": 65,
+   "beat": 1.345723,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 65,
+   "beat": 3.345723,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 64,
+   "beat": 3.345723,
+   "hand": "right",
+   "gx": -2.3828,
+   "gy": -1.0118,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 2.330098,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 55,
+   "beat": 3.720723,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 8,
+   "beat": 4.314473,
+   "hand": "left",
+   "gx": -1.5452,
+   "gy": 4.0076,
+   "tap": true
+  },
+  {
+   "bar": -3,
+   "beat": 2.001973,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": 2.0,
+   "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 1.345723,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 52,
+   "beat": 2.330098,
+   "hand": "right",
+   "gx": 3.6778,
+   "gy": 2.9413,
+   "tap": true
+  },
+  {
+   "bar": -24,
+   "beat": 4.330098,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 32,
+   "beat": 1.330098,
+   "hand": "right",
+   "gx": 3.5897,
+   "gy": -3.2908,
+   "tap": true
+  },
+  {
+   "bar": 8,
+   "beat": 3.0,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -1.0,
    "tap": true
   }
  ],
