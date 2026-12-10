@@ -359,3 +359,7 @@ Use the mapper file as a separate import. Both Under Control test files carry th
 ## Coverage and phrase-contrast rollout · 2026-12-10
 
 The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](Plans/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
+
+## Remaining catalog choreography · 2026-12-10
+
+The follow-on pass reviewed the 23 catalog charts outside the first rollout. It revised 16 songs, adding 175 covered attacks while keeping their checked cues. It retained the two protected finals, the three acoustic charts, Girls Like and Freestylo. See the [catalog review](Plans/Master%20Catalog%20Choreography%20Pass.md) for the per-song changes and package hashes.
