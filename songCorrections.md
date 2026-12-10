@@ -355,3 +355,7 @@ Each folder contains the listed copies from `Songs/`. Record the files actually 
 | `Headset test/Mapper encoding` | Under Control UTF-16 | Check the list mapper against the earlier UTF-8 result |
 
 Use the mapper file as a separate import. Both Under Control test files carry the same song metadata, and the song list may use that metadata to identify the song.
+
+## Coverage and phrase-contrast rollout · 2026-12-10
+
+The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](Plans/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
