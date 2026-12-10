@@ -1,9 +1,5 @@
 {
  "videoId": "q604eed4ad0",
- "final": {
-  "date": "2026-12-09",
-  "reason": "Round 4 final pass: clean up short rails and accent the two chorus textures while keeping the stomp walls."
- },
  "bpm": 130.128,
  "anchor": 55.286,
  "feel": "triplet: use only moves whose feel is triplet or any",
@@ -11,7 +7,7 @@
  "finishSeconds": 187.0,
  "stretch": 1.33,
  "bounce": 3.0,
- "status": "Dance refinement. A returning over-under scoop, a high release and a varied closing groove.",
+ "status": "Reopened for headset review. The sustain scoop, triplet snare, and stomp walls carry the choruses. The final butterfly and yellow swings follow the late offbeat drums.",
  "sections": [
   {
    "bar": -29,
@@ -119,6 +115,11 @@
    "bar": 64,
    "beat": 1,
    "name": "Outro"
+  },
+  {
+   "bar": 67,
+   "beat": 1.339118,
+   "name": "Late offbeat drums carry the yellow swings and butterfly"
   },
   {
    "bar": 69,
@@ -296,7 +297,10 @@
    "bar": -13,
    "beat": 1,
    "move": "wall_step",
-   "why": "Both hands lead the alternating lean, then release together toward center."
+   "why": "Both hands lead the alternating lean, then release together toward center.",
+   "skip": [
+    1.999999
+   ]
   },
   {
    "bar": -12,
@@ -668,7 +672,10 @@
    "bar": 32,
    "beat": 3,
    "move": "stomp_stride",
-   "why": "Land the low paired stomp while the triplet pickup moves toward the next side."
+   "why": "Land the low paired stomp while the triplet pickup moves toward the next side.",
+   "skip": [
+    2.0
+   ]
   },
   {
    "bar": 33,
@@ -731,7 +738,10 @@
   {
    "bar": 39,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "yellow_swing",
+   "skip": [
+    3.0
+   ]
   },
   {
    "bar": 40,
@@ -827,6 +837,7 @@
    "move": "stomp_stride",
    "repeat": 1,
    "skip": [
+    0.0,
     1.6666666666666665
    ]
   },
@@ -936,24 +947,28 @@
   },
   {
    "bar": 67,
-   "beat": 1,
+   "beat": 1.3333333333333333,
    "move": "yellow_swing",
-   "mirror": true
+   "mirror": true,
+   "why": "Keep the swing and butterfly on the offbeat drum phrase after the last wall."
   },
   {
    "bar": 68,
-   "beat": 1,
-   "move": "butterfly"
+   "beat": 1.3333333333333333,
+   "move": "butterfly",
+   "why": "Keep the swing and butterfly on the offbeat drum phrase after the last wall."
   },
   {
    "bar": 68,
-   "beat": 3,
-   "move": "butterfly"
+   "beat": 3.3333333333333335,
+   "move": "butterfly",
+   "why": "Keep the swing and butterfly on the offbeat drum phrase after the last wall."
   },
   {
    "bar": 69,
-   "beat": 1,
-   "move": "yellow_swing"
+   "beat": 1.3333333333333333,
+   "move": "yellow_swing",
+   "why": "Keep the swing and butterfly on the offbeat drum phrase after the last wall."
   }
  ],
  "accents": [
@@ -998,20 +1013,6 @@
    "hand": "right",
    "gx": 0,
    "gy": -1
-  },
-  {
-   "bar": 10,
-   "beat": 1,
-   "hand": "left",
-   "gx": 2,
-   "gy": -1
-  },
-  {
-   "bar": 10,
-   "beat": 1,
-   "hand": "right",
-   "gx": 4,
-   "gy": -2
   },
   {
    "bar": 33,
@@ -4557,6 +4558,94 @@
    "gx": 3.775,
    "gy": -1.734,
    "tap": true
+  },
+  {
+   "bar": -5,
+   "beat": 3.720723,
+   "hand": "right",
+   "gx": 2.766,
+   "gy": -0.441,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 1.314473,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 1.314473,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 51,
+   "beat": 3.111348,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 51,
+   "beat": 3.111348,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 33,
+   "beat": 1.314473,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 33,
+   "beat": 1.314473,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 39,
+   "beat": 3.720723,
+   "hand": "both",
+   "gx": -5.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": -13,
+   "beat": 3.220723,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": -13,
+   "beat": 3.220723,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 31,
+   "beat": 3.736348,
+   "hand": "right",
+   "gx": 2.891,
+   "gy": -0.473,
+   "tap": true
   }
  ],
  "lights": [
@@ -4599,6 +4688,29 @@
    "time": 62.852,
    "hand": "right",
    "kind": "hit"
+  },
+  {
+   "name": "Low offbeat pickup after the final wall",
+   "time": 179.013,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "High left return on the offbeat",
+   "time": 179.477,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined",
+   "minY": 0.5
+  },
+  {
+   "name": "Last high offbeat swing",
+   "time": 184.087,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined",
+   "minY": 0.5
   }
  ]
 }

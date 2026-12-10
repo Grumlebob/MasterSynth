@@ -14,7 +14,7 @@ Only headset play confirms a change.
 | --- | --- | --- | --- |
 | Too Easy | `zOVkU-P3SyA` | **Final** (2026-12-09) | None. Never change it again. |
 | Beggin' | `zrFI2gJSuwA` | **Final** (2026-12-09) | Headset check for the chorus reaches |
-| BLKKK SKKKN HEAD | `q604eed4ad0` | **Final** (2026-12-09) | Headset check for the chorus accents |
+| BLKKK SKKKN HEAD | `q604eed4ad0` | Reopened and rebuilt (2026-12-10) | Headset check for the chorus accents and late offbeat swing |
 | Yale Yale | `mHodVJy4eXQ` | **Final** (2026-12-09) | Headset check for the two peak fixes and opening chant |
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | Headset check for the final brass slash |
 | GOOBA | `pPw_izFr5PA` | **Final** (2026-12-09) | Headset check for the added kick targets |
@@ -61,7 +61,9 @@ The rounds are in the order the user played them. All dates are 2026.
 - **Round 3:** "It should be more clear some nodes on the B of Beggin when they sing that node, and in general match the song more." → Done: each of the 40 sung "beg"s gets a yellow joined target (`"shape": "joined"` cues). The two that are also standout peaks are lifted high: 1:27.9 at grid (2, 5) and 3:23.3 at (0, 4).
 - **Round 4:** the BEG targets and the density: "Yes yes."
   - Beggin' went from 4.10 to 5.50 targets per second in that build, and the user is happy with it.
-## BLKKK SKKKN HEAD (`q604eed4ad0`), final
+## BLKKK SKKKN HEAD (`q604eed4ad0`), reopened
+
+- **Dec 10, reopened — Done.** Strong-hit coverage rose from 187/248 (75.4%) to 206/248 (83.1%). The two closing yellow swings and their butterfly shift onto all 12 drum offbeats from 2:59.013 to 3:04.087. The 0:55 sustain scoop and 1:02.852 snare still use separate gestures. All stomp walls and all 16 measured standout windows keep their recovered placements. Five cues and the exported movement audit pass. The late figure has no rail shorter than one eighth beat. Previewed at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Removed all 13 exported rail stubs and kept every stomp wall. Deepened the left scoop at 0:55.286 over the Chorus A sustain. Raised the 1:02.852 snare contact as Chorus B starts. The variety scan found intentional runs of stomp leans and yellow swings, plus the recurring chorus choreography. The new accents give the two chorus textures distinct gestures.
 
