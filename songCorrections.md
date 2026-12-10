@@ -174,13 +174,15 @@ The rounds are in the order the user played them. All dates are 2026.
   - The drop opens with a yellow peak target at 0:38.20, then `hip_sweep`.
 - **System finding:** the same calm `suspended_wave` → `side_lift` pair, with identical targets, comes before a drop in Whine Dat (bar 14), Yale Yale (bar 22) and Hustlin' Pirates (bar 29). The build-ups follow a template, not their songs. Check every build against its music, especially the snare rolls, kick bursts and stops.
 
-## Water (`6IePXKswTmU`), final
+## Water (`6IePXKswTmU`), reopened
+
+- **Dec 10, reopened.** Strong-hit coverage rose from 86/167 (51.5%) to 140/167 (83.8%). The side-step pickups at 0:59.984 and 2:26.542 and the crossed pickups at 1:07.856 and 2:34.414 mirror each other on the drum attacks. New contacts follow the existing paths through the rail phrases, and the 0:50.795 snare fix and straight windmills carry over. Figures cover 20.05% and rail-only windows fell from 14.40% to 9.69%. The strong-hit, figure and rail-only waivers are cleared. The plain-pair and yellow waivers keep the played pair steps and separate hand routes. The export passes all ten musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Retimed a left target from 0:50.779 to 0:50.794 for the snare at 0:50.795. Package comparison found one target changed. The choreography, waivers and straight windmills carry over from round 4. Their musical fit is pending headset confirmation.
 
 - **Dec 9, start:** "Same with Water as Too Easy, I like it, clean it up."
 - **Round 3:** "I don't like those windmills that are not directly bottom top and are crooked." The user then said: "All those crooked windmills, remove that move from our library." → Done: `shoulder_roll`, `shoulder_roll_trip`, `center_propeller` and `compact_roll` were removed and replaced.
-- **Waivers:** the figure, yellow, rail-only and strong-hit gates.
+- **Prior waivers:** plain pairs, figures, yellow targets, rail-only windows and strong hits.
 - Not replayed since then.
 - **Round 4:** "We should also cleanup Water and finalize it." → See the final pass above.
 
