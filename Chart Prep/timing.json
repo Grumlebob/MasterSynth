@@ -1642,6 +1642,48 @@
         }
       ],
       "gridNotes": "The bass and clap support a 140.09 BPM grid in the main dance sections. Audition the very quiet and less regular lead-in before choosing the chart entrance."
+    },
+    {
+      "videoId": "JlxByc0-V40",
+      "source": "https://www.youtube.com/watch?v=JlxByc0-V40",
+      "artist": "Beyoncé",
+      "title": "Sweet Dreams",
+      "audio": "audio/JlxByc0-V40.ogg",
+      "cover": "covers/JlxByc0-V40.png",
+      "output": "Songs/Beyoncé - Sweet Dreams (Master).synth",
+      "durationSeconds": 242.996848,
+      "sourceDurationSeconds": 242.996848,
+      "sourceStartCutSeconds": 0,
+      "sha256": "7f510aa25f02ce7def023060ad00833f3f142a64f0f9690d02c3201208b084d8",
+      "coverSha256": "fb1d70c4ff2818a12624897950365c7974000e551582434949fbe961ef98cad2",
+      "bpm": 121.99,
+      "beatAnchorSeconds": 42.076,
+      "explicit": null,
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 44.46,
+          "endSeconds": 60.46,
+          "matches": 27,
+          "medianOffsetMs": 4.1,
+          "iqrMs": 8.1
+        },
+        {
+          "startSeconds": 117.0,
+          "endSeconds": 133.0,
+          "matches": 27,
+          "medianOffsetMs": -0.5,
+          "iqrMs": 3.5
+        },
+        {
+          "startSeconds": 189.54,
+          "endSeconds": 205.54,
+          "matches": 30,
+          "medianOffsetMs": -2.9,
+          "iqrMs": 3.2
+        }
+      ],
+      "gridNotes": "The working anchor is the beat near the first verse. The music-video intro has a separate sound-design passage. Vocal caption timecodes indicate phrases and can lead or lag the true attack."
     }
   ]
 }

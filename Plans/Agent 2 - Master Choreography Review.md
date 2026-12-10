@@ -210,3 +210,22 @@ The 958-target, 276-rail Master package passes all 12 cues, the standout peaks, 
 - Package SHA-256 **dfd347fb21d0c620356244ad51e1776110a68298a782e65ac5d4a0c3682194ee**
 - Game import pending.
 - Headset play pending.
+
+## Sweet Dreams
+
+The exact official-video Ogg and matching cover hashes agree with the prepared manifest. The heartbeat is deliberately off the song's main grid. Filtered waveform comparisons align the four switch gestures at 33.827, 81.041, 143.993 and 191.208 s and the matched title passages at 73.471 and 183.637 s. The ending resembles the later part of the switch call at lower amplitude and with less certain correlation. The fall starts at its local attack at 238.562 s.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:24.4–0:25.6** and **0:33.4–0:34.9** | Lift through the video scream near 24.973 s. The first switch instead brings both hands to one side quickly with a high outside catch and a low counterstep. |
+| **1:13.05–1:14.65** and **3:03.2–3:05.2** | Follow the curved high title line out and down to a low joined contact. The full return leads with the other hand and travels farther. |
+| **2:48.2–2:50.0** and **3:57.2–3:59.3** | Hold the bridge arc and hand it across at 169.225 s. After the last full beat at 237.326 s, let the remaining echo fall in toward the hip. |
+
+This was a prepared track with no prior chart. The two prototypes use the same arrival and release times. The chosen upper rail bows outward and lets the already-low support hand stay low until the joined landing. The alternate briefly pulls inward before the release. The heartbeat, scream, all four switches, the title and its returns, the bridge and the last echo ran at 1× with hand trails and locally triggered hit sounds.
+
+The 981-target, 284-rail Master package passes all 16 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 78.8%. No peak waivers. The change scan finds zero repeated four-bar blocks and leaves five candidates at 70.40, 73.55, 136.51, 167.99 and 227.86 s. The title returns and bridge also have specific elapsed-time cues. Verification of the vocal phrasing and sound design by ear is pending.
+
+- Local package **Songs/Beyoncé - Sweet Dreams (Master).synth**
+- Package SHA-256 **2ae124c1e85122e19f199f6443e62fac986d6194cd38d52043970bca561288f3**
+- Game import pending.
+- Headset play pending.
