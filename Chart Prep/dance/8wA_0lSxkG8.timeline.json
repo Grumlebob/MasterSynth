@@ -9,7 +9,7 @@
  "finishSeconds": 183.716304,
  "stretch": 1.33,
  "bounce": 3.0,
- "status": "Opposite chest points for the title, a chest-to-overhead refrain and wider returned arcs.",
+ "status": "Opposite chest points for the title, a chest-to-overhead refrain and wider returned arcs. Keep the chest-crossing title points and the rising refrain. Give the dance beat small low answers so the upper line can stay broad.",
  "sections": [
   {
    "bar": -1,
@@ -357,7 +357,10 @@
    "bar": 30,
    "beat": 2.644126,
    "move": "double_windmill",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.5
+   ]
   },
   {
    "bar": 30,
@@ -409,7 +412,10 @@
   {
    "bar": 39,
    "beat": 1.9375,
-   "move": "yellow_swing"
+   "move": "yellow_swing",
+   "skip": [
+    2.0
+   ]
   },
   {
    "bar": 40,
@@ -551,7 +557,8 @@
    "beat": 4.644126,
    "move": "power_hook",
    "skip": [
-    -0.0
+    -0.0,
+    3.499999
    ]
   },
   {
@@ -2722,6 +2729,142 @@
      "gy": -1.9
     }
    ]
+  },
+  {
+   "bar": 30,
+   "beat": 3.144126,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 30,
+   "beat": 3.000701,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 5.0,
+   "tap": true
+  },
+  {
+   "bar": 39,
+   "beat": 3.735077,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 64,
+   "beat": 4.144125,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 64,
+   "beat": 4.000701,
+   "hand": "left",
+   "gx": 4.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 33,
+   "beat": 1.000702,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 3.000701,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 30,
+   "beat": 1.985076,
+   "hand": "right",
+   "gx": 2.6955,
+   "gy": -3.3152,
+   "tap": true
+  },
+  {
+   "bar": 66,
+   "beat": 3.500701,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 6,
+   "beat": 4.000702,
+   "hand": "right",
+   "gx": -0.7071,
+   "gy": -0.4026,
+   "tap": true
+  },
+  {
+   "bar": 77,
+   "beat": 1.985076,
+   "hand": "left",
+   "gx": -1.256,
+   "gy": -2.9264,
+   "tap": true
+  },
+  {
+   "bar": 88,
+   "beat": 1.485076,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 3.000702,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 4.985077,
+   "hand": "right",
+   "gx": -2.6248,
+   "gy": 1.2198,
+   "tap": true
+  },
+  {
+   "bar": 66,
+   "beat": 3.000702,
+   "hand": "right",
+   "gx": 0.6148,
+   "gy": 2.5729,
+   "tap": true
+  },
+  {
+   "bar": 80,
+   "beat": 1.485077,
+   "hand": "right",
+   "gx": -3.2642,
+   "gy": 4.1483,
+   "tap": true
+  },
+  {
+   "bar": 40,
+   "beat": 1.485076,
+   "hand": "left",
+   "gx": -4.7085,
+   "gy": 2.8328,
+   "tap": true
   }
  ]
 }
