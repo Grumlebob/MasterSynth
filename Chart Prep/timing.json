@@ -1599,6 +1599,49 @@
         }
       ],
       "gridNotes": "170 BPM across instrumental and drop sections. The quieter vocal passages have few comparable transients. The lyric video’s captions provide approximate vocal entrances."
+    },
+    {
+      "videoId": "0HsybYhItKI",
+      "source": "https://www.youtube.com/watch?v=0HsybYhItKI",
+      "artist": "Вирус",
+      "title": "Просто рядом иди",
+      "audio": "audio/0HsybYhItKI.ogg",
+      "audioName": "Virus - Prosto Ryadom Idi.ogg",
+      "cover": "covers/0HsybYhItKI.png",
+      "output": "Songs/Вирус - Просто рядом иди (Master).synth",
+      "durationSeconds": 210.047732,
+      "sourceDurationSeconds": 210.047732,
+      "sourceStartCutSeconds": 0,
+      "sha256": "22f92ef14c597c69b83db7cce38ced3a2726b2b2de65061c2947836c5c60dc0a",
+      "coverSha256": "0746aa2e75227f47cc98343f928f90b6c166792369227d7b2b30e7bce6946abd",
+      "bpm": 140.09,
+      "beatAnchorSeconds": 14.274,
+      "explicit": null,
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 43.49,
+          "endSeconds": 59.49,
+          "matches": 37,
+          "medianOffsetMs": 0.5,
+          "iqrMs": 3.9
+        },
+        {
+          "startSeconds": 105.5,
+          "endSeconds": 121.5,
+          "matches": 38,
+          "medianOffsetMs": -0.1,
+          "iqrMs": 4.4
+        },
+        {
+          "startSeconds": 167.51,
+          "endSeconds": 183.51,
+          "matches": 26,
+          "medianOffsetMs": 2.0,
+          "iqrMs": 5.7
+        }
+      ],
+      "gridNotes": "The bass and clap support a 140.09 BPM grid in the main dance sections. Audition the very quiet and less regular lead-in before choosing the chart entrance."
     }
   ]
 }

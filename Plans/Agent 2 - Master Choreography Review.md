@@ -191,3 +191,22 @@ The 1,432-target, 416-rail Master package passes all 14 cues, the standout peaks
 - Package SHA-256 **80a6258b2a2c794dfc4d85ea952413d93388ccc8770d734f70926d73ff66756d**
 - Game import pending.
 - Headset play pending.
+
+## Просто рядом иди
+
+The exact Ogg and matching cover hashes agree with the prepared manifest. The bass grid starts at 14.274 s. The first distinct midrange onset in the title window peaks at 14.627 s. The shape returns over the pickup around 82.118 s, with the opposite upper contact at 83.212 s. Short filtered title excerpts support a later upper reply around 83.21–83.27 s. The first and late synth excerpts align at 40.960 and 177.984 s. Voice identity and syllable placement are pending an ear check.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:13.9–0:16.0** and **1:21.9–1:24.6** | Catch the bass first and take a compact low step while the other hand points upward and out. Switch which hand gets the high rail on the return. |
+| **2:04.2–2:06.3** and **2:16.7–2:19.3** | Pull both hands inward through the thin pocket. Use the quieter lead for shallow arcs, then take a wide joined landing at 138.051 s and lift through the outside rail. |
+| **0:40.7–0:42.6** and **2:57.7–3:00.0** | Curl outward from a low head on the matched synth. Reverse the lead and widen the path late, with a deeper joined payoff at 179.168 s. |
+
+This was a prepared track with no prior chart. The title prototypes share the contact times. The chosen upper rail rises away from the floor hand and sweeps back as that hand approaches the centre. The alternate curls inward immediately. The opening, title, synth answer, break, full return and 206.580 s final bass strike ran at 1× with hand trails and locally triggered hit sounds. The exported chart retains the Cyrillic artist and title and uses matching romanized audio and artwork basenames to satisfy the packer's archive filename rule.
+
+The 958-target, 276-rail Master package passes all 12 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 82.1%. No peak waivers. The change scan finds zero repeated four-bar blocks and leaves four candidate boundaries at 69.59, 125.63, 137.62 and 178.74 s. The dry-run alterations would lose the 51.962 s standout.
+
+- Local package **Songs/Вирус - Просто рядом иди (Master).synth**
+- Package SHA-256 **dfd347fb21d0c620356244ad51e1776110a68298a782e65ac5d4a0c3682194ee**
+- Game import pending.
+- Headset play pending.
