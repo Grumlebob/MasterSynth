@@ -425,7 +425,8 @@
    "beat": 1,
    "move": "suspended_wave",
    "skip": [
-    1e-06
+    1e-06,
+    1.000001
    ]
   },
   {
@@ -575,8 +576,15 @@
   {
    "bar": 44,
    "beat": 1,
+   "move": "double_windmill"
+  },
+  {
+   "bar": 44,
+   "beat": 3,
    "move": "double_windmill",
-   "repeat": 2
+   "skip": [
+    0.999999
+   ]
   },
   {
    "bar": 45,
@@ -1781,7 +1789,7 @@
   },
   {
    "bar": 24,
-   "beat": 2.500001,
+   "beat": 2.29743,
    "hand": "right",
    "gx": 3.0,
    "gy": -3.0,
@@ -1857,7 +1865,7 @@
   },
   {
    "bar": 24,
-   "beat": 2.500001,
+   "beat": 2.29743,
    "hand": "left",
    "gx": 1.0,
    "gy": 0.0,
@@ -2906,6 +2914,108 @@
    "hand": "both",
    "gx": -2.9,
    "gy": 2.8
+  },
+  {
+   "bar": 22,
+   "beat": 2.26618,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 22,
+     "beat": 2.329235,
+     "gx": 0.072,
+     "gy": -2.941
+    },
+    {
+     "bar": 22,
+     "beat": 2.454235,
+     "gx": 0.17,
+     "gy": -2.507
+    },
+    {
+     "bar": 22,
+     "beat": 2.579234,
+     "gx": 0.171,
+     "gy": -1.683
+    },
+    {
+     "bar": 22,
+     "beat": 2.704234,
+     "gx": 0.245,
+     "gy": -0.92
+    },
+    {
+     "bar": 22,
+     "beat": 2.766735,
+     "gx": 0.364,
+     "gy": -0.713
+    },
+    {
+     "bar": 22,
+     "beat": 2.891735,
+     "gx": 0.838,
+     "gy": -0.845
+    },
+    {
+     "bar": 22,
+     "beat": 3.016734,
+     "gx": 1.522,
+     "gy": -1.509
+    },
+    {
+     "bar": 22,
+     "beat": 3.141734,
+     "gx": 2.22,
+     "gy": -2.149
+    },
+    {
+     "bar": 22,
+     "beat": 3.266734,
+     "gx": 2.743,
+     "gy": -2.238
+    },
+    {
+     "bar": 22,
+     "beat": 3.329235,
+     "gx": 2.899,
+     "gy": -2.018
+    },
+    {
+     "bar": 22,
+     "beat": 3.454234,
+     "gx": 3.077,
+     "gy": -1.281
+    },
+    {
+     "bar": 22,
+     "beat": 3.579234,
+     "gx": 3.222,
+     "gy": -0.587
+    },
+    {
+     "bar": 22,
+     "beat": 3.704234,
+     "gx": 3.699,
+     "gy": -0.885
+    },
+    {
+     "bar": 22,
+     "beat": 3.751109,
+     "gx": 4.0,
+     "gy": -1.33
+    }
+   ]
+  },
+  {
+   "bar": 44,
+   "beat": 3.999999,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": 0.0,
+   "tap": true
   }
  ],
  "walls": [
@@ -2989,7 +3099,7 @@
    "beat": 1.0
   }
  ],
- "status": "Master revision with wide footwork, paired rail sweeps, double crosses and duck steps.",
+ "status": "Master revision with wide footwork, paired rail sweeps, double crosses and duck steps. Let the changing beat pull sideways between the established wide figures. Keep the overhead call and the established clean stacked flips. Keep the beat in the lead hand and give the other arm one count to recover through the stop.",
  "musicalCues": [
   {
    "name": "High chant: hands up",
