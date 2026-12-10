@@ -1765,6 +1765,83 @@
       "gridStatus": "waveform-checked for choreography",
       "beatsPerBar": 4,
       "audioName": "Outside.ogg"
+    },
+    {
+      "videoId": "9nvytHNsz5M",
+      "source": "https://www.youtube.com/watch?v=9nvytHNsz5M",
+      "artist": "Sarcastic Sounds",
+      "title": "I Don't Sleep",
+      "audio": "audio/9nvytHNsz5M.ogg",
+      "output": "Songs/Sarcastic Sounds - I Don't Sleep (Master).synth",
+      "durationSeconds": 115.530907,
+      "sourceDurationSeconds": 115.530907,
+      "sourceStartCutSeconds": 0,
+      "sha256": "4cc1f060cc27bf0c3759340591b8d91c446813c369a0551cbf12b2cde42ec6d8",
+      "explicit": null,
+      "phaseCheckBand": "snare",
+      "gridChecks": [
+        {
+          "startSeconds": 12.24,
+          "endSeconds": 28.24,
+          "matches": 10,
+          "medianOffsetMs": 5.4,
+          "iqrMs": 19.1
+        },
+        {
+          "startSeconds": 45.0,
+          "endSeconds": 61.0,
+          "matches": 11,
+          "medianOffsetMs": 2.5,
+          "iqrMs": 2.1
+        },
+        {
+          "startSeconds": 77.76,
+          "endSeconds": 93.76,
+          "matches": 11,
+          "medianOffsetMs": 4.8,
+          "iqrMs": 2.1
+        }
+      ],
+      "gridNotes": "The snare repeats at a 161.005 subdivision pulse. The bass and snare alternate in the 80.5025 BPM authoring count, with the snare on beats 2 and 4. The late post-gap audio should be auditioned before deciding the mapped finish.",
+      "landmarks": [
+        {
+          "seconds": 7.387,
+          "cue": "Main bass entrance"
+        },
+        {
+          "seconds": 22.5,
+          "cue": "Layer change"
+        },
+        {
+          "seconds": 40.6,
+          "cue": "Percussion thins"
+        },
+        {
+          "seconds": 54.9,
+          "cue": "Middle layer change"
+        },
+        {
+          "seconds": 88.3,
+          "cue": "Vocal-range texture eases"
+        },
+        {
+          "seconds": 95,
+          "cue": "Upper layers fade"
+        },
+        {
+          "seconds": 99.5,
+          "cue": "Main groove fades"
+        },
+        {
+          "seconds": 105.2,
+          "cue": "Audio resumes after gap"
+        }
+      ],
+      "bpm": 80.5025,
+      "beatAnchorSeconds": 7.387,
+      "gridStatus": "waveform-checked for choreography",
+      "beatsPerBar": 4,
+      "audioName": "I Dont Sleep.ogg"
     }
   ]
 }

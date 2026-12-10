@@ -87,3 +87,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared lyric windows and measured onsets. Listening confirmation remains pending. The section change tool still flags the 46.14 s fill, where a peak accent passed the placement check.
 - Game import remains pending. Headset play remains pending. Check 0:07.413–0:08.571, 0:36.826–0:41.486 and 1:14.984–1:18.
 - Package is `Songs/Koda - Outside (Master).synth`. SHA-256 is `dc8d5a1b31046fefd8bcacde8ccb3c4840ccf70cb9c01c4479d46a0df0f5524b`.
+
+## I Don’t Sleep
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline counts at 80.5025 BPM from 7.387 s, with faster drum replies inside that count. Prepared phase checks measure median offsets of 2.5–5.4 ms.
+- The approach begins at 5.946 s. A wide low join hits the 7.387 s bass entrance, followed by a high right snare reply at 8.137 s. Opening travel is 1.45 units/s across eight side changes.
+- The title uses a low call and a high answer. The passes start at 18.787, 30.491, 54.571 and 78.422 s. The lead flips on the second and fourth passes. The middle pass stays low longer before the 55.833 s answer. Split high answers and joined answers both played at 1×. The split preserves a separate high lead and grounded bass hand.
+- The main fade closes with a low contact at 99.808 s and a brief rail. The Ogg window from 102.05 to 105.15 s measures roughly −41.4 dBFS RMS, followed by a separate rise to roughly −9 dBFS near 105.35 s. Peak waivers at 107.371 and 112.449 s keep the end-card sounds out of play.
+- The published Master has 326 targets and 88 rails. It clears all 12 cues, the applicable standout peaks and 85.2% strong-hit coverage. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared lyric windows and measured onsets. Listening confirmation remains pending. The section change tool flags three candidates for follow-up, including the stop near 65.55 s and the change before the final fade at 93.20 s.
+- Game import remains pending. Headset play remains pending. Check 0:05.946–0:08.137, both early title passes at 0:18.787 and 0:30.491, and the wind-down at 1:38.317–1:40.49.
+- Package is `Songs/Sarcastic Sounds - I Don't Sleep (Master).synth`. SHA-256 is `f39f493c8cafeefe249281d7d7d75d448e8fb98fd62d884aaa58f886329dec94`.
