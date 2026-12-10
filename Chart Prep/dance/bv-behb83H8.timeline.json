@@ -9,7 +9,7 @@
  "bounce": 1.72,
  "useMoveWalls": false,
  "useCrouchWalls": false,
- "status": "A held vocal rise gives way to four clipped catches. The two main drops share a low step and trade the moving rail.",
+ "status": "A held vocal rise gives way to four clipped catches. The two main drops share a low step and trade the moving rail. Release the free hand at the cut before the drop.",
  "sections": [
   {
    "bar": 0,
@@ -2324,13 +2324,6 @@
    "hand": "right",
    "gx": 0.45,
    "gy": -2.65
-  },
-  {
-   "bar": 62,
-   "beat": 4.9995,
-   "hand": "left",
-   "gx": 0.6,
-   "gy": 1.0
   },
   {
    "bar": 63,
