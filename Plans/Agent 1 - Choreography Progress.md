@@ -98,3 +98,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared lyric windows and measured onsets. Listening confirmation remains pending. The section change tool flags three candidates for follow-up, including the stop near 65.55 s and the change before the final fade at 93.20 s.
 - Game import remains pending. Headset play remains pending. Check 0:05.946–0:08.137, both early title passes at 0:18.787 and 0:30.491, and the wind-down at 1:38.317–1:40.49.
 - Package is `Songs/Sarcastic Sounds - I Don't Sleep (Master).synth`. SHA-256 is `f39f493c8cafeefe249281d7d7d75d448e8fb98fd62d884aaa58f886329dec94`.
+
+## Grease
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline encodes the changing pulse on a 110 BPM editor grid at 0.3888 s. The measured median pulse rises from about 109.4 BPM in the opening to 111.4 BPM late.
+- The first kick at 0.349 s plants low to the left. A grounded step and a free upper hand answer the snare. The bright 8.057 s attack draws the right hand overhead. The first eight seconds travel 1.75 units/s across 11 side changes.
+- The title point and backing reply land at 53.104 and 53.643 s, then reverse at 90.210 and 90.754 s. A compact held point and a single-contact point both played at 1×. The held point keeps the lead arm visible as the other hand prepares the reply.
+- The later sweep opens at 136.121 s. The largest title step lands at 167.973 s and answers on the other side at 168.497 s. Shorter gestures taper toward the last low contact at 190.233 s.
+- The published Master has 663 targets and 266 rails. It clears ten musical cues, the selected standout peaks and 79.6% strong-hit coverage. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. The prepared timing guide, Ogg transients and lyric windows supply cue identities. Listening confirmation remains pending. The section change tool flags four candidates, including the 1:14.49 stop and the texture change after the late title near 2:50.57.
+- Game import remains pending. Headset play remains pending. Check 0:00–0:08.057, 0:53.104–0:53.643 and 2:47.973–2:48.497.
+- Package is `Songs/Frankie Valli - Grease (Master).synth`. SHA-256 is `80442d27df116080689e66d3b66677e20ebda420151de81432105239088503ff`.

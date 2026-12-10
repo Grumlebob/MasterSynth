@@ -1842,6 +1842,64 @@
       "gridStatus": "waveform-checked for choreography",
       "beatsPerBar": 4,
       "audioName": "I Dont Sleep.ogg"
+    },
+    {
+      "videoId": "8gqiyqu1GVE",
+      "source": "https://www.youtube.com/watch?v=8gqiyqu1GVE",
+      "artist": "Frankie Valli",
+      "title": "Grease",
+      "audio": "audio/8gqiyqu1GVE.ogg",
+      "output": "Songs/Frankie Valli - Grease (Master).synth",
+      "durationSeconds": 200.039932,
+      "sourceDurationSeconds": 200.039932,
+      "sourceStartCutSeconds": 0,
+      "sha256": "c9ddbacf4afb8e06ee6730737039a1a5f68dbb418ba9d31966e33a594fc8da0a",
+      "explicit": null,
+      "phaseCheckBand": "bass",
+      "gridNotes": "The beat map follows the recording’s tempo changes. The first bar follows the opening kick, and the kick and snare alternate in the established groove. Use the exact times when revisiting a move at a different tempo.",
+      "landmarks": [
+        {
+          "seconds": 0.309,
+          "cue": "Opening audio"
+        },
+        {
+          "seconds": 6,
+          "cue": "Intro texture thins"
+        },
+        {
+          "seconds": 12.2,
+          "cue": "Fuller section"
+        },
+        {
+          "seconds": 74,
+          "cue": "Mid-song pullback"
+        },
+        {
+          "seconds": 119.9,
+          "cue": "Quieter break"
+        },
+        {
+          "seconds": 128.8,
+          "cue": "Fuller rhythm returns"
+        },
+        {
+          "seconds": 160.5,
+          "cue": "Another break"
+        },
+        {
+          "seconds": 168.2,
+          "cue": "Late return"
+        },
+        {
+          "seconds": 188.8,
+          "cue": "Fade begins"
+        }
+      ],
+      "bpm": 110,
+      "beatAnchorSeconds": 0.3888,
+      "gridStatus": "waveform-checked for choreography",
+      "beatsPerBar": 4,
+      "audioName": "Grease.ogg"
     }
   ]
 }
