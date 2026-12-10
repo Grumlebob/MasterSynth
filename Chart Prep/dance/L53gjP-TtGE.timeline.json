@@ -4,16 +4,16 @@
  "anchor": 0.181,
  "feel": "straight",
  "movementProfile": "phrase-led",
- "finishSeconds": 90.8,
+ "finishSeconds": 88,
  "stretch": 1.2,
  "widen": 0.9,
  "bounce": 2.75,
- "status": "2026-12-10 full-chart rewrite: varied rap and sample phrases, cross-punches, full rotations, a mirrored title hook, and a marked sample stop. Added kick and snare contacts across the mapped section and beat-shaped rails.",
+ "status": "Agent 1 rework. The pickup shifts from side to centre with separated arms, then drops low into the first chant accent. The angular samples trade short slashes and make space before the restart. The returning title step trades the upper hand.",
  "sections": [
   {
    "bar": 0,
    "beat": 1,
-   "name": "Rapped opening: cross-punch, slam, and windmill"
+   "name": "Chant: side scoop, alternating stacks and low join"
   },
   {
    "bar": 2,
@@ -41,9 +41,9 @@
    "name": "First POWER hook: title motif and hand trade"
   },
   {
-   "bar": 11,
-   "beat": 1,
-   "name": "Sample phrase over the thinner bass break"
+   "bar": 10,
+   "beat": 4.9978,
+   "name": "Angular sample: left slash and held stop"
   },
   {
    "bar": 12,
@@ -86,9 +86,9 @@
    "name": "Low slam, cross-punch, and rail rebound"
   },
   {
-   "bar": 27,
-   "beat": 1,
-   "name": "Sample return: stop-time rail, then final call"
+   "bar": 26,
+   "beat": 4.9899333,
+   "name": "Angular sample return: right slash and held stop"
   },
   {
    "bar": 28,
@@ -97,18 +97,6 @@
   }
  ],
  "moves": [
-  {
-   "bar": 0,
-   "beat": 1,
-   "move": "cross_punch",
-   "bounce": 2.75
-  },
-  {
-   "bar": 0,
-   "beat": 3,
-   "move": "floor_slam",
-   "bounce": 2.75
-  },
   {
    "bar": 1,
    "beat": 1,
@@ -211,12 +199,6 @@
    "bounce": 2.75
   },
   {
-   "bar": 11,
-   "beat": 1,
-   "move": "sample_snap",
-   "mirror": true
-  },
-  {
    "bar": 12,
    "beat": 1,
    "move": "sky_burst",
@@ -234,7 +216,10 @@
    "beat": 1,
    "move": "finger_guns",
    "mirror": true,
-   "bounce": 2.75
+   "bounce": 2.75,
+   "stretch": 1.35,
+   "widen": 0.9,
+   "lift": 0.5
   },
   {
    "bar": 13,
@@ -354,18 +339,6 @@
    "move": "rail_rebound"
   },
   {
-   "bar": 27,
-   "beat": 1,
-   "move": "sample_snap",
-   "skip": [
-    0,
-    0.5,
-    0.75,
-    1,
-    1.5
-   ]
-  },
-  {
    "bar": 28,
    "beat": 1,
    "move": "side_land",
@@ -374,6 +347,146 @@
  ],
  "accents": [
   {
+   "bar": 0,
+   "beat": 1.0,
+   "hand": "left",
+   "gx": -5.7,
+   "gy": -1,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 1.1142167,
+     "gx": -4.4,
+     "gy": -1.6
+    },
+    {
+     "bar": 0,
+     "beat": 1.2297167,
+     "gx": -3.1,
+     "gy": -0.8
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 1.0,
+   "hand": "right",
+   "gx": -3.4,
+   "gy": 1,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 1.1142167,
+     "gx": -2.7,
+     "gy": 2.8
+    },
+    {
+     "bar": 0,
+     "beat": 1.2297167,
+     "gx": -1.65,
+     "gy": 3.5
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 1.5171833,
+   "hand": "left",
+   "gx": 0,
+   "gy": -3
+  },
+  {
+   "bar": 0,
+   "beat": 1.5171833,
+   "hand": "right",
+   "gx": 0,
+   "gy": 3.5
+  },
+  {
+   "bar": 0,
+   "beat": 2.0035667,
+   "hand": "left",
+   "gx": 3.8,
+   "gy": 0.2
+  },
+  {
+   "bar": 0,
+   "beat": 2.0035667,
+   "hand": "right",
+   "gx": 5.55,
+   "gy": 0.4
+  },
+  {
+   "bar": 0,
+   "beat": 2.5027833,
+   "hand": "left",
+   "gx": 0,
+   "gy": 4.0
+  },
+  {
+   "bar": 0,
+   "beat": 2.5027833,
+   "hand": "right",
+   "gx": 0,
+   "gy": -2.7
+  },
+  {
+   "bar": 0,
+   "beat": 3.0148333,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4
+  },
+  {
+   "bar": 0,
+   "beat": 3.5127667,
+   "hand": "left",
+   "gx": 3.3,
+   "gy": -2.95
+  },
+  {
+   "bar": 0,
+   "beat": 4.003,
+   "hand": "left",
+   "gx": 3.75,
+   "gy": 1.0,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 4.2712167,
+     "gx": 2.0,
+     "gy": 3.8
+    },
+    {
+     "bar": 0,
+     "beat": 4.5022167,
+     "gx": -0.5,
+     "gy": 2.3
+    }
+   ]
+  },
+  {
+   "bar": 0,
+   "beat": 4.003,
+   "hand": "right",
+   "gx": 5.75,
+   "gy": 1.0,
+   "rail": [
+    {
+     "bar": 0,
+     "beat": 4.2712167,
+     "gx": 4.1,
+     "gy": -0.6
+    },
+    {
+     "bar": 0,
+     "beat": 4.5022167,
+     "gx": 2,
+     "gy": -1.8
+    }
+   ]
+  },
+  {
    "bar": 3,
    "beat": 3.828125,
    "hand": "both",
@@ -381,45 +494,20 @@
    "gy": -4
   },
   {
-   "bar": 14,
-   "beat": 2.463817,
+   "bar": 8,
+   "beat": 2.002092,
    "hand": "left",
-   "gx": -4,
-   "gy": 1
+   "gx": -2.206,
+   "gy": -3.405,
+   "tap": true
   },
   {
-   "bar": 18,
-   "beat": 2.603017,
-   "hand": "right",
-   "gx": 4,
-   "gy": 1
-  },
-  {
-   "bar": 27,
-   "beat": 1,
-   "hand": "right",
-   "gx": -3,
-   "gy": 0,
-   "rail": [
-    {
-     "bar": 27,
-     "beat": 1.5,
-     "gx": -2,
-     "gy": -2
-    },
-    {
-     "bar": 27,
-     "beat": 2.5,
-     "gx": 1,
-     "gy": 1
-    },
-    {
-     "bar": 27,
-     "beat": 3,
-     "gx": 3,
-     "gy": -2
-    }
-   ]
+   "bar": 8,
+   "beat": 3.517717,
+   "hand": "left",
+   "gx": 1.071,
+   "gy": 2.929,
+   "tap": true
   },
   {
    "bar": 8,
@@ -479,10 +567,76 @@
   },
   {
    "bar": 10,
+   "beat": 4.267717,
+   "hand": "left",
+   "gx": -1.24465,
+   "gy": -2.929,
+   "tap": true
+  },
+  {
+   "bar": 10,
    "beat": 4.502092,
    "hand": "left",
-   "gx": 1.506,
+   "gx": -2.3343000000000003,
    "gy": -1.992,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 4.830217,
+   "hand": "left",
+   "gx": -3.06745,
+   "gy": -0.679,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 4.9978,
+   "hand": "left",
+   "gx": -4.3,
+   "gy": -1,
+   "rail": [
+    {
+     "bar": 11,
+     "beat": 1.1838833,
+     "gx": -4.3,
+     "gy": 2.9
+    },
+    {
+     "bar": 11,
+     "beat": 1.4148833,
+     "gx": -1.0,
+     "gy": 2.2
+    }
+   ]
+  },
+  {
+   "bar": 11,
+   "beat": 3.1319833,
+   "hand": "right",
+   "gx": 1.1,
+   "gy": 2.2
+  },
+  {
+   "bar": 11,
+   "beat": 3.5221167,
+   "hand": "left",
+   "gx": -2.5,
+   "gy": 0.4
+  },
+  {
+   "bar": 11,
+   "beat": 3.9635833,
+   "hand": "left",
+   "gx": -3.1,
+   "gy": 3.3
+  },
+  {
+   "bar": 12,
+   "beat": 2.267717,
+   "hand": "left",
+   "gx": -3.25,
+   "gy": -1.638,
    "tap": true
   },
   {
@@ -519,122 +673,17 @@
   },
   {
    "bar": 14,
+   "beat": 2.463817,
+   "hand": "left",
+   "gx": -4,
+   "gy": 1
+  },
+  {
+   "bar": 14,
    "beat": 3.267717,
    "hand": "right",
    "gx": 0.339,
    "gy": 0.268,
-   "tap": true
-  },
-  {
-   "bar": 15,
-   "beat": 4.752092,
-   "hand": "right",
-   "gx": 3.256,
-   "gy": 0.479,
-   "tap": true
-  },
-  {
-   "bar": 16,
-   "beat": 2.517717,
-   "hand": "right",
-   "gx": 0.543,
-   "gy": -2.071,
-   "tap": true
-  },
-  {
-   "bar": 16,
-   "beat": 3.267717,
-   "hand": "right",
-   "gx": -0.465,
-   "gy": -2.661,
-   "tap": true
-  },
-  {
-   "bar": 18,
-   "beat": 3.314592,
-   "hand": "right",
-   "gx": 2.112,
-   "gy": -1.315,
-   "tap": true
-  },
-  {
-   "bar": 18,
-   "beat": 4.830217,
-   "hand": "right",
-   "gx": 0.963,
-   "gy": 0.037,
-   "tap": true
-  },
-  {
-   "bar": 20,
-   "beat": 4.002092,
-   "hand": "right",
-   "gx": -2.672,
-   "gy": 0.656,
-   "tap": true
-  },
-  {
-   "bar": 21,
-   "beat": 2.267717,
-   "hand": "right",
-   "gx": 3.563,
-   "gy": 0.394,
-   "tap": true
-  },
-  {
-   "bar": 21,
-   "beat": 2.517717,
-   "hand": "left",
-   "gx": 0.447,
-   "gy": -0.142,
-   "tap": true
-  },
-  {
-   "bar": 21,
-   "beat": 4.502092,
-   "hand": "right",
-   "gx": -2.502,
-   "gy": 2.494,
-   "tap": true
-  },
-  {
-   "bar": 8,
-   "beat": 2.002092,
-   "hand": "left",
-   "gx": -2.206,
-   "gy": -3.405,
-   "tap": true
-  },
-  {
-   "bar": 8,
-   "beat": 3.517717,
-   "hand": "left",
-   "gx": 1.071,
-   "gy": 2.929,
-   "tap": true
-  },
-  {
-   "bar": 10,
-   "beat": 4.267717,
-   "hand": "left",
-   "gx": 0.803,
-   "gy": -2.929,
-   "tap": true
-  },
-  {
-   "bar": 10,
-   "beat": 4.830217,
-   "hand": "left",
-   "gx": 1.979,
-   "gy": -0.679,
-   "tap": true
-  },
-  {
-   "bar": 12,
-   "beat": 2.267717,
-   "hand": "left",
-   "gx": -3.25,
-   "gy": -1.638,
    "tap": true
   },
   {
@@ -659,6 +708,30 @@
    "hand": "right",
    "gx": 0.58,
    "gy": -1.512,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.752092,
+   "hand": "right",
+   "gx": 3.256,
+   "gy": 0.479,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 2.517717,
+   "hand": "right",
+   "gx": 0.543,
+   "gy": -2.071,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 3.267717,
+   "hand": "right",
+   "gx": -0.465,
+   "gy": -2.661,
    "tap": true
   },
   {
@@ -719,10 +792,33 @@
   },
   {
    "bar": 18,
+   "beat": 2.603017,
+   "hand": "right",
+   "gx": 4,
+   "gy": 1
+  },
+  {
+   "bar": 18,
+   "beat": 3.314592,
+   "hand": "right",
+   "gx": 2.112,
+   "gy": -1.315,
+   "tap": true
+  },
+  {
+   "bar": 18,
    "beat": 4.267717,
    "hand": "left",
    "gx": -3.441,
    "gy": 2.827,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 4.830217,
+   "hand": "right",
+   "gx": 0.963,
+   "gy": 0.037,
    "tap": true
   },
   {
@@ -734,11 +830,43 @@
    "tap": true
   },
   {
+   "bar": 20,
+   "beat": 4.002092,
+   "hand": "right",
+   "gx": -2.672,
+   "gy": 0.656,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 2.267717,
+   "hand": "right",
+   "gx": 3.563,
+   "gy": 0.394,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 2.517717,
+   "hand": "left",
+   "gx": 0.447,
+   "gy": -0.142,
+   "tap": true
+  },
+  {
    "bar": 21,
    "beat": 4.267717,
    "hand": "left",
    "gx": -4.5,
    "gy": 0.685,
+   "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 4.502092,
+   "hand": "right",
+   "gx": -2.502,
+   "gy": 2.494,
    "tap": true
   },
   {
@@ -884,6 +1012,48 @@
    "gx": 0.869,
    "gy": 1.381,
    "tap": true
+  },
+  {
+   "bar": 26,
+   "beat": 4.9899333,
+   "hand": "right",
+   "gx": 3.8,
+   "gy": 0,
+   "rail": [
+    {
+     "bar": 27,
+     "beat": 1.1837167,
+     "gx": 3.7,
+     "gy": 3.35
+    },
+    {
+     "bar": 27,
+     "beat": 1.4147167,
+     "gx": 0.35,
+     "gy": 2.4
+    }
+   ]
+  },
+  {
+   "bar": 27,
+   "beat": 3.5309333,
+   "hand": "left",
+   "gx": -2.75,
+   "gy": -1.1
+  },
+  {
+   "bar": 27,
+   "beat": 3.9659833,
+   "hand": "right",
+   "gx": 2.9,
+   "gy": 1.7
+  },
+  {
+   "bar": 27,
+   "beat": 4.6705333,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -1.5
   }
  ],
  "musicalCues": [
@@ -922,6 +1092,13 @@
    "kind": "hit"
   },
   {
+   "name": "Beat returns after the sample stop",
+   "time": 37.575,
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
    "name": "First vocal exclamation",
    "time": 44.958,
    "hand": "left",
@@ -957,6 +1134,12 @@
   {
    "name": "Repeated angular sample",
    "time": 84.329,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Final side landing before the decay",
+   "time": 87.446,
    "hand": "right",
    "kind": "hit"
   }
