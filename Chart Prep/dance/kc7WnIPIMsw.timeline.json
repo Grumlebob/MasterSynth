@@ -1,738 +1,2289 @@
 {
-  "videoId": "kc7WnIPIMsw",
-  "artist": "Charli XCX",
-  "title": "Move Me (Gravagerz Remix)",
-  "audioSha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
-  "bpm": 145.0,
-  "anchor": 1.89,
-  "feel": "straight",
-  "movementProfile": "balanced",
-  "finishSeconds": 123.1,
-  "sections": [
+ "videoId": "kc7WnIPIMsw",
+ "bpm": 145.0,
+ "anchor": 1.89,
+ "feel": "straight",
+ "movementProfile": "phrase-led",
+ "finishSeconds": 122.6,
+ "stretch": 1,
+ "bounce": 2.8,
+ "artist": "Charli XCX",
+ "title": "Move Me (Gravagerz Remix)",
+ "audioSha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
+ "sections": [
+  {
+   "bar": -2,
+   "beat": 4.9999333,
+   "name": "Opening vocal pickup"
+  },
+  {
+   "bar": 0,
+   "beat": 1.0,
+   "name": "First kick: side-to-side turn"
+  },
+  {
+   "bar": 2,
+   "beat": 4.27375,
+   "name": "Title call: short left-hand rise"
+  },
+  {
+   "bar": 6,
+   "beat": 4.030417,
+   "name": "Title return: right-hand rise"
+  },
+  {
+   "bar": 14,
+   "beat": 1.5089167,
+   "name": "Bass thins: fold low"
+  },
+  {
+   "bar": 16,
+   "beat": 1.0,
+   "name": "Wide peak after the break"
+  },
+  {
+   "bar": 31,
+   "beat": 1.0,
+   "name": "Break: carry the vocal curl"
+  },
+  {
+   "bar": 33,
+   "beat": 3.0,
+   "name": "Bass returns: pendulum opens"
+  },
+  {
+   "bar": 35,
+   "beat": 3.5,
+   "name": "Main bass phrase"
+  },
+  {
+   "bar": 40,
+   "beat": 1.0,
+   "name": "Late peak chain"
+  },
+  {
+   "bar": 48,
+   "beat": 1.0,
+   "name": "Top percussion thins"
+  },
+  {
+   "bar": 57,
+   "beat": 3.0,
+   "name": "Later bass lift"
+  },
+  {
+   "bar": 59,
+   "beat": 3.5,
+   "name": "Main bass phrase, opposite hand high"
+  },
+  {
+   "bar": 64,
+   "beat": 1.0,
+   "name": "Strongest late peak"
+  },
+  {
+   "bar": 69,
+   "beat": 2.0,
+   "name": "Last wide burst"
+  },
+  {
+   "bar": 72,
+   "beat": 1.5596667,
+   "name": "Outro release"
+  }
+ ],
+ "moves": [
+  {
+   "bar": 1,
+   "beat": 3.0,
+   "move": "disco_point"
+  },
+  {
+   "bar": 4,
+   "beat": 3.0,
+   "move": "yellow_swing",
+   "why": "Carry the title energy into a wide high-low pendulum."
+  },
+  {
+   "bar": 5,
+   "beat": 3.0,
+   "move": "butterfly",
+   "repeat": 2
+  },
+  {
+   "bar": 8,
+   "beat": 2.278583,
+   "move": "seesaw_flap",
+   "repeat": 2
+  },
+  {
+   "bar": 9,
+   "beat": 2.2785833,
+   "move": "heel_turn"
+  },
+  {
+   "bar": 10,
+   "beat": 2.2785833,
+   "move": "spring_step"
+  },
+  {
+   "bar": 11,
+   "beat": 2.2785833,
+   "move": "double_windmill",
+   "lift": 0.7
+  },
+  {
+   "bar": 12,
+   "beat": 1.0,
+   "move": "yellow_swing",
+   "why": "A low-high pendulum answers the fuller phrase."
+  },
+  {
+   "bar": 13,
+   "beat": 1.0,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 14,
+   "beat": 1.5089167,
+   "move": "floor_slam",
+   "why": "Fold low on the snare as the bass thins."
+  },
+  {
+   "bar": 14,
+   "beat": 3.5089167,
+   "move": "slow_wave"
+  },
+  {
+   "bar": 15,
+   "beat": 3.5089167,
+   "move": "lift_gather"
+  },
+  {
+   "bar": 16,
+   "beat": 1.0,
+   "move": "sky_burst",
+   "why": "Open the thinner passage with an overhead burst."
+  },
+  {
+   "bar": 16,
+   "beat": 3.0,
+   "move": "arm_circles"
+  },
+  {
+   "bar": 17,
+   "beat": 3.0,
+   "move": "butterfly",
+   "repeat": 2
+  },
+  {
+   "bar": 18,
+   "beat": 3.0,
+   "move": "bass_pocket",
+   "shift": 1
+  },
+  {
+   "bar": 19,
+   "beat": 3.0,
+   "move": "upper_hook_return"
+  },
+  {
+   "bar": 20,
+   "beat": 3.0,
+   "move": "seesaw_flap",
+   "repeat": 2
+  },
+  {
+   "bar": 21,
+   "beat": 3.0,
+   "move": "sweep_exchange"
+  },
+  {
+   "bar": 22,
+   "beat": 3.0,
+   "move": "disco_point"
+  },
+  {
+   "bar": 23,
+   "beat": 3.0,
+   "move": "pendulum_roll",
+   "lift": 0.7,
+   "skip": [
+    1.5
+   ]
+  },
+  {
+   "bar": 24,
+   "beat": 1.0,
+   "move": "yellow_swing",
+   "why": "Keep a distinct pendulum shape inside the main groove."
+  },
+  {
+   "bar": 25,
+   "beat": 1.0,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 26,
+   "beat": 1.0,
+   "move": "riff_rail_exchange"
+  },
+  {
+   "bar": 27,
+   "beat": 1.0,
+   "move": "scoop_pendulum"
+  },
+  {
+   "bar": 28,
+   "beat": 1.0,
+   "move": "pendulum",
+   "repeat": 2
+  },
+  {
+   "bar": 29,
+   "beat": 1.0,
+   "move": "yellow_swing",
+   "why": "Return the pendulum before the break."
+  },
+  {
+   "bar": 30,
+   "beat": 1.0,
+   "move": "heel_turn"
+  },
+  {
+   "bar": 33,
+   "beat": 3.0,
+   "move": "yellow_swing",
+   "why": "Bass re-entry lands low, then swings to the first high side."
+  },
+  {
+   "bar": 34,
+   "beat": 3.0,
+   "move": "yellow_swing",
+   "why": "Repeat the four-beat pendulum to make the return recognizable."
+  },
+  {
+   "bar": 36,
+   "beat": 3.5,
+   "move": "cross_punch",
+   "repeat": 2
+  },
+  {
+   "bar": 37,
+   "beat": 3.5,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 38,
+   "beat": 3.5,
+   "move": "arm_circles"
+  },
+  {
+   "bar": 39,
+   "beat": 3.5,
+   "move": "side_land",
+   "mirror": true
+  },
+  {
+   "bar": 40,
+   "beat": 1.0,
+   "move": "sky_burst",
+   "why": "Give the first late peak a full overhead opening."
+  },
+  {
+   "bar": 40,
+   "beat": 3.0,
+   "move": "offbeat_stride"
+  },
+  {
+   "bar": 41,
+   "beat": 3.0,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 42,
+   "beat": 1.0,
+   "move": "gather"
+  },
+  {
+   "bar": 42,
+   "beat": 2.0,
+   "move": "chop_rotation",
+   "why": "Let the upper hand trade on the following accent.",
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 4.0,
+   "move": "side_circle",
+   "repeat": 2,
+   "mirror": true
+  },
+  {
+   "bar": 43,
+   "beat": 4.0,
+   "move": "swoop_rotation",
+   "stretch": 0.82
+  },
+  {
+   "bar": 44,
+   "beat": 2.0,
+   "move": "lift_gather"
+  },
+  {
+   "bar": 44,
+   "beat": 3.0,
+   "move": "side_throw",
+   "why": "Throw low from one hip across the late peak.",
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 45,
+   "beat": 1.0,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 45,
+   "beat": 3.0,
+   "move": "chop_rotation"
+  },
+  {
+   "bar": 46,
+   "beat": 1.0,
+   "move": "butterfly"
+  },
+  {
+   "bar": 46,
+   "beat": 3.0,
+   "move": "yellow_swing",
+   "why": "Catch the peak at the low center and reverse into the thinner section.",
+   "skip": [
+    0.0
+   ]
+  },
+  {
+   "bar": 47,
+   "beat": 3.0,
+   "move": "seesaw_flap"
+  },
+  {
+   "bar": 48,
+   "beat": 1.0,
+   "move": "vocal_ribbon",
+   "why": "Thin the texture to a one-hand vocal lead."
+  },
+  {
+   "bar": 49,
+   "beat": 1.0,
+   "move": "rail_rebound",
+   "skip": [
+    1.999999
+   ]
+  },
+  {
+   "bar": 50,
+   "beat": 1.0,
+   "move": "bass_pocket"
+  },
+  {
+   "bar": 51,
+   "beat": 1.0,
+   "move": "scoop_carry",
+   "lift": -0.7
+  },
+  {
+   "bar": 52,
+   "beat": 1.0,
+   "move": "mellow_handoff"
+  },
+  {
+   "bar": 53,
+   "beat": 1.0,
+   "move": "yellow_swing",
+   "why": "Let the pendulum rise back into the last bass lift."
+  },
+  {
+   "bar": 54,
+   "beat": 1.0,
+   "move": "stack_and_glide",
+   "skip": [
+    2.000001
+   ]
+  },
+  {
+   "bar": 55,
+   "beat": 1.0,
+   "move": "bow_exchange"
+  },
+  {
+   "bar": 56,
+   "beat": 1.0,
+   "move": "slow_wave"
+  },
+  {
+   "bar": 57,
+   "beat": 1.0,
+   "move": "chop_rotation",
+   "mirror": true,
+   "lift": 0.7,
+   "shift": -1
+  },
+  {
+   "bar": 57,
+   "beat": 3.0,
+   "move": "disco_point",
+   "mirror": true,
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 58,
+   "beat": 3.0,
+   "move": "cross_punch",
+   "repeat": 2
+  },
+  {
+   "bar": 60,
+   "beat": 3.5,
+   "move": "sweep_exchange"
+  },
+  {
+   "bar": 61,
+   "beat": 3.5,
+   "move": "chop_rotation",
+   "repeat": 2,
+   "mirror": true
+  },
+  {
+   "bar": 62,
+   "beat": 3.5,
+   "move": "fist_pump"
+  },
+  {
+   "bar": 63,
+   "beat": 3.5,
+   "move": "side_land"
+  },
+  {
+   "bar": 64,
+   "beat": 1.0,
+   "move": "punch_rise",
+   "why": "The strongest late peak punches overhead and curls back down."
+  },
+  {
+   "bar": 65,
+   "beat": 1.0,
+   "move": "yellow_swing",
+   "why": "Keep the bass pulse moving under the late vocal accents."
+  },
+  {
+   "bar": 66,
+   "beat": 1.0,
+   "move": "side_circle"
+  },
+  {
+   "bar": 66,
+   "beat": 3.0,
+   "move": "gather",
+   "stretch": 0.82
+  },
+  {
+   "bar": 67,
+   "beat": 1.0,
+   "move": "stack_and_glide"
+  },
+  {
+   "bar": 68,
+   "beat": 1.0,
+   "move": "propeller",
+   "repeat": 2
+  },
+  {
+   "bar": 69,
+   "beat": 1.0,
+   "move": "lift_gather"
+  },
+  {
+   "bar": 69,
+   "beat": 2.0,
+   "move": "sky_burst",
+   "why": "Release the final standout peak overhead.",
+   "skip": [
+    1e-06
+   ]
+  },
+  {
+   "bar": 69,
+   "beat": 4.0,
+   "move": "chop_rotation",
+   "mirror": true
+  },
+  {
+   "bar": 70,
+   "beat": 2.0,
+   "move": "chop_rotation",
+   "mirror": true
+  },
+  {
+   "bar": 70,
+   "beat": 4.0,
+   "move": "seesaw_flap",
+   "repeat": 2
+  },
+  {
+   "bar": 71,
+   "beat": 4.0,
+   "move": "side_land",
+   "mirror": true
+  }
+ ],
+ "accents": [
+  {
+   "bar": -1,
+   "beat": 1.0004167,
+   "hand": "left",
+   "gx": -2,
+   "gy": 1.4,
+   "rail": [
     {
-      "bar": -2,
-      "beat": 4.9999333,
-      "name": "Opening vocal pickup"
+     "bar": -1,
+     "beat": 1.48375,
+     "gx": -3.2,
+     "gy": 2.5
     },
     {
-      "bar": 0,
-      "beat": 1.0,
-      "name": "First kick: side-to-side turn"
-    },
-    {
-      "bar": 2,
-      "beat": 4.2785833,
-      "name": "Title switch, first pass"
-    },
-    {
-      "bar": 6,
-      "beat": 4.2785833,
-      "name": "Title switch, opposite lead"
-    },
-    {
-      "bar": 14,
-      "beat": 1.5089167,
-      "name": "Bass thins: fold low"
-    },
-    {
-      "bar": 16,
-      "beat": 1.0,
-      "name": "Wide peak after the break"
-    },
-    {
-      "bar": 31,
-      "beat": 1.0,
-      "name": "Break: carry the vocal curl"
-    },
-    {
-      "bar": 33,
-      "beat": 3.0,
-      "name": "Bass returns: pendulum opens"
-    },
-    {
-      "bar": 35,
-      "beat": 3.5,
-      "name": "Main bass phrase"
-    },
-    {
-      "bar": 40,
-      "beat": 1.0,
-      "name": "Late peak chain"
-    },
-    {
-      "bar": 48,
-      "beat": 1.0,
-      "name": "Top percussion thins"
-    },
-    {
-      "bar": 57,
-      "beat": 3.0,
-      "name": "Later bass lift"
-    },
-    {
-      "bar": 59,
-      "beat": 3.5,
-      "name": "Main bass phrase, opposite hand high"
-    },
-    {
-      "bar": 64,
-      "beat": 1.0,
-      "name": "Strongest late peak"
-    },
-    {
-      "bar": 69,
-      "beat": 2.0,
-      "name": "Last wide burst"
-    },
-    {
-      "bar": 72,
-      "beat": 1.5596667,
-      "name": "Outro release"
+     "bar": -1,
+     "beat": 1.8003333,
+     "gx": -3.8,
+     "gy": 1.8
     }
-  ],
-  "moves": [
-    {
-      "bar": 0,
-      "beat": 1.0,
-      "move": "pendulum_roll",
-      "why": "First kick opens the full-size side and high-low turn."
-    },
-    {
-      "bar": 0,
-      "beat": 3.0,
-      "move": "sweep_exchange"
-    },
-    {
-      "bar": 1,
-      "beat": 3.0,
-      "move": "side_stride"
-    },
-    {
-      "bar": 2,
-      "beat": 3.0,
-      "move": "side_land"
-    },
-    {
-      "bar": 2,
-      "beat": 4.2785833,
-      "move": "chop_rotation",
-      "why": "First title call switches the high hand on the next beat."
-    },
-    {
-      "bar": 3,
-      "beat": 2.2785833,
-      "move": "cross_step"
-    },
-    {
-      "bar": 4,
-      "beat": 3.0,
-      "move": "yellow_swing",
-      "why": "Carry the title energy into a wide high-low pendulum."
-    },
-    {
-      "bar": 5,
-      "beat": 3.0,
-      "move": "stack_and_glide"
-    },
-    {
-      "bar": 6,
-      "beat": 3.0,
-      "move": "gather"
-    },
-    {
-      "bar": 6,
-      "beat": 4.2785833,
-      "move": "chop_rotation",
-      "mirror": true,
-      "why": "The same title switch returns with the other hand leading."
-    },
-    {
-      "bar": 7,
-      "beat": 2.2785833,
-      "move": "scoop_pendulum"
-    },
-    {
-      "bar": 8,
-      "beat": 2.2785833,
-      "move": "rail_rebound"
-    },
-    {
-      "bar": 9,
-      "beat": 2.2785833,
-      "move": "heel_turn"
-    },
-    {
-      "bar": 10,
-      "beat": 2.2785833,
-      "move": "spring_step"
-    },
-    {
-      "bar": 11,
-      "beat": 2.2785833,
-      "move": "double_windmill"
-    },
-    {
-      "bar": 12,
-      "beat": 1.0,
-      "move": "yellow_swing",
-      "why": "A low-high pendulum answers the fuller phrase."
-    },
-    {
-      "bar": 13,
-      "beat": 1.0,
-      "move": "fist_pump"
-    },
-    {
-      "bar": 14,
-      "beat": 1.5089167,
-      "move": "floor_slam",
-      "why": "Fold low on the snare as the bass thins."
-    },
-    {
-      "bar": 14,
-      "beat": 3.5089167,
-      "move": "slow_wave"
-    },
-    {
-      "bar": 15,
-      "beat": 3.5089167,
-      "move": "lift_gather"
-    },
-    {
-      "bar": 16,
-      "beat": 1.0,
-      "move": "sky_burst",
-      "why": "Open the thinner passage with an overhead burst."
-    },
-    {
-      "bar": 16,
-      "beat": 3.0,
-      "move": "arm_circles"
-    },
-    {
-      "bar": 17,
-      "beat": 3.0,
-      "move": "offbeat_stride"
-    },
-    {
-      "bar": 18,
-      "beat": 3.0,
-      "move": "bass_pocket"
-    },
-    {
-      "bar": 19,
-      "beat": 3.0,
-      "move": "upper_hook_return"
-    },
-    {
-      "bar": 20,
-      "beat": 3.0,
-      "move": "double_cross"
-    },
-    {
-      "bar": 21,
-      "beat": 3.0,
-      "move": "sweep_exchange"
-    },
-    {
-      "bar": 22,
-      "beat": 3.0,
-      "move": "side_stride"
-    },
-    {
-      "bar": 23,
-      "beat": 3.0,
-      "move": "pendulum_roll"
-    },
-    {
-      "bar": 24,
-      "beat": 1.0,
-      "move": "yellow_swing",
-      "why": "Keep a distinct pendulum shape inside the main groove."
-    },
-    {
-      "bar": 25,
-      "beat": 1.0,
-      "move": "cross_step"
-    },
-    {
-      "bar": 26,
-      "beat": 1.0,
-      "move": "stack_and_glide"
-    },
-    {
-      "bar": 27,
-      "beat": 1.0,
-      "move": "scoop_pendulum"
-    },
-    {
-      "bar": 28,
-      "beat": 1.0,
-      "move": "rail_rebound"
-    },
-    {
-      "bar": 29,
-      "beat": 1.0,
-      "move": "yellow_swing",
-      "why": "Return the pendulum before the break."
-    },
-    {
-      "bar": 30,
-      "beat": 1.0,
-      "move": "heel_turn"
-    },
-    {
-      "bar": 31,
-      "beat": 1.0,
-      "move": "scoop_carry",
-      "why": "Fold through the break and carry the low scoop into the re-entry."
-    },
-    {
-      "bar": 32,
-      "beat": 1.0,
-      "move": "vocal_ribbon"
-    },
-    {
-      "bar": 33,
-      "beat": 1.0,
-      "move": "side_circle"
-    },
-    {
-      "bar": 33,
-      "beat": 3.0,
-      "move": "yellow_swing",
-      "why": "Bass re-entry lands low, then swings to the first high side."
-    },
-    {
-      "bar": 34,
-      "beat": 3.0,
-      "move": "yellow_swing",
-      "why": "Repeat the four-beat pendulum to make the return recognizable."
-    },
-    {
-      "bar": 35,
-      "beat": 3.5,
-      "move": "pendulum_roll",
-      "repeat": 2,
-      "why": "Main bass phrase: side, stacked turn, and the exposed low-high payoff."
-    },
-    {
-      "bar": 36,
-      "beat": 3.5,
-      "move": "spring_step"
-    },
-    {
-      "bar": 37,
-      "beat": 3.5,
-      "move": "fist_pump"
-    },
-    {
-      "bar": 38,
-      "beat": 3.5,
-      "move": "arm_circles"
-    },
-    {
-      "bar": 39,
-      "beat": 3.5,
-      "move": "side_land",
-      "mirror": true
-    },
-    {
-      "bar": 40,
-      "beat": 1.0,
-      "move": "sky_burst",
-      "why": "Give the first late peak a full overhead opening."
-    },
-    {
-      "bar": 40,
-      "beat": 3.0,
-      "move": "offbeat_stride"
-    },
-    {
-      "bar": 41,
-      "beat": 3.0,
-      "move": "chop_rotation"
-    },
-    {
-      "bar": 42,
-      "beat": 1.0,
-      "move": "gather"
-    },
-    {
-      "bar": 42,
-      "beat": 2.0,
-      "move": "chop_rotation",
-      "why": "Let the upper hand trade on the following accent."
-    },
-    {
-      "bar": 42,
-      "beat": 4.0,
-      "move": "bass_pocket"
-    },
-    {
-      "bar": 43,
-      "beat": 4.0,
-      "move": "swoop_rotation"
-    },
-    {
-      "bar": 44,
-      "beat": 2.0,
-      "move": "lift_gather"
-    },
-    {
-      "bar": 44,
-      "beat": 3.0,
-      "move": "side_throw",
-      "why": "Throw low from one hip across the late peak."
-    },
-    {
-      "bar": 45,
-      "beat": 1.0,
-      "move": "upper_hook_return"
-    },
-    {
-      "bar": 46,
-      "beat": 1.0,
-      "move": "butterfly"
-    },
-    {
-      "bar": 46,
-      "beat": 3.0,
-      "move": "yellow_swing",
-      "why": "Catch the peak at the low center and reverse into the thinner section."
-    },
-    {
-      "bar": 47,
-      "beat": 3.0,
-      "move": "seesaw_flap"
-    },
-    {
-      "bar": 48,
-      "beat": 1.0,
-      "move": "vocal_ribbon",
-      "why": "Thin the texture to a one-hand vocal lead."
-    },
-    {
-      "bar": 49,
-      "beat": 1.0,
-      "move": "rail_rebound"
-    },
-    {
-      "bar": 50,
-      "beat": 1.0,
-      "move": "bass_pocket"
-    },
-    {
-      "bar": 51,
-      "beat": 1.0,
-      "move": "scoop_carry"
-    },
-    {
-      "bar": 52,
-      "beat": 1.0,
-      "move": "mellow_handoff"
-    },
-    {
-      "bar": 53,
-      "beat": 1.0,
-      "move": "yellow_swing",
-      "why": "Let the pendulum rise back into the last bass lift."
-    },
-    {
-      "bar": 54,
-      "beat": 1.0,
-      "move": "stack_and_glide"
-    },
-    {
-      "bar": 55,
-      "beat": 1.0,
-      "move": "bow_exchange"
-    },
-    {
-      "bar": 56,
-      "beat": 1.0,
-      "move": "slow_wave"
-    },
-    {
-      "bar": 57,
-      "beat": 1.0,
-      "move": "chop_rotation"
-    },
-    {
-      "bar": 57,
-      "beat": 3.0,
-      "move": "side_stride",
-      "why": "The later bass lift restores the wide step."
-    },
-    {
-      "bar": 58,
-      "beat": 3.0,
-      "move": "double_cross"
-    },
-    {
-      "bar": 59,
-      "beat": 3.5,
-      "move": "pendulum_roll",
-      "repeat": 2,
-      "mirror": true,
-      "why": "The main bass phrase returns with the upper hand reversed."
-    },
-    {
-      "bar": 60,
-      "beat": 3.5,
-      "move": "sweep_exchange"
-    },
-    {
-      "bar": 61,
-      "beat": 3.5,
-      "move": "side_stride"
-    },
-    {
-      "bar": 62,
-      "beat": 3.5,
-      "move": "cross_step"
-    },
-    {
-      "bar": 63,
-      "beat": 3.5,
-      "move": "side_land"
-    },
-    {
-      "bar": 64,
-      "beat": 1.0,
-      "move": "punch_rise",
-      "why": "The strongest late peak punches overhead and curls back down."
-    },
-    {
-      "bar": 65,
-      "beat": 1.0,
-      "move": "yellow_swing",
-      "why": "Keep the bass pulse moving under the late vocal accents."
-    },
-    {
-      "bar": 66,
-      "beat": 1.0,
-      "move": "side_circle"
-    },
-    {
-      "bar": 66,
-      "beat": 3.0,
-      "move": "gather"
-    },
-    {
-      "bar": 66,
-      "beat": 4.0,
-      "move": "side_land",
-      "why": "A wide side landing answers the next late peak."
-    },
-    {
-      "bar": 67,
-      "beat": 1.0,
-      "move": "stack_and_glide"
-    },
-    {
-      "bar": 68,
-      "beat": 1.0,
-      "move": "scoop_pendulum"
-    },
-    {
-      "bar": 69,
-      "beat": 1.0,
-      "move": "lift_gather"
-    },
-    {
-      "bar": 69,
-      "beat": 2.0,
-      "move": "sky_burst",
-      "why": "Release the final standout peak overhead."
-    },
-    {
-      "bar": 69,
-      "beat": 4.0,
-      "move": "rail_rebound"
-    },
-    {
-      "bar": 70,
-      "beat": 4.0,
-      "move": "heel_turn"
-    },
-    {
-      "bar": 71,
-      "beat": 4.0,
-      "move": "side_land",
-      "mirror": true
-    },
-    {
-      "bar": 72,
-      "beat": 1.5596667,
-      "move": "slow_wave",
-      "why": "Follow the outro vocal into a slow rail release."
+   ]
+  },
+  {
+   "bar": -1,
+   "beat": 2.03475,
+   "hand": "left",
+   "gx": -3.5,
+   "gy": 1.1
+  },
+  {
+   "bar": -1,
+   "beat": 2.5301667,
+   "hand": "right",
+   "gx": 2.3,
+   "gy": 0.7,
+   "rail": [
+    {
+     "bar": -1,
+     "beat": 3.0183333,
+     "gx": 2.7,
+     "gy": 2.0
+    },
+    {
+     "bar": -1,
+     "beat": 3.4291667,
+     "gx": 1.9,
+     "gy": 2.4
     }
-  ],
-  "accents": [
+   ]
+  },
+  {
+   "bar": -1,
+   "beat": 4.05025,
+   "hand": "right",
+   "gx": -0.1,
+   "gy": 2.9
+  },
+  {
+   "bar": -1,
+   "beat": 4.5311667,
+   "hand": "left",
+   "gx": -1.7,
+   "gy": -1.2
+  },
+  {
+   "bar": 0,
+   "beat": 1.0024167,
+   "hand": "left",
+   "gx": -5.05,
+   "gy": -4
+  },
+  {
+   "bar": 0,
+   "beat": 1.0024167,
+   "hand": "right",
+   "gx": -1.8,
+   "gy": -1.4
+  },
+  {
+   "bar": 0,
+   "beat": 1.5195833,
+   "hand": "right",
+   "gx": 0.1,
+   "gy": 2.6
+  },
+  {
+   "bar": 0,
+   "beat": 2.015,
+   "hand": "left",
+   "gx": 2.4,
+   "gy": -2.0
+  },
+  {
+   "bar": 0,
+   "beat": 2.015,
+   "hand": "right",
+   "gx": 4.3,
+   "gy": -0.8
+  },
+  {
+   "bar": 0,
+   "beat": 2.9985833,
+   "hand": "left",
+   "gx": 0,
+   "gy": 4.3
+  },
+  {
+   "bar": 0,
+   "beat": 2.9985833,
+   "hand": "right",
+   "gx": 0,
+   "gy": -2.2
+  },
+  {
+   "bar": 0,
+   "beat": 3.99425,
+   "hand": "left",
+   "gx": -4.2,
+   "gy": -1
+  },
+  {
+   "bar": 0,
+   "beat": 3.99425,
+   "hand": "right",
+   "gx": -2.1,
+   "gy": 0
+  },
+  {
+   "bar": 1,
+   "beat": 1.0044167,
+   "hand": "left",
+   "gx": 0.45,
+   "gy": -2.7
+  },
+  {
+   "bar": 1,
+   "beat": 1.0044167,
+   "hand": "right",
+   "gx": -0.45,
+   "gy": 4.05
+  },
+  {
+   "bar": 1,
+   "beat": 2.0049167,
+   "hand": "left",
+   "gx": 2.6,
+   "gy": 0
+  },
+  {
+   "bar": 1,
+   "beat": 2.0049167,
+   "hand": "right",
+   "gx": 4.5,
+   "gy": -1.6
+  },
+  {
+   "bar": 2,
+   "beat": 3.0195,
+   "hand": "right",
+   "gx": 1.8,
+   "gy": -1.5
+  },
+  {
+   "bar": 2,
+   "beat": 4.27375,
+   "hand": "left",
+   "gx": -2.85,
+   "gy": 0.85,
+   "rail": [
     {
-      "bar": -2,
-      "beat": 4.9999333,
-      "hand": "L",
-      "gx": -3,
-      "gy": 1,
-      "rail": [
-        {
-          "bar": -1,
-          "beat": 2.0033333,
-          "gx": -4,
-          "gy": 2
-        },
-        {
-          "bar": -1,
-          "beat": 3.4533333,
-          "gx": -1,
-          "gy": 2
-        },
-        {
-          "bar": 0,
-          "beat": 1.0,
-          "gx": 3,
-          "gy": 0
-        }
-      ]
+     "bar": 2,
+     "beat": 4.5758333,
+     "gx": -1.9,
+     "gy": 3.3
+    },
+    {
+     "bar": 2,
+     "beat": 4.8658333,
+     "gx": 0.25,
+     "gy": 4.7
     }
-  ],
-  "musicalCues": [
+   ]
+  },
+  {
+   "bar": 3,
+   "beat": 1.238,
+   "hand": "right",
+   "gx": 4.75,
+   "gy": -3.7
+  },
+  {
+   "bar": 3,
+   "beat": 1.6488333,
+   "hand": "left",
+   "gx": 1.1,
+   "gy": 2.7
+  },
+  {
+   "bar": 3,
+   "beat": 2.0403333,
+   "hand": "right",
+   "gx": 3.1,
+   "gy": -1.6
+  },
+  {
+   "bar": 3,
+   "beat": 2.4970833,
+   "hand": "left",
+   "gx": -0.5,
+   "gy": -1.8
+  },
+  {
+   "bar": 3,
+   "beat": 3.0553333,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": 3.8
+  },
+  {
+   "bar": 3,
+   "beat": 3.558,
+   "hand": "left",
+   "gx": -4.6,
+   "gy": -0.2
+  },
+  {
+   "bar": 3,
+   "beat": 4.05825,
+   "hand": "right",
+   "gx": -2.3,
+   "gy": -1.9
+  },
+  {
+   "bar": 4,
+   "beat": 1.0635833,
+   "hand": "left",
+   "gx": -1,
+   "gy": 2.6
+  },
+  {
+   "bar": 4,
+   "beat": 1.0635833,
+   "hand": "right",
+   "gx": 1,
+   "gy": -0.7
+  },
+  {
+   "bar": 4,
+   "beat": 2.0930833,
+   "hand": "left",
+   "gx": 1.8,
+   "gy": -2
+  },
+  {
+   "bar": 4,
+   "beat": 2.0930833,
+   "hand": "right",
+   "gx": 4.25,
+   "gy": 2.4
+  },
+  {
+   "bar": 6,
+   "beat": 3.29575,
+   "hand": "left",
+   "gx": -2.35,
+   "gy": -1.5
+  },
+  {
+   "bar": 6,
+   "beat": 4.0304167,
+   "hand": "right",
+   "gx": 2.7,
+   "gy": 0.85,
+   "rail": [
     {
-      "time": 0.2348,
-      "name": "Opening vocal pickup",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.1
+     "bar": 6,
+     "beat": 4.5016667,
+     "gx": 1.9,
+     "gy": 3.4
     },
     {
-      "time": 1.891,
-      "name": "First strong kick: wide side landing",
-      "hand": "left",
-      "kind": "hit"
-    },
-    {
-      "time": 6.555,
-      "name": "First title vocal: left hand takes the high route",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.4
-    },
-    {
-      "time": 13.18,
-      "name": "Returning title vocal: right hand takes the high route",
-      "hand": "right",
-      "kind": "hit",
-      "minY": 0.4
-    },
-    {
-      "time": 25.273,
-      "name": "Snare accent as the bass thins",
-      "hand": "left",
-      "kind": "hit",
-      "minY": -0.5
-    },
-    {
-      "time": 28.371,
-      "name": "Low hit reopens the groove",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.6
-    },
-    {
-      "time": 53.194,
-      "name": "Break vocal accent",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.1
-    },
-    {
-      "time": 57.355,
-      "name": "Bass re-entry starts the pendulum",
-      "hand": "left",
-      "kind": "hit"
-    },
-    {
-      "time": 60.857,
-      "name": "Main bass phrase: first side landing",
-      "hand": "left",
-      "kind": "hit"
-    },
-    {
-      "time": 61.889,
-      "name": "Main bass payoff: stacked hand exchange",
-      "hand": "left",
-      "kind": "hit",
-      "minY": -0.42
-    },
-    {
-      "time": 68.095,
-      "name": "Late peak: overhead burst",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.6
-    },
-    {
-      "time": 71.822,
-      "name": "Late peak: high hand exchange",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.4
-    },
-    {
-      "time": 75.543,
-      "name": "Late peak: low hip throw",
-      "hand": "left",
-      "kind": "hit"
-    },
-    {
-      "time": 78.856,
-      "name": "Late peak: yellow pendulum lands low",
-      "hand": "left",
-      "kind": "hit",
-      "minY": -0.42
-    },
-    {
-      "time": 100.581,
-      "name": "Main bass phrase returns with the other lead",
-      "hand": "right",
-      "kind": "hit"
-    },
-    {
-      "time": 101.614,
-      "name": "Repeated bass payoff: upper hand reverses",
-      "hand": "right",
-      "kind": "hit",
-      "minY": -0.42
-    },
-    {
-      "time": 107.82,
-      "name": "Strongest late peak: paired punch rise",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.6
-    },
-    {
-      "time": 112.375,
-      "name": "Late peak: wide side landing",
-      "hand": "right",
-      "kind": "hit",
-      "minY": 0.1
-    },
-    {
-      "time": 116.51,
-      "name": "Outro peak: overhead release",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.6
-    },
-    {
-      "time": 121.294,
-      "name": "Outro vocal: falling release",
-      "hand": "left",
-      "kind": "hit",
-      "minY": 0.1
+     "bar": 6,
+     "beat": 4.8738333,
+     "gx": -0.25,
+     "gy": 4.6
     }
-  ]
+   ]
+  },
+  {
+   "bar": 7,
+   "beat": 1.2725833,
+   "hand": "left",
+   "gx": -4.75,
+   "gy": -3.7
+  },
+  {
+   "bar": 7,
+   "beat": 1.65925,
+   "hand": "right",
+   "gx": -1.1,
+   "gy": 2.7
+  },
+  {
+   "bar": 7,
+   "beat": 2.07975,
+   "hand": "left",
+   "gx": -3.2,
+   "gy": -1.75
+  },
+  {
+   "bar": 7,
+   "beat": 2.5485833,
+   "hand": "right",
+   "gx": 0.5,
+   "gy": -1.75
+  },
+  {
+   "bar": 7,
+   "beat": 3.08025,
+   "hand": "left",
+   "gx": 1,
+   "gy": 3.8
+  },
+  {
+   "bar": 7,
+   "beat": 3.5780833,
+   "hand": "right",
+   "gx": 4.6,
+   "gy": -0.1
+  },
+  {
+   "bar": 7,
+   "beat": 4.0759167,
+   "hand": "left",
+   "gx": 2.3,
+   "gy": -1.75
+  },
+  {
+   "bar": 8,
+   "beat": 1.0570833,
+   "hand": "right",
+   "gx": 1,
+   "gy": 2.6
+  },
+  {
+   "bar": 8,
+   "beat": 1.0570833,
+   "hand": "left",
+   "gx": -1,
+   "gy": -0.7
+  },
+  {
+   "bar": 30,
+   "beat": 4.9846667,
+   "hand": "left",
+   "gx": -2.7,
+   "gy": 1.3,
+   "rail": [
+    {
+     "bar": 31,
+     "beat": 1.4825,
+     "gx": -1,
+     "gy": -0.75
+    },
+    {
+     "bar": 31,
+     "beat": 1.99,
+     "gx": -0.9,
+     "gy": -2.65
+    }
+   ]
+  },
+  {
+   "bar": 31,
+   "beat": 1.492167,
+   "hand": "right",
+   "gx": 3.2,
+   "gy": -0.8,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 31,
+     "beat": 1.573125,
+     "gx": 3.121,
+     "gy": -1.029
+    },
+    {
+     "bar": 31,
+     "beat": 1.651251,
+     "gx": 3.024,
+     "gy": -1.343
+    },
+    {
+     "bar": 31,
+     "beat": 1.729375,
+     "gx": 2.906,
+     "gy": -1.708
+    },
+    {
+     "bar": 31,
+     "beat": 1.775,
+     "gx": 2.823,
+     "gy": -1.927
+    }
+   ]
+  },
+  {
+   "bar": 31,
+   "beat": 1.995,
+   "hand": "right",
+   "gx": 2.33,
+   "gy": -2.756,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 31,
+     "beat": 2.041876,
+     "gx": 2.218,
+     "gy": -2.851
+    },
+    {
+     "bar": 31,
+     "beat": 2.12,
+     "gx": 1.988,
+     "gy": -2.98
+    },
+    {
+     "bar": 31,
+     "beat": 2.198126,
+     "gx": 1.735,
+     "gy": -3.088
+    },
+    {
+     "bar": 31,
+     "beat": 2.276249,
+     "gx": 1.473,
+     "gy": -3.177
+    },
+    {
+     "bar": 31,
+     "beat": 2.354375,
+     "gx": 1.219,
+     "gy": -3.25
+    },
+    {
+     "bar": 31,
+     "beat": 2.432499,
+     "gx": 0.993,
+     "gy": -3.312
+    },
+    {
+     "bar": 31,
+     "beat": 2.510625,
+     "gx": 0.808,
+     "gy": -3.364
+    },
+    {
+     "bar": 31,
+     "beat": 2.557501,
+     "gx": 0.7,
+     "gy": -3.4
+    }
+   ]
+  },
+  {
+   "bar": 31,
+   "beat": 2.78025,
+   "hand": "left",
+   "gx": -3.7,
+   "gy": -3.75
+  },
+  {
+   "bar": 31,
+   "beat": 3.28775,
+   "hand": "right",
+   "gx": -0.2,
+   "gy": -2.7
+  },
+  {
+   "bar": 31,
+   "beat": 3.9885833,
+   "hand": "left",
+   "gx": -1.3,
+   "gy": -1.9
+  },
+  {
+   "bar": 31,
+   "beat": 4.9915,
+   "hand": "right",
+   "gx": 3.2,
+   "gy": -1.55
+  },
+  {
+   "bar": 32,
+   "beat": 1.9775,
+   "hand": "left",
+   "gx": -1.05,
+   "gy": -2.1,
+   "rail": [
+    {
+     "bar": 32,
+     "beat": 2.7025,
+     "gx": -3.5,
+     "gy": -3.6
+    },
+    {
+     "bar": 32,
+     "beat": 3.5241667,
+     "gx": -3.2,
+     "gy": -2.35
+    }
+   ]
+  },
+  {
+   "bar": 32,
+   "beat": 2.98525,
+   "hand": "right",
+   "gx": 2.4,
+   "gy": -3.15
+  },
+  {
+   "bar": 32,
+   "beat": 3.9833333,
+   "hand": "left",
+   "gx": -0.75,
+   "gy": -1.7
+  },
+  {
+   "bar": 32,
+   "beat": 4.9886667,
+   "hand": "right",
+   "gx": 2.3,
+   "gy": -1.5
+  },
+  {
+   "bar": 33,
+   "beat": 2.0085,
+   "hand": "left",
+   "gx": -2.8,
+   "gy": -1.9
+  },
+  {
+   "bar": 35,
+   "beat": 3.4915,
+   "hand": "left",
+   "gx": 2.5,
+   "gy": -1.7
+  },
+  {
+   "bar": 35,
+   "beat": 3.4915,
+   "hand": "right",
+   "gx": 4.65,
+   "gy": 0.25
+  },
+  {
+   "bar": 35,
+   "beat": 3.9965833,
+   "hand": "left",
+   "gx": 0,
+   "gy": -2.3
+  },
+  {
+   "bar": 35,
+   "beat": 3.9965833,
+   "hand": "right",
+   "gx": 0,
+   "gy": 4.1
+  },
+  {
+   "bar": 35,
+   "beat": 4.5040833,
+   "hand": "left",
+   "gx": -4.25,
+   "gy": 0.25
+  },
+  {
+   "bar": 35,
+   "beat": 4.5040833,
+   "hand": "right",
+   "gx": -2.3,
+   "gy": 1
+  },
+  {
+   "bar": 35,
+   "beat": 4.9970833,
+   "hand": "left",
+   "gx": 0,
+   "gy": 3.8
+  },
+  {
+   "bar": 35,
+   "beat": 4.9970833,
+   "hand": "right",
+   "gx": 0,
+   "gy": -2.4
+  },
+  {
+   "bar": 36,
+   "beat": 1.5045833,
+   "hand": "left",
+   "gx": 2.65,
+   "gy": 0.7
+  },
+  {
+   "bar": 36,
+   "beat": 1.5045833,
+   "hand": "right",
+   "gx": 4.12,
+   "gy": -0.4
+  },
+  {
+   "bar": 36,
+   "beat": 1.9975833,
+   "hand": "left",
+   "gx": -0.5,
+   "gy": -2.1
+  },
+  {
+   "bar": 36,
+   "beat": 1.9975833,
+   "hand": "right",
+   "gx": 0.5,
+   "gy": 4.6
+  },
+  {
+   "bar": 36,
+   "beat": 2.5050833,
+   "hand": "left",
+   "gx": -3.85,
+   "gy": -1.9
+  },
+  {
+   "bar": 36,
+   "beat": 2.5050833,
+   "hand": "right",
+   "gx": -1.75,
+   "gy": 1.75
+  },
+  {
+   "bar": 36,
+   "beat": 3.00775,
+   "hand": "right",
+   "gx": 1.25,
+   "gy": 1.2
+  },
+  {
+   "bar": 40,
+   "beat": 3.510625,
+   "hand": "right",
+   "gx": -0.277,
+   "gy": 0.021,
+   "tap": true
+  },
+  {
+   "bar": 42,
+   "beat": 2,
+   "hand": "left",
+   "gx": -0.35,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 42,
+   "beat": 2,
+   "hand": "right",
+   "gx": 0.35,
+   "gy": -2.6,
+   "peak": true
+  },
+  {
+   "bar": 44,
+   "beat": 1.510625,
+   "hand": "right",
+   "gx": 0.021,
+   "gy": 0.553,
+   "tap": true
+  },
+  {
+   "bar": 44,
+   "beat": 3.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": 4,
+   "peak": true
+  },
+  {
+   "bar": 45,
+   "beat": 1.510625,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.064,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 2.995,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4,
+   "peak": true
+  },
+  {
+   "bar": 49,
+   "beat": 2.999999,
+   "hand": "right",
+   "gx": 3.0,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 49,
+     "beat": 3.073125,
+     "gx": 3.103,
+     "gy": 0.906
+    },
+    {
+     "bar": 49,
+     "beat": 3.151251,
+     "gx": 3.262,
+     "gy": 0.77
+    },
+    {
+     "bar": 49,
+     "beat": 3.229374,
+     "gx": 3.448,
+     "gy": 0.608
+    },
+    {
+     "bar": 49,
+     "beat": 3.3075,
+     "gx": 3.64,
+     "gy": 0.43
+    },
+    {
+     "bar": 49,
+     "beat": 3.385624,
+     "gx": 3.815,
+     "gy": 0.249
+    },
+    {
+     "bar": 49,
+     "beat": 3.46375,
+     "gx": 3.95,
+     "gy": 0.077
+    },
+    {
+     "bar": 49,
+     "beat": 3.541876,
+     "gx": 4.022,
+     "gy": -0.059
+    },
+    {
+     "bar": 49,
+     "beat": 3.62,
+     "gx": 4.054,
+     "gy": -0.171
+    },
+    {
+     "bar": 49,
+     "beat": 3.698126,
+     "gx": 4.069,
+     "gy": -0.29
+    },
+    {
+     "bar": 49,
+     "beat": 3.776249,
+     "gx": 4.072,
+     "gy": -0.411
+    },
+    {
+     "bar": 49,
+     "beat": 3.854375,
+     "gx": 4.065,
+     "gy": -0.531
+    },
+    {
+     "bar": 49,
+     "beat": 3.884375,
+     "gx": 4.06,
+     "gy": -0.575
+    }
+   ]
+  },
+  {
+   "bar": 49,
+   "beat": 4.104375,
+   "hand": "right",
+   "gx": 4.016,
+   "gy": -0.867,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 49,
+     "beat": 4.166874,
+     "gx": 4.006,
+     "gy": -0.933
+    },
+    {
+     "bar": 49,
+     "beat": 4.245,
+     "gx": 4.0,
+     "gy": -1.0
+    }
+   ]
+  },
+  {
+   "bar": 54,
+   "beat": 3.000001,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 54,
+     "beat": 3.073125,
+     "gx": 3.874,
+     "gy": 0.819
+    },
+    {
+     "bar": 54,
+     "beat": 3.151251,
+     "gx": 3.685,
+     "gy": 0.402
+    },
+    {
+     "bar": 54,
+     "beat": 3.229374,
+     "gx": 3.467,
+     "gy": -0.257
+    },
+    {
+     "bar": 54,
+     "beat": 3.3075,
+     "gx": 3.217,
+     "gy": -1.052
+    },
+    {
+     "bar": 54,
+     "beat": 3.385626,
+     "gx": 2.939,
+     "gy": -1.813
+    },
+    {
+     "bar": 54,
+     "beat": 3.46375,
+     "gx": 2.639,
+     "gy": -2.347
+    },
+    {
+     "bar": 54,
+     "beat": 3.541876,
+     "gx": 2.346,
+     "gy": -2.555
+    },
+    {
+     "bar": 54,
+     "beat": 3.619999,
+     "gx": 2.056,
+     "gy": -2.407
+    },
+    {
+     "bar": 54,
+     "beat": 3.698125,
+     "gx": 1.729,
+     "gy": -1.918
+    },
+    {
+     "bar": 54,
+     "beat": 3.776249,
+     "gx": 1.386,
+     "gy": -1.295
+    },
+    {
+     "bar": 54,
+     "beat": 3.854375,
+     "gx": 1.037,
+     "gy": -0.671
+    },
+    {
+     "bar": 54,
+     "beat": 3.932501,
+     "gx": 0.691,
+     "gy": -0.247
+    },
+    {
+     "bar": 54,
+     "beat": 4.010625,
+     "gx": 0.358,
+     "gy": -0.098
+    },
+    {
+     "bar": 54,
+     "beat": 4.088751,
+     "gx": 0.045,
+     "gy": -0.222
+    },
+    {
+     "bar": 54,
+     "beat": 4.166874,
+     "gx": -0.282,
+     "gy": -0.544
+    },
+    {
+     "bar": 54,
+     "beat": 4.245,
+     "gx": -0.614,
+     "gy": -0.906
+    },
+    {
+     "bar": 54,
+     "beat": 4.323126,
+     "gx": -0.944,
+     "gy": -1.156
+    },
+    {
+     "bar": 54,
+     "beat": 4.40125,
+     "gx": -1.257,
+     "gy": -1.132
+    },
+    {
+     "bar": 54,
+     "beat": 4.479376,
+     "gx": -1.543,
+     "gy": -0.851
+    },
+    {
+     "bar": 54,
+     "beat": 4.557499,
+     "gx": -1.785,
+     "gy": -0.171
+    },
+    {
+     "bar": 54,
+     "beat": 4.635625,
+     "gx": -2.0,
+     "gy": 1.0
+    }
+   ]
+  },
+  {
+   "bar": 54,
+   "beat": 3.000001,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 54,
+     "beat": 3.073125,
+     "gx": 1.874,
+     "gy": -1.181
+    },
+    {
+     "bar": 54,
+     "beat": 3.151251,
+     "gx": 1.685,
+     "gy": -1.598
+    },
+    {
+     "bar": 54,
+     "beat": 3.229374,
+     "gx": 1.467,
+     "gy": -2.257
+    },
+    {
+     "bar": 54,
+     "beat": 3.3075,
+     "gx": 1.217,
+     "gy": -3.082
+    },
+    {
+     "bar": 54,
+     "beat": 3.385626,
+     "gx": 0.939,
+     "gy": -3.767
+    },
+    {
+     "bar": 54,
+     "beat": 3.46375,
+     "gx": 0.639,
+     "gy": -3.969
+    },
+    {
+     "bar": 54,
+     "beat": 3.541876,
+     "gx": 0.346,
+     "gy": -4.0
+    },
+    {
+     "bar": 54,
+     "beat": 3.619999,
+     "gx": 0.056,
+     "gy": -4.0
+    },
+    {
+     "bar": 54,
+     "beat": 3.698125,
+     "gx": -0.271,
+     "gy": -3.781
+    },
+    {
+     "bar": 54,
+     "beat": 3.759375,
+     "gx": -0.54,
+     "gy": -3.411
+    }
+   ]
+  },
+  {
+   "bar": 54,
+   "beat": 3.979375,
+   "hand": "left",
+   "gx": -1.509,
+   "gy": -2.158,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 54,
+     "beat": 4.010625,
+     "gx": -1.642,
+     "gy": -2.098
+    },
+    {
+     "bar": 54,
+     "beat": 4.088751,
+     "gx": -1.955,
+     "gy": -2.222
+    },
+    {
+     "bar": 54,
+     "beat": 4.166874,
+     "gx": -2.282,
+     "gy": -2.544
+    },
+    {
+     "bar": 54,
+     "beat": 4.245,
+     "gx": -2.614,
+     "gy": -2.906
+    },
+    {
+     "bar": 54,
+     "beat": 4.323126,
+     "gx": -2.944,
+     "gy": -3.156
+    },
+    {
+     "bar": 54,
+     "beat": 4.40125,
+     "gx": -3.257,
+     "gy": -3.132
+    },
+    {
+     "bar": 54,
+     "beat": 4.479376,
+     "gx": -3.543,
+     "gy": -2.851
+    },
+    {
+     "bar": 54,
+     "beat": 4.557499,
+     "gx": -3.785,
+     "gy": -2.171
+    },
+    {
+     "bar": 54,
+     "beat": 4.635625,
+     "gx": -4.0,
+     "gy": -1.0
+    }
+   ]
+  },
+  {
+   "bar": 57,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": 1.5,
+   "gy": -2.5,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 57,
+     "beat": 4.073126,
+     "gx": 1.802,
+     "gy": -2.286
+    },
+    {
+     "bar": 57,
+     "beat": 4.15125,
+     "gx": 2.274,
+     "gy": -1.975
+    },
+    {
+     "bar": 57,
+     "beat": 4.229376,
+     "gx": 2.8,
+     "gy": -1.595
+    },
+    {
+     "bar": 57,
+     "beat": 4.307499,
+     "gx": 3.275,
+     "gy": -1.169
+    },
+    {
+     "bar": 57,
+     "beat": 4.385625,
+     "gx": 3.604,
+     "gy": -0.706
+    },
+    {
+     "bar": 57,
+     "beat": 4.463749,
+     "gx": 3.776,
+     "gy": -0.149
+    },
+    {
+     "bar": 57,
+     "beat": 4.541875,
+     "gx": 3.855,
+     "gy": 0.492
+    },
+    {
+     "bar": 57,
+     "beat": 4.620001,
+     "gx": 3.88,
+     "gy": 1.121
+    },
+    {
+     "bar": 57,
+     "beat": 4.698125,
+     "gx": 3.889,
+     "gy": 1.637
+    },
+    {
+     "bar": 57,
+     "beat": 4.745001,
+     "gx": 3.9,
+     "gy": 1.9
+    }
+   ]
+  },
+  {
+   "bar": 57,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 57,
+     "beat": 4.073126,
+     "gx": -3.715,
+     "gy": 3.714
+    },
+    {
+     "bar": 57,
+     "beat": 4.15125,
+     "gx": -3.268,
+     "gy": 3.291
+    },
+    {
+     "bar": 57,
+     "beat": 4.229376,
+     "gx": -2.773,
+     "gy": 2.784
+    },
+    {
+     "bar": 57,
+     "beat": 4.307499,
+     "gx": -2.335,
+     "gy": 2.236
+    },
+    {
+     "bar": 57,
+     "beat": 4.36875,
+     "gx": -2.11,
+     "gy": 1.796
+    }
+   ]
+  },
+  {
+   "bar": 57,
+   "beat": 4.58875,
+   "hand": "left",
+   "gx": -1.931,
+   "gy": -0.078,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 57,
+     "beat": 4.620001,
+     "gx": -1.945,
+     "gy": -0.352
+    },
+    {
+     "bar": 57,
+     "beat": 4.698125,
+     "gx": -1.986,
+     "gy": -0.914
+    },
+    {
+     "bar": 57,
+     "beat": 4.745001,
+     "gx": -2.0,
+     "gy": -1.2
+    }
+   ]
+  },
+  {
+   "bar": 59,
+   "beat": 3.4911667,
+   "hand": "right",
+   "gx": -2.5,
+   "gy": -1.7
+  },
+  {
+   "bar": 59,
+   "beat": 3.4911667,
+   "hand": "left",
+   "gx": -4.65,
+   "gy": 0.25
+  },
+  {
+   "bar": 59,
+   "beat": 3.9986667,
+   "hand": "right",
+   "gx": 0,
+   "gy": -2.3
+  },
+  {
+   "bar": 59,
+   "beat": 3.9986667,
+   "hand": "left",
+   "gx": 0,
+   "gy": 4.1
+  },
+  {
+   "bar": 59,
+   "beat": 4.50375,
+   "hand": "right",
+   "gx": 4.25,
+   "gy": 0.25
+  },
+  {
+   "bar": 59,
+   "beat": 4.50375,
+   "hand": "left",
+   "gx": 2.3,
+   "gy": 1
+  },
+  {
+   "bar": 59,
+   "beat": 4.9991667,
+   "hand": "right",
+   "gx": 0,
+   "gy": 3.8
+  },
+  {
+   "bar": 59,
+   "beat": 4.9991667,
+   "hand": "left",
+   "gx": 0,
+   "gy": -2.4
+  },
+  {
+   "bar": 60,
+   "beat": 1.5066667,
+   "hand": "right",
+   "gx": -2.65,
+   "gy": 0.7
+  },
+  {
+   "bar": 60,
+   "beat": 1.5066667,
+   "hand": "left",
+   "gx": -4.12,
+   "gy": -0.4
+  },
+  {
+   "bar": 60,
+   "beat": 1.9996667,
+   "hand": "right",
+   "gx": 0.5,
+   "gy": -2.1
+  },
+  {
+   "bar": 60,
+   "beat": 1.9996667,
+   "hand": "left",
+   "gx": -0.5,
+   "gy": 4.6
+  },
+  {
+   "bar": 60,
+   "beat": 2.5071667,
+   "hand": "right",
+   "gx": 3.85,
+   "gy": -1.9
+  },
+  {
+   "bar": 60,
+   "beat": 2.5071667,
+   "hand": "left",
+   "gx": 1.75,
+   "gy": 1.75
+  },
+  {
+   "bar": 60,
+   "beat": 3.0001667,
+   "hand": "left",
+   "gx": -1.25,
+   "gy": 1.2
+  },
+  {
+   "bar": 63,
+   "beat": 4.02625,
+   "hand": "right",
+   "gx": -0.544,
+   "gy": 1.702,
+   "tap": true
+  },
+  {
+   "bar": 66,
+   "beat": 3.510625,
+   "hand": "right",
+   "gx": 0.489,
+   "gy": 1.574,
+   "tap": true
+  },
+  {
+   "bar": 66,
+   "beat": 4.0,
+   "hand": "left",
+   "gx": -4,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 66,
+   "beat": 4.0,
+   "hand": "right",
+   "gx": 0,
+   "gy": 5,
+   "peak": true
+  },
+  {
+   "bar": 67,
+   "beat": 1.4325,
+   "hand": "left",
+   "gx": -2.27,
+   "gy": -1.865,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 2.495,
+   "hand": "right",
+   "gx": 1.475,
+   "gy": 1.505,
+   "tap": true
+  },
+  {
+   "bar": 69,
+   "beat": 2.000001,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 5.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 69,
+     "beat": 2.073124,
+     "gx": 4.181,
+     "gy": 4.776
+    },
+    {
+     "bar": 69,
+     "beat": 2.15125,
+     "gx": 4.489,
+     "gy": 4.456
+    },
+    {
+     "bar": 69,
+     "beat": 2.229374,
+     "gx": 4.841,
+     "gy": 4.075
+    },
+    {
+     "bar": 69,
+     "beat": 2.3075,
+     "gx": 5.173,
+     "gy": 3.647
+    },
+    {
+     "bar": 69,
+     "beat": 2.385626,
+     "gx": 5.416,
+     "gy": 3.189
+    },
+    {
+     "bar": 69,
+     "beat": 2.46375,
+     "gx": 5.504,
+     "gy": 2.718
+    },
+    {
+     "bar": 69,
+     "beat": 2.541876,
+     "gx": 5.362,
+     "gy": 2.215
+    },
+    {
+     "bar": 69,
+     "beat": 2.619999,
+     "gx": 5.004,
+     "gy": 1.644
+    },
+    {
+     "bar": 69,
+     "beat": 2.698125,
+     "gx": 4.485,
+     "gy": 1.019
+    },
+    {
+     "bar": 69,
+     "beat": 2.776251,
+     "gx": 3.889,
+     "gy": 0.389
+    },
+    {
+     "bar": 69,
+     "beat": 2.854375,
+     "gx": 3.301,
+     "gy": -0.195
+    },
+    {
+     "bar": 69,
+     "beat": 2.932501,
+     "gx": 2.806,
+     "gy": -0.683
+    },
+    {
+     "bar": 69,
+     "beat": 2.995001,
+     "gx": 2.5,
+     "gy": -1.0
+    }
+   ]
+  },
+  {
+   "bar": 69,
+   "beat": 2.000001,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 5.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 69,
+     "beat": 2.073124,
+     "gx": -4.181,
+     "gy": 4.776
+    },
+    {
+     "bar": 69,
+     "beat": 2.15125,
+     "gx": -4.489,
+     "gy": 4.456
+    },
+    {
+     "bar": 69,
+     "beat": 2.229374,
+     "gx": -4.841,
+     "gy": 4.075
+    },
+    {
+     "bar": 69,
+     "beat": 2.290625,
+     "gx": -5.101,
+     "gy": 3.739
+    }
+   ]
+  },
+  {
+   "bar": 69,
+   "beat": 2.510625,
+   "hand": "left",
+   "gx": -5.419,
+   "gy": 2.416,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 69,
+     "beat": 2.541876,
+     "gx": -5.362,
+     "gy": 2.215
+    },
+    {
+     "bar": 69,
+     "beat": 2.619999,
+     "gx": -5.004,
+     "gy": 1.644
+    },
+    {
+     "bar": 69,
+     "beat": 2.698125,
+     "gx": -4.485,
+     "gy": 1.019
+    },
+    {
+     "bar": 69,
+     "beat": 2.776251,
+     "gx": -3.889,
+     "gy": 0.389
+    },
+    {
+     "bar": 69,
+     "beat": 2.854375,
+     "gx": -3.301,
+     "gy": -0.195
+    },
+    {
+     "bar": 69,
+     "beat": 2.932501,
+     "gx": -2.806,
+     "gy": -0.683
+    },
+    {
+     "bar": 69,
+     "beat": 2.995001,
+     "gx": -2.5,
+     "gy": -1.0
+    }
+   ]
+  },
+  {
+   "bar": 69,
+   "beat": 4.385625,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -0.686,
+   "tap": true
+  },
+  {
+   "bar": 70,
+   "beat": 2.52625,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 0.158,
+   "tap": true
+  },
+  {
+   "bar": 71,
+   "beat": 4.495,
+   "hand": "left",
+   "gx": 1.239,
+   "gy": 1.143,
+   "tap": true
+  },
+  {
+   "bar": 72,
+   "beat": 1.5596667,
+   "hand": "left",
+   "gx": -2.55,
+   "gy": 1.45,
+   "rail": [
+    {
+     "bar": 72,
+     "beat": 2.1541667,
+     "gx": -3.9,
+     "gy": 0
+    },
+    {
+     "bar": 72,
+     "beat": 2.71,
+     "gx": -2.75,
+     "gy": -2.4
+    }
+   ]
+  },
+  {
+   "bar": 72,
+   "beat": 3.4785,
+   "hand": "right",
+   "gx": 1.8,
+   "gy": -1.25,
+   "rail": [
+    {
+     "bar": 72,
+     "beat": 4.0391667,
+     "gx": 2.7,
+     "gy": -2.9
+    },
+    {
+     "bar": 72,
+     "beat": 4.5466667,
+     "gx": 1.35,
+     "gy": -3.2
+    }
+   ]
+  }
+ ],
+ "musicalCues": [
+  {
+   "time": 0.2348,
+   "name": "Opening vocal pickup",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.1
+  },
+  {
+   "time": 1.891,
+   "name": "First strong kick: wide side landing",
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "time": 6.68,
+   "name": "First title call turns upward",
+   "hand": "left",
+   "kind": "rise"
+  },
+  {
+   "time": 13.27,
+   "name": "Title call returns with the right hand rising",
+   "hand": "right",
+   "kind": "rise"
+  },
+  {
+   "time": 25.273,
+   "name": "Snare accent as the bass thins",
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 28.371,
+   "name": "Low hit reopens the groove",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 53.194,
+   "name": "Break vocal accent",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.1
+  },
+  {
+   "time": 57.355,
+   "name": "Bass swell opens the pendulum",
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "time": 60.857,
+   "name": "Main bass phrase: first side landing",
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "time": 61.889,
+   "name": "Main bass payoff: stacked hand exchange",
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 68.095,
+   "name": "Late peak: overhead burst",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 71.822,
+   "name": "Late peak: high hand exchange",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.4
+  },
+  {
+   "time": 75.543,
+   "name": "Late peak: low hip throw",
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "time": 78.856,
+   "name": "Late peak: yellow pendulum lands low",
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 100.581,
+   "name": "Main bass phrase returns with the other lead",
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "time": 101.614,
+   "name": "Repeated bass payoff: upper hand reverses",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 107.82,
+   "name": "Strongest late peak: paired punch rise",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 112.375,
+   "name": "Late peak: wide side landing",
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.1
+  },
+  {
+   "time": 116.51,
+   "name": "Outro peak: overhead release",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.6
+  },
+  {
+   "time": 121.294,
+   "name": "Outro vocal: falling release",
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.1
+  }
+ ],
+ "status": "Agent 1 rework. A vocal pickup prepares the first low side landing, the title returns with the other hand rising, and two bass entrances use the same staggered stack with opposite upper hands. The low break opens into a pendulum, followed by a two-hand wind-down."
 }

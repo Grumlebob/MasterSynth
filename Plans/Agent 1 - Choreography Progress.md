@@ -12,3 +12,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the recovered cue notes, captions and waveform analysis. Listening confirmation remains pending.
 - Game import remains pending. Headset play remains pending. Check 0:00–0:08, both title calls at 0:25.108 and 1:02.508, and the stop and release at 1:24.329–1:27.446.
 - Package is `Songs/Kanye West - POWER (Master).synth`. SHA-256 is `1f3f790838a23956110122f235726402cc7b08384ffc8d62e428f8f6e1d5136f`. The recovered source, preview and package are in the worktree archive under `revisions/agent-1/power/before/`.
+
+## Move Me (Gravagerz Remix)
+
+- The exact Ogg decodes end to end and matches the manifest. The cover hash also matches. The timeline uses 145 BPM at 1.890 s. Prepared phase checks near 0:25, 1:02 and 1:39 all have median offsets near 1.3 ms.
+- The 0.235 s vocal pickup starts an inward arm path. Both hands land low to the left on the 1.891 s kick, then the chart travels to the other side. Opening travel is 1.52 units/s across six side changes.
+- The title turns up on a short rail at 6.680 and 13.270 s with opposite leads. A high single-contact version also passed. The two versions played at 1×. The rail version connects the pickup to the title stress and leaves the other hand free for the bass answer.
+- The 53.194 s vocal sends the hands into a low handoff. The pendulum opens at 57.355 s. The bass motifs start near 60.852 and 100.576 s, trade the upper hand at 61.889 and 101.614 s, and exit on opposite sides. A left-hand fall from 121.294 s passes to the right for the ending.
+- The recovered draft had 29 source flow problems. The new source and exported movement audit are clear. The published Master has 706 targets and 283 rails. It passes 20 cues, 11 standout peaks, three full rotation runs and 81.6% strong-hit coverage. The section change tool still flags the 26.75 s stop, the 97.66 s fill and changes around the two measured bass accents and the outro.
+- The published source reproduces the preview. The package carries the exact Ogg and matching song-named art, and only Master is populated. Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on waveform analysis and the prepared notes. Listening confirmation remains pending.
+- Game import remains pending. Headset play remains pending. Check 0:00–0:08, both title calls at 0:06.680 and 0:13.270, and the low break into the bass payoff at 0:53.194–1:01.889.
+- Package is `Songs/Charli XCX - Move Me (Gravagerz Remix) (Master).synth`. SHA-256 is `6c3d083e08c9ddc4993c8e8173a3f019cbb6e4286c06c67dcb0b5a91cf3bd505`. The recovered source is in the worktree archive under `revisions/agent-1/move-me/before/`.
