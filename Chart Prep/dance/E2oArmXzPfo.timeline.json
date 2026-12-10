@@ -9,7 +9,7 @@
  "finishSeconds": 281.0,
  "stretch": 1.33,
  "bounce": 2.5,
- "status": "Agent 1 rework. The midrange entrance climbs, and the low drum answers the synth tail. The solo pickup lifts between joined contacts. The vocal return opens into separate paths before the final double cross and duck.",
+ "status": "Agent 1 rework. The midrange entrance climbs, and the low drum answers the synth tail. The solo pickup lifts between joined contacts. The vocal return opens into separate paths before the final double cross and duck. Lower the second left drum answer under the sustained synth.",
  "sections": [
   {
    "bar": 0,
@@ -1551,8 +1551,8 @@
    "bar": 35,
    "beat": 4,
    "hand": "left",
-   "gx": -2,
-   "gy": 1
+   "gx": -2.0,
+   "gy": -1.0
   },
   {
    "bar": 35,
