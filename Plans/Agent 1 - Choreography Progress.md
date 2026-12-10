@@ -155,3 +155,9 @@ The user reopened BLKKK SKKKN HEAD, Beggin', Yale Yale, GOOBA and Water on Decem
 | Water | 51.5% → 83.8% | `charts/choreography-2-reopened` · `3d378ff` |
 
 The local packages are in `Songs/` in each worktree. The earlier charts are in the worktrees' local `Chart Prep/history.zip`. Agent 2 archived its three comparisons under `revisions/agent-2-reopened/`. Agent 1 archived its comparisons under `revisions/agent-1/`. The two branches both update `songCorrections.md` in different song sections. Agent 1 also updates the reopening status in `AGENTS.md`. Too Easy and Hustlin' Pirates retain their final timelines and packages.
+
+## Local integration
+
+Integrated `charts/choreography-1` followed by `charts/choreography-2-reopened` into local `main` at merge `0a2ba8e`. All 18 package bytes match their verified worktree exports and the integrated previews reproduce from the timelines. The integrated package audits and all 50 tests pass. Earlier package, timeline and preview bytes are in the primary `Chart Prep/history.zip`. Too Easy and the other protected exports match their pre-integration bytes.
+
+The five reopened exports are staged in the dated headset rounds listed in [Song corrections](../songCorrections.md#reopened-chart-headset-rounds-2026-12-10). Direct listening confirmation remains pending. Game import and headset play are recorded separately and remain pending. The local Steam library has no Synth Riders installation and the workspace PC has no headset or ADB connection available.

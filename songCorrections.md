@@ -13,9 +13,9 @@ Only headset play confirms a change.
 | Song | ID | State | Open corrections |
 | --- | --- | --- | --- |
 | Too Easy | `zOVkU-P3SyA` | **Final** (2026-12-09) | None. Never change it again. |
-| Beggin' | `zrFI2gJSuwA` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the late hook rebound and yellow vocal accents |
+| Beggin' | `zrFI2gJSuwA` | Reopened and rebuilt (2026-12-10) | Headset check for the late hook rebound and yellow vocal accents |
 | BLKKK SKKKN HEAD | `q604eed4ad0` | Reopened and rebuilt (2026-12-10) | Headset check for the chorus accents and late offbeat swing |
-| Yale Yale | `mHodVJy4eXQ` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the bridge offbeats and opening chant |
+| Yale Yale | `mHodVJy4eXQ` | Reopened and rebuilt (2026-12-10) | Headset check for the bridge offbeats and opening chant |
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | Headset check for the final brass slash |
 | GOOBA | `pPw_izFr5PA` | Reopened and rebuilt (2026-12-10) | Headset check for the late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | Reworked and published (2026-12-10) | Headset check for whole-chart variety and beat accents |
@@ -23,7 +23,7 @@ Only headset play confirms a change.
 | Under Control | `E2oArmXzPfo` | Reworked and published | Headset check for vocal and instrumental contrast |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** | None. The user is deleting it because they don't care for the song, not because of its dance |
 | Whine Dat | `vLim2Uxn5DM` | Reworked and published | Headset check for the first build-up and drop |
-| Water | `6IePXKswTmU` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the two mirrored pickups and straight windmills |
+| Water | `6IePXKswTmU` | Reopened and rebuilt (2026-12-10) | Headset check for the two mirrored pickups and straight windmills |
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** | None. Same reason as The Last Ride |
 | Only Be Me | `DkWqeSZYl1c` | No song-specific feedback | Only system-wide feedback applies |
 
@@ -316,6 +316,18 @@ Finalizing means **making the targets truly match the music, with small correcti
 | `checkpackages.py`, `zipattrs.py` | Package checks |
 
 The rest are one-off calibration and diagnosis scripts from the gate work, kept for reference. They expect to run from `Chart Prep` and import the live modules there.
+
+## Reopened chart headset rounds (2026-12-10)
+
+The five copies in these two folders match the current packages in `Songs/`. Use these dated rounds for the reopened charts. Game import, direct listening confirmation and headset play are pending.
+
+| Folder | Song | What to check |
+| --- | --- | --- |
+| `Headset test/2026-12-10 Reopened - Round 1` | BLKKK SKKKN HEAD | Contrast the rising sustain at 0:55.577 with the 1:02.852 snare. Replay the offbeat swings and butterfly at 2:59–3:04. |
+| Round 1 | Beggin' | Check the first chorus reach at 0:34–0:35 and the late hook rebound at 3:04.865–3:07.654. |
+| Round 1 | Yale Yale | Check the 0:13.5 chant, then the bridge offbeats at 1:21.410–1:22.862 and the sweep that follows. |
+| `Headset test/2026-12-10 Reopened - Round 2` | GOOBA | Compare the existing 0:11–0:13 kick answers with the new crossing-rail contacts at 2:02.122–2:03.479. |
+| Round 2 | Water | Compare the mirrored steps at 0:59.984 and 2:26.542 and the crossed pickups at 1:07.856 and 2:34.414. |
 
 ## Headset rounds ready
 
