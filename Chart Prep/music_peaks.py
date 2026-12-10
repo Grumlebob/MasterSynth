@@ -113,11 +113,11 @@ def required(peaks, start, stop):
 # ---- strong beats ------------------------------------------------------------------------------------------
 # "For every song where there are significant beats there should be nodes" (2026-12-09). A strong hit is a kick
 # or snare onset at 1.5x its band's 97th-percentile frame, 0.15 s apart. On the references a target lands
-# within 50 ms of 70-90% of them (Dragostea 87, Stronger 86, Transcendence 90; median about 74); our charts
-# missed half of Beggin's, BLKKK's and Water's, mostly snares and claps on the "and" between two beats.
+# within 50 ms of 70-90% of them (Dragostea 87, Stronger 86, Transcendence 90; median about 74).
 HIT_LEVEL = 1.5
 HIT_MATCH = .050
-STRONG_HIT_GOAL = 75.0
+STRONG_HIT_GOAL = 80
+LEGACY_STRONG_HIT_GOAL = 75
 HIT_VERSION = 1
 
 
@@ -149,13 +149,13 @@ def strong_hits(video_id, track, save=True):
     return hits
 
 
-def hit_coverage(notes, hits, missed=None):
-    """Share of the strong hits inside the mapped span with a target head within HIT_MATCH.
+def hit_counts(notes, hits, missed=None):
+    """Return covered and total strong hits in the mapped span.
 
     Pass a list as missed to collect the uncovered hit times."""
     heads = sorted(float(note['time']) for note in notes)
     if not heads:
-        return 0.0
+        return 0, 0
     first, last = chart_span(notes)
     inside = [hit['time'] for hit in hits if first - HIT_MATCH <= hit['time'] <= last + HIT_MATCH]
     covered = 0
@@ -165,7 +165,13 @@ def hit_coverage(notes, hits, missed=None):
             covered += 1
         elif missed is not None:
             missed.append(seconds)
-    return 100 * covered / max(1, len(inside))
+    return covered, len(inside)
+
+
+def hit_coverage(notes, hits, missed=None):
+    """Percentage of strong hits covered by a target head within HIT_MATCH."""
+    covered, total = hit_counts(notes, hits, missed)
+    return 100 * covered / max(1, total)
 
 
 def hand_objects(notes):

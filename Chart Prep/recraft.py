@@ -680,12 +680,13 @@ class Recraft:
             return 0
         self.load_peaks()
         gates = set(self.gates())
+        buffer_target = bd.strong_hit_floor(self.track, self.timeline) + 2
         runs = set(sum(TURNS.values(), [])) | set(sum(SWINGS.values(), []))
         placed, tried = 0, set()
         while True:
             missed = []
             share = self.hit_share(missed)
-            if share >= music_peaks.STRONG_HIT_GOAL + 2:
+            if share >= buffer_target:
                 break
             positions = [self.position(seconds) for seconds in missed]
             # a repeated entry that holds missed hits is split, so each repetition can change on its own
@@ -1425,7 +1426,8 @@ def run(video_id, dry_run=False):
     print(f'  yellow: {placed} swings placed; yellow {job.yellow_share():.1f}% of targets')
     placed = job.cover_hits()
     taps = job.tap_hits()
-    print(f'  strong hits: {placed} swaps, {taps} taps; {job.hit_share():.1f}% of strong hits have a target')
+    floor = bd.strong_hit_floor(job.track, job.timeline)
+    print(f'  strong hits: {placed} swaps, {taps} taps; source {job.hit_share():.1f}% (packaged minimum {floor}%)')
     failed = job.gates()
     print(f'  after peaks and runs: {failed or "all gates pass"}')
     for round_ in range(4):

@@ -454,25 +454,43 @@ def standout_peaks(video_id, track, timeline, notes, start=0, stop=math.inf, sav
                               start, stop)
 
 
-def strong_hit_review(video_id, track, timeline, notes, save=True):
-    """Print the share of the recording's strong kick and snare hits that get a target. Return failures."""
+def strong_hit_floor(track, timeline):
+    """Return the release threshold for this recording and chart."""
     import music_peaks
 
-    if not notes or 'audio' not in track:
-        return []
-    try:
-        hits = music_peaks.strong_hits(video_id, track, save)
-    except FileNotFoundError:
-        print('  strong hits skipped: no cached hits and no prepared audio')
-        return []
-    share = music_peaks.hit_coverage(notes, hits)
+    exception = track.get('strongHitFloorException')
+    if exception is not None:
+        if not isinstance(exception, dict):
+            raise ValueError('strongHitFloorException needs an acoustic or legacy-final kind and a reason.')
+        kind = exception.get('kind')
+        reason = exception.get('reason')
+        if kind not in ('acoustic', 'legacy-final') or not isinstance(reason, str) or not reason.strip():
+            raise ValueError('strongHitFloorException needs an acoustic or legacy-final kind and a reason.')
+        if kind == 'acoustic' or timeline.get('final'):
+            return music_peaks.LEGACY_STRONG_HIT_GOAL
+    return music_peaks.STRONG_HIT_GOAL
+
+
+def strong_hit_review(video_id, track, timeline, notes, save=True, *, packaged=False):
+    """Report source coverage for editing and require evidence for packaged releases."""
+    import music_peaks
+
+    floor = strong_hit_floor(track, timeline)
     waived = gate_waivers(timeline).get('strong_hit_pct')
-    low = share < music_peaks.STRONG_HIT_GOAL
-    state = 'waived' if low and waived else 'FAIL' if low else 'ok'
-    print(f'  {state} strong hits: {share:.1f}% of strong kick and snare hits have a target within '
-          f'{music_peaks.HIT_MATCH * 1000:.0f} ms (goal {music_peaks.STRONG_HIT_GOAL:.0f}%)'
-          + (f'; waived: {waived}' if low and waived else ''))
-    return ['strong hits'] if low and not waived else []
+    scope = 'packaged' if packaged else 'source'
+    try:
+        hits = music_peaks.strong_hits(video_id, track, save) if 'audio' in track else []
+    except FileNotFoundError:
+        hits = []
+    covered, total = music_peaks.hit_counts(notes, hits)
+    meets_floor = total > 0 and 100 * covered >= floor * total
+    failed = packaged and not meets_floor and not waived
+    state = 'ok' if meets_floor else 'waived' if waived else 'FAIL' if failed else 'review'
+    result = (f'{covered}/{total} ({100 * covered / total:.2f}%) within {music_peaks.HIT_MATCH * 1000:.0f} ms'
+              if total else 'no detected hits in the mapped span')
+    print(f'  {state} {scope} strong hits: {result} (minimum {floor}%)'
+          + (f'; waived: {waived}' if not meets_floor and waived else ''))
+    return ['strong hits'] if failed else []
 
 
 def quiet_bars(timeline, onsets, notes):
@@ -587,8 +605,8 @@ def build(video_id, timeline, track, output=None, title=None, crouch_walls=None,
     print('  standout peaks (music_peaks.py): each needs a clear target or a peakWaivers reason')
     if standout_peaks(video_id, track, timeline, source['notes']):
         failed.append('standout peaks')
-    if strong_hit_review(video_id, track, timeline, source['notes']):
-        failed.append('strong hits')
+    packed_notes = dance_metrics.load_synth(output)['notes']
+    failed.extend(strong_hit_review(video_id, track, timeline, packed_notes, packaged=True))
     return failed
 
 

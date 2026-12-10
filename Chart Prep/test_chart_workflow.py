@@ -1,5 +1,7 @@
 """Regression checks for the chart editor and exporter."""
 
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 from pathlib import Path
 import shutil
@@ -366,6 +368,82 @@ class ChartWorkflowTests(unittest.TestCase):
         self.assertEqual(music_peaks.hit_coverage(notes, hits, missed), 50.0)  # 9.0 s lies past the last target
         self.assertEqual(missed, [3.0, 3.9])
         self.assertIn('strong_hit_pct', build_dance.dance_metrics.WAIVABLE)
+
+    def test_strong_hit_floor_uses_the_fraction_before_display_rounding(self):
+        hits = [{'time': t} for t in range(1, 20002)]
+        notes = [{'time': t} for t in range(1, 16001)] + [{'time': 20002}]
+        track = {'audio': 'song.ogg'}
+        with patch.object(music_peaks, 'strong_hits', return_value=hits), redirect_stdout(StringIO()) as output:
+            self.assertEqual(build_dance.strong_hit_review('song', track, {}, notes, packaged=True), ['strong hits'])
+            self.assertIn('16000/20001 (80.00%)', output.getvalue())
+        with patch.object(music_peaks, 'strong_hits', return_value=hits[:-1]), redirect_stdout(StringIO()):
+            self.assertEqual(build_dance.strong_hit_review('song', track, {}, notes, packaged=True), [])
+
+    def test_strong_hit_release_requires_hits_in_the_mapped_span(self):
+        track = {'audio': 'song.ogg'}
+        notes = [{'time': 1}, {'time': 2}]
+        for hits in ([], [{'time': 3}], FileNotFoundError('missing recording')):
+            with self.subTest(hits=hits), redirect_stdout(StringIO()) as output:
+                options = {'side_effect': hits} if isinstance(hits, Exception) else {'return_value': hits}
+                with patch.object(music_peaks, 'strong_hits', **options):
+                    self.assertEqual(build_dance.strong_hit_review('song', track, {}, notes), [])
+                    self.assertEqual(build_dance.strong_hit_review('song', track, {}, notes, packaged=True),
+                                     ['strong hits'])
+                self.assertIn('no detected hits in the mapped span', output.getvalue())
+
+    def test_strong_hit_release_honors_acoustic_and_legacy_final_floors(self):
+        acoustic = build_dance.manifest_track('DhjtT3ojvFU')
+        legacy = build_dance.manifest_track(TOO_EASY)
+        finalized = dance_timeline(TOO_EASY)
+        hits = [{'time': t} for t in (1, 2, 3, 4)]
+        notes = [{'time': t} for t in (1, 2, 3, 5)]
+        with patch.object(music_peaks, 'strong_hits', return_value=hits), redirect_stdout(StringIO()) as output:
+            self.assertEqual(build_dance.strong_hit_review('song', acoustic, {}, notes, packaged=True), [])
+            self.assertEqual(build_dance.strong_hit_review('song', legacy, finalized, notes, packaged=True), [])
+            self.assertEqual(build_dance.strong_hit_review('song', legacy, {}, notes, packaged=True), ['strong hits'])
+            self.assertIn('minimum 75%', output.getvalue())
+            self.assertIn('minimum 80%', output.getvalue())
+
+    def test_packaged_ticks_fail_coverage_before_replacing_a_chart_or_preview(self):
+        track = build_dance.manifest_track(TOO_EASY).copy()
+        track.pop('strongHitFloorException')
+        track['output'] = 'Songs/Published.synth'
+        notes = [{'time': time, 'hand': 'left', 'x': -.3, 'y': .2}
+                 for time in (10.053, 10.5, 11.0, 11.5)]
+        hits = [{'time': time} for time in (10.101, 10.5, 10.7, 11.0, 11.5)]
+        self.assertEqual(music_peaks.hit_counts(notes, hits), (4, 5))
+        source = {'title': track['title'], 'artist': track['artist'], 'bpm': 60,
+                  'audioSha256': track['sha256'], 'notes': notes}
+        with TemporaryDirectory() as scratch:
+            root = Path(scratch)
+            prep = root / 'Chart Prep'
+            audio = prep / track['audio']
+            audio.parent.mkdir(parents=True)
+            shutil.copyfile(PREP / track['audio'], audio)
+            (prep / 'dance').mkdir()
+            build_dance.write_json(prep / 'dance' / f'{TOO_EASY}.timeline.json', {})
+            preview = prep / 'dance' / f'{TOO_EASY}.json'
+            preview.write_bytes(b'prior preview')
+            published = root / track['output']
+            published.parent.mkdir()
+            staged = root / 'Staged.synth'
+            for package, args in ((published, ['--publish']), (staged, ['--output', str(staged)])):
+                package.write_bytes(b'prior package')
+                with self.subTest(args=args), patch.object(build_dance, 'ROOT', root), \
+                        patch.object(build_dance, 'PREP', prep), \
+                        patch.object(build_dance, 'manifest_track', return_value=track), \
+                        patch.object(build_dance, 'render_source', return_value=(source, [], [], [])), \
+                        patch.object(build_dance, 'standout_peaks', return_value=[]), \
+                        patch.object(build_dance.dance_metrics, 'report', return_value=[]), \
+                        patch.object(build_dance, 'review_package', return_value=[]), \
+                        patch.object(music_peaks, 'strong_hits', return_value=hits), \
+                        patch.object(sys, 'argv', ['build_dance.py', TOO_EASY, *args]), \
+                        redirect_stdout(StringIO()) as output:
+                    with self.assertRaisesRegex(SystemExit, 'strong hits'):
+                        build_dance.main()
+                self.assertIn('packaged strong hits: 3/5', output.getvalue())
+                self.assertEqual(package.read_bytes(), b'prior package')
+                self.assertEqual(preview.read_bytes(), b'prior preview')
 
     def test_a_strong_hit_tap_sits_on_the_free_hands_path(self):
         job = object.__new__(recraft.Recraft)

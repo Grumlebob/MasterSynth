@@ -46,6 +46,10 @@
       "source": "https://www.youtube.com/watch?v=zOVkU-P3SyA",
       "artist": "Connor Price & Nic D",
       "title": "Too Easy",
+      "strongHitFloorException": {
+        "kind": "legacy-final",
+        "reason": "The original played and approved arrangement may be repacked. The separate V2 follows the current release minimum."
+      },
       "audio": "audio/zOVkU-P3SyA.ogg",
       "output": "Songs/Connor Price & Nic D - Too Easy (Master).synth",
       "durationSeconds": 136.277914,
@@ -448,6 +452,10 @@
       "source": "https://www.youtube.com/watch?v=HBr8N-MyU_w",
       "artist": "The White Panda",
       "title": "Hustlin’ Pirates",
+      "strongHitFloorException": {
+        "kind": "legacy-final",
+        "reason": "The player approved the finalized windmill-sway arrangement before the new coverage floor."
+      },
       "audio": "audio/HBr8N-MyU_w.ogg",
       "output": "Songs/The White Panda - Hustlin’ Pirates (Master).synth",
       "durationSeconds": 124.853696,
@@ -946,6 +954,10 @@
       "source": "https://www.youtube.com/watch?v=RNOTF-znQyw",
       "artist": "John Denver",
       "title": "Annie's Song",
+      "strongHitFloorException": {
+        "kind": "acoustic",
+        "reason": "Guitar bass, waltz accents, voice, and breath guide the phrasing. Measured opening bass notes fall outside the kick and snare detector."
+      },
       "audio": "audio/RNOTF-znQyw.ogg",
       "output": "Songs/John Denver - Annie's Song (Master).synth",
       "durationSeconds": 182.253424,
@@ -1310,6 +1322,10 @@
       "source": "https://www.youtube.com/watch?v=jVoyuNsAcg8",
       "artist": "SYML",
       "title": "I Wanted to Leave",
+      "strongHitFloorException": {
+        "kind": "acoustic",
+        "reason": "The solo piano arrangement follows measured key attacks and leaves the final decay open."
+      },
       "audio": "audio/jVoyuNsAcg8.ogg",
       "output": "Songs/SYML - I Wanted to Leave (Master).synth",
       "durationSeconds": 203.917664,
@@ -1563,6 +1579,10 @@
       "source": "https://www.youtube.com/watch?v=DhjtT3ojvFU",
       "artist": "Alex Heflin",
       "title": "Back in the 90’s (BoJack Horseman Guitar Ending)",
+      "strongHitFloorException": {
+        "kind": "acoustic",
+        "reason": "The guitar chart follows the picked figures and their closing sustain. Three detector events under the final rail have uncertain sound identity."
+      },
       "audio": "audio/DhjtT3ojvFU.ogg",
       "output": "Songs/Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) (Master).synth",
       "durationSeconds": 44.698435,
