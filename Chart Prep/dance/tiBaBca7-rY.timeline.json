@@ -227,7 +227,10 @@
   {
    "bar": 18,
    "beat": 3,
-   "move": "chop_rotation"
+   "move": "chop_rotation",
+   "skip": [
+    0.999999
+   ]
   },
   {
    "bar": 19,
@@ -466,6 +469,7 @@
    "beat": 1,
    "move": "rail_rebound",
    "skip": [
+    0.75,
     2.000001
    ]
   },
@@ -604,7 +608,10 @@
   {
    "bar": 73,
    "beat": 1,
-   "move": "rail_rebound"
+   "move": "rail_rebound",
+   "skip": [
+    0.75
+   ]
   },
   {
    "bar": 78,
@@ -4526,6 +4533,94 @@
      "gy": -0.0
     }
    ]
+  },
+  {
+   "bar": 73,
+   "beat": 2.006745,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 3.999999,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 3.819245,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 18,
+     "beat": 4.08487,
+     "gx": 0.71,
+     "gy": 2.707
+    },
+    {
+     "bar": 18,
+     "beat": 4.162994,
+     "gx": 1.629,
+     "gy": 2.342
+    },
+    {
+     "bar": 18,
+     "beat": 4.241121,
+     "gx": 2.566,
+     "gy": 1.876
+    },
+    {
+     "bar": 18,
+     "beat": 4.319245,
+     "gx": 3.28,
+     "gy": 1.298
+    },
+    {
+     "bar": 18,
+     "beat": 4.397369,
+     "gx": 3.587,
+     "gy": 0.598
+    },
+    {
+     "bar": 18,
+     "beat": 4.475494,
+     "gx": 3.6,
+     "gy": -0.257
+    },
+    {
+     "bar": 18,
+     "beat": 4.553621,
+     "gx": 3.451,
+     "gy": -1.212
+    },
+    {
+     "bar": 18,
+     "beat": 4.631745,
+     "gx": 3.238,
+     "gy": -2.123
+    },
+    {
+     "bar": 18,
+     "beat": 4.741119,
+     "gx": 3.0,
+     "gy": -3.15
+    }
+   ]
+  },
+  {
+   "bar": 57,
+   "beat": 1.975495,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.0,
+   "tap": true
   }
  ],
  "musicalCues": [
@@ -4624,5 +4719,5 @@
    "shape": "joined"
   }
  ],
- "status": "Drum strokes trade high and low hands before the vocal climbs. The title points over a side step on successive leads, and the final short calls climb through alternate hands."
+ "status": "Drum strokes trade high and low hands before the vocal climbs. The title points over a side step on successive leads, and the final short calls climb through alternate hands. Keep the alternating high drum lifts and title steps. Add a low reply where the returning percussion leaves an open hand."
 }
