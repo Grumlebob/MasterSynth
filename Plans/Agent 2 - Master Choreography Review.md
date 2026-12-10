@@ -58,3 +58,22 @@ The 813-target, 139-rail Master package passes all 16 cues, the standout peaks, 
 - Package SHA-256 `c934920c8106279bcc76f4c53506f9e153a1db3059fc8d1d0532ac1394f61a6d`
 - Game import pending.
 - Headset play pending.
+
+## Sarà perché ti amo
+
+The prepared Ogg and matching cover match their manifest hashes. The measured early, middle and late kick phase stays within 2.7 ms of the editor grid by median. The title and refrain placements follow sharp attacks in the local voice band and the timing windows in the song brief.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:18.958–0:21.395** and **0:26.775–0:28.213** | Take a low step toward the title attack at 19.685 s and point across the chest with the right. Scoop back through center and mirror the point at 27.502 s. |
+| **0:48.849–0:55.364** | The first lift at 49.263 s stays at chest height. Exchange the leading hand after the low pickup, then rise over the support hand at 53.174 s and follow the held vowel outward. |
+| **2:07.520–2:13.362** and **2:23.629–2:28.523** | Return to a wider chest lift and an overhead answer with the right hand. The final held vowel opens to the right before the hands sweep back down. |
+
+The recovered title used rotating high and low hands, and the rising calls passed into a broad paired figure. The revision isolates the title point, lets the low hand carry the beat under the lift, and trades the higher rail at the refrain returns. The first prototype's diagonal release lets the pointing hand fall earlier than the second prototype, leaving the following waist-level target easier to read. At 182.261 s a soft joined landing gives way to the fade. The opening, title, first refrain, middle comparison, returns and ending ran at 1× with hand trails and locally triggered hit sounds.
+
+The 823-target, 320-rail Master package passes all 13 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 84.2%. No peak waivers. The change scan still flags 1.70 and 17.98 s. Verification of the vocal stresses by ear is pending.
+
+- Local package `Songs/Ricchi e Poveri - Sarà perché ti amo (Master).synth`
+- Package SHA-256 `c8039ff7cffcfc90a7d2d8bc5fed27be23a5388ecb014649cae838ffdbc315d6`
+- Game import pending.
+- Headset play pending.
