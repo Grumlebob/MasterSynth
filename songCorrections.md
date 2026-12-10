@@ -17,7 +17,7 @@ Only headset play confirms a change.
 | BLKKK SKKKN HEAD | `q604eed4ad0` | Reopened and rebuilt (2026-12-10) | Headset check for the chorus accents and late offbeat swing |
 | Yale Yale | `mHodVJy4eXQ` | **Final** (2026-12-09) | Headset check for the two peak fixes and opening chant |
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | Headset check for the final brass slash |
-| GOOBA | `pPw_izFr5PA` | **Final** (2026-12-09) | Headset check for the added kick targets |
+| GOOBA | `pPw_izFr5PA` | Reopened and rebuilt (2026-12-10) | Headset check for the late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | Reworked and published (2026-12-10) | Headset check for whole-chart variety and beat accents |
 | I Dare You | `tK1k3IYmlUE` | Reopened (2026-12-10) | Review the full chart for musical fit and variety, including the two previously varied passages |
 | Under Control | `E2oArmXzPfo` | Reworked and published | Headset check for vocal and instrumental contrast |
@@ -99,7 +99,9 @@ The rounds are in the order the user played them. All dates are 2026.
   - "The hustlin' chant starts a bit earlier than what the nodes feel like." → Done: the sway starts with the chant (0:37.4).
   - "It is okay to do the windwall sequence a bit longer, it is a short song after all. Our short songs should feel more intense." → Done: longer runs. Songs of 2:30 or less aim for a 25% figure share.
 - **Round 4:** "It is a fun workout." Finalize it with last touches.
-## GOOBA (`pPw_izFr5PA`), final
+## GOOBA (`pPw_izFr5PA`), reopened
+
+- **Dec 10, reopened — Done.** Strong-hit coverage rose from 202/248 (81.5%) to 215/248 (86.7%). A right-left-right set of contacts at 2:02.122, 2:02.462 and 2:03.479 gives the late crossing rails their drum accents. The early kick answers, all 12 measured standout windows including the HUH, and all wall placements carry over. The export passes all three new cues and the movement audit. Previewed at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Added four alternating kick answers from 0:11.249 to 0:13.275 along the open hand paths. Compared every standout-peak contact against round 4, including the HUH answer. All peak contact times and positions match.
 
