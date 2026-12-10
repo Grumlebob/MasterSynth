@@ -9,7 +9,7 @@
  "finishSeconds": 208.515215,
  "stretch": 1.33,
  "bounce": 2.5,
- "status": "Alternating guitar arcs open into low title catches, staggered vocal rails and expanding band entrances.",
+ "status": "Alternating guitar arcs open into low title catches, staggered vocal rails and expanding band entrances. Keep the title’s alternating guitar and vocal rails. Add independent drum replies where the band entries open enough room.",
  "sections": [
   {
    "bar": -1,
@@ -3183,6 +3183,94 @@
      "gy": -0.9
     }
    ]
+  },
+  {
+   "bar": 4,
+   "beat": 2.000217,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 87,
+   "beat": 2.062717,
+   "hand": "right",
+   "gx": -3.3412,
+   "gy": -0.4525,
+   "tap": true
+  },
+  {
+   "bar": 98,
+   "beat": 2.000217,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": 32,
+   "beat": 2.015842,
+   "hand": "right",
+   "gx": -3.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": 100,
+   "beat": 2.000217,
+   "hand": "left",
+   "gx": -3.573,
+   "gy": 3.2001,
+   "tap": true
+  },
+  {
+   "bar": 41,
+   "beat": 2.078342,
+   "hand": "right",
+   "gx": -1.8575,
+   "gy": 2.5332,
+   "tap": true
+  },
+  {
+   "bar": 77,
+   "beat": 2.000217,
+   "hand": "left",
+   "gx": -3.573,
+   "gy": 3.2001,
+   "tap": true
+  },
+  {
+   "bar": 81,
+   "beat": 2.015842,
+   "hand": "right",
+   "gx": 1.2046,
+   "gy": 2.0946,
+   "tap": true
+  },
+  {
+   "bar": 49,
+   "beat": 2.000217,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 48,
+   "beat": 2.078342,
+   "hand": "left",
+   "gx": -4.1627,
+   "gy": -3.4467,
+   "tap": true
+  },
+  {
+   "bar": 28,
+   "beat": 2.062717,
+   "hand": "right",
+   "gx": 2.4512,
+   "gy": -1.7797,
+   "tap": true
   }
  ]
 }
