@@ -52,6 +52,14 @@ The rounds are in the order the user played them. All dates are 2026.
 - **One change since the played build:** the crooked `compact_roll` windmills at 1:07.7 and 1:38.2 became `double_windmill` when the crooked moves were removed from the library.
 - **Waivers:** the plain-pair, figure and yellow gates, because the user liked it as it is.
 
+## Too Easy (V2), local playtest
+
+- **Dec 10, separate version.** The original final timeline, preview, and export match their previous bytes. V2 uses the same prepared recording and cover. Its internal title is **Too Easy (V2)** and it exports separately to `Headset test/Too Easy V2/`.
+- **Opening and first hook.** The sampled pickup at 0:03.183–0:04.380 opens high on the right, scoops low on the left, and travels across the body. The thinner beat at 0:41.585 gets staggered low and high replies before the joined landing at 0:43.661.
+- **Echoes and return.** The three rising dodges at 0:57.285–0:58.380 and 2:07.105–2:08.195 retain their checked contacts and opposite leads. The first approach sweeps together with the left hand lower. The return lets the left hand curl high over the right-hand scoop. The final hook at 1:53.477 starts with a left lead, then switches to crossing punches around 2:00–2:02.
+- **Checks.** Strong-hit coverage rose from 128/166 (77.1%) to 153/166 (92.2%) and retained every covered strong hit from the original. Figures cover 39.2% of the chart, up from 15.1%. The 21 cues and every export gate pass without waivers. Browser comparison ran at 1× with hand paths and hit clicks. Direct listening confirmation, game import, and headset play are pending.
+- **Files.** [V2 timeline](Chart%20Prep/dance/zOVkU-P3SyA-v2.timeline.json) · [Local V2 package](Headset%20test/Too%20Easy%20V2/Connor%20Price%20%26%20Nic%20D%20-%20Too%20Easy%20%28V2%20Master%29.synth). To rebuild, run `.venv` Python from Chart Prep with `build_dance.py zOVkU-P3SyA --variant v2 --output "../Headset test/Too Easy V2/Connor Price & Nic D - Too Easy (V2 Master).synth"`.
+
 ## Beggin' (`zrFI2gJSuwA`), reopened
 
 - **Dec 10, reopened.** Strong-hit coverage rose from 281/371 (75.7%) to 304/371 (81.9%). The late hook opens out at 3:04.865 with a right-hand offbeat, a left-hand answer, and a paired rebound at 3:07.654 before the next joined vocal. All 40 yellow BEG targets and the three reaching rails from Dec 9 remain. The export passes all 49 musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.

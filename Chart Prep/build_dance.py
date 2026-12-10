@@ -9,7 +9,8 @@ Usage (from the workspace root):
 
 The default build resolves dance/<id>.timeline.json into dance/<id>.json for the preview.
 Use --publish to update the verified Songs/ export. Use --output to write a package at
-an explicit path. Timing analysis in analysis/<id>-beats.json supplies onset strengths.
+an explicit path. Use --variant NAME to build dance/<id>-<name>.timeline.json with
+its own preview and a local export outside Songs/. Both use the song's timing analysis.
 """
 
 import argparse
@@ -18,6 +19,8 @@ from collections import defaultdict
 import json
 import math
 from pathlib import Path
+import re
+import shutil
 import sys
 from tempfile import NamedTemporaryFile, TemporaryDirectory
 
@@ -656,6 +659,8 @@ def main():
     parser.add_argument('--cues', action='store_true', help='Show the band onsets and chart targets in the selected window.')
     parser.add_argument('--crouches', action=argparse.BooleanOptionalAction, default=None,
                         help='Override the timeline setting for crouch walls.')
+    parser.add_argument('--variant', metavar='NAME',
+                        help='Use dance/<id>-<name>.timeline.json and a separate preview and export.')
     parser.add_argument('--fit', type=int, metavar='BAR',
                         help='List moves that can replace the first move starting in BAR without a jump, largest first.')
     args = parser.parse_args()
@@ -667,6 +672,9 @@ def main():
         parser.error('--output must end in .synth')
     if args.output is not None and args.output.resolve().is_relative_to((ROOT / 'Songs').resolve()):
         parser.error('use --publish to update Songs/')
+    if args.variant is not None and (not re.fullmatch(r'[a-z0-9][a-z0-9-]*', args.variant)
+                                     or args.publish or args.sampler):
+        parser.error('--variant requires a lowercase name and a song ID, and cannot use --publish or --sampler')
     if args.sampler:
         if args.id or args.output is None:
             parser.error('--sampler requires --output and takes the place of the song ID')
@@ -675,7 +683,10 @@ def main():
     if not args.id:
         parser.error('give a video id or --sampler')
     track = manifest_track(args.id)
-    timeline = json.loads((PREP / 'dance' / f'{args.id}.timeline.json').read_text(encoding='utf-8-sig'))
+    stem = f'{args.id}-{args.variant}' if args.variant else args.id
+    timeline = json.loads((PREP / 'dance' / f'{stem}.timeline.json').read_text(encoding='utf-8-sig'))
+    title = timeline.get('title', f"{track['title']} ({args.variant})") if args.variant else None
+    preview = PREP / 'dance' / f'{stem}.json'
     if args.fit is not None:
         moves = sorted(timeline['moves'], key=beat_index)
         index = next((i for i, entry in enumerate(moves) if entry['bar'] == args.fit), None)
@@ -693,15 +704,15 @@ def main():
         return
     target = ROOT / track['output'] if args.publish else args.output
     if target is None:
-        build(args.id, timeline, track, crouch_walls=args.crouches)
+        build(args.id, timeline, track, title=title, crouch_walls=args.crouches, source_path=preview)
         return
     scratch_parent = ROOT if args.publish else target.parent
     scratch_parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=scratch_parent, prefix='.chart-build-') as scratch:
         output = Path(scratch) / target.name
         source = Path(scratch) / 'chart.json'
-        failed = build(args.id, timeline, track, output, crouch_walls=args.crouches, source_path=source)
-        if args.publish:
+        failed = build(args.id, timeline, track, output, title=title, crouch_walls=args.crouches, source_path=source)
+        if args.publish or args.variant:
             failed.extend(review_package(output, timeline.get('musicalCues', ())))
             if timeline.get('final') and target.exists():
                 final_guard(args.id, timeline, dance_metrics.load_synth(output), dance_metrics.load_synth(target))
@@ -710,7 +721,9 @@ def main():
         target.parent.mkdir(parents=True, exist_ok=True)
         output.replace(target)
         if args.publish:
-            source.replace(PREP / 'dance' / f'{args.id}.json')
+            source.replace(preview)
+        elif args.variant:
+            shutil.move(source, preview)
         print(f'  {"published" if args.publish else "wrote"} {target}')
 
 
