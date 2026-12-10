@@ -229,3 +229,22 @@ The 981-target, 284-rail Master package passes all 16 cues, the standout peaks, 
 - Package SHA-256 **2ae124c1e85122e19f199f6443e62fac986d6194cd38d52043970bca561288f3**
 - Game import pending.
 - Headset play pending.
+
+## Shooting Superstars
+
+The exact Ogg and matching cover hashes agree with the prepared manifest. The opening hits at 0.424 and 4.265 s match in the filtered waveform. The later push at 150.204 s matches the repeat at 173.245 s. The fuller entrance and later high answer were placed on distinct measured attacks at 23.462 and 39.296 s.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:00.4–0:02.2** and **0:04.2–0:06.0** | Start high with both hands, then curl the leading hand down while the other answers the beat. Repeat the contour with the other lead. |
+| **0:22.95–0:30.3** | Take the wider drop to the left on the fuller entrance. Keep the free hand on the short breakbeat and rap replies, then bring the weight across on the reversal at 28.745 s. |
+| **1:50.7–1:56.4**, **2:29.6–2:31.7** and **2:52.9–2:54.8** | Narrow the voice-led exchange through the break, open up on the late low push, and trade its rail lead on the matched return. The final beat of the return changes direction and releases sooner. |
+
+This was a prepared track with no prior chart. The two prototypes share the same high contact, descent and low release timing. The chosen rail bows outward and leaves the fast right-hand response space. The alternate makes a tighter inside curl. The opening, mirrored hook, rap entry, two full entrances, thin middle, late push and return ran at 1× with hand trails and locally triggered hit sounds. At 195.346 s the last discernible synth tick releases through a short joined rail while the recording fades.
+
+The 822-target, 205-rail Master package passes all 14 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 75.8%. No peak waivers. The change scan finds zero repeated four-bar blocks and leaves nine candidates at 54.47, 76.74, 79.76, 88.19, 92.02, 113.72, 150.21 twice, and 184.78 s. The measured 150.204 s push has a dedicated cue. Verification of rap and synth phrasing by ear is pending.
+
+- Local package **Songs/The White Panda - Shooting Superstars (Master).synth**
+- Package SHA-256 **cf20985d87c2c46b881781cbacc7a8d2b0ece588023f7b32a295c92ad5cfe75c**
+- Game import pending.
+- Headset play pending.

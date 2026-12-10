@@ -1684,6 +1684,48 @@
         }
       ],
       "gridNotes": "The working anchor is the beat near the first verse. The music-video intro has a separate sound-design passage. Vocal caption timecodes indicate phrases and can lead or lag the true attack."
+    },
+    {
+      "videoId": "ho7wc9PGGE0",
+      "source": "https://www.youtube.com/watch?v=ho7wc9PGGE0",
+      "artist": "The White Panda",
+      "title": "Shooting Superstars",
+      "audio": "audio/ho7wc9PGGE0.ogg",
+      "cover": "covers/ho7wc9PGGE0.png",
+      "output": "Songs/The White Panda - Shooting Superstars (Master).synth",
+      "durationSeconds": 200.190862,
+      "sourceDurationSeconds": 200.190862,
+      "sourceStartCutSeconds": 0,
+      "sha256": "2dcca88802566bb72cf0c28360c34347d52bf2afa48ae896f7057b1edc65ffa8",
+      "coverSha256": "567459b12d218a7c444418c42f10bdf7066d65de31e542d27ce642586fdabe07",
+      "bpm": 124.965,
+      "beatAnchorSeconds": 0.412,
+      "explicit": null,
+      "phaseCheckBand": "bass",
+      "gridChecks": [
+        {
+          "startSeconds": 16.24,
+          "endSeconds": 32.24,
+          "matches": 31,
+          "medianOffsetMs": 5.8,
+          "iqrMs": 3.7
+        },
+        {
+          "startSeconds": 88.0,
+          "endSeconds": 104.0,
+          "matches": 33,
+          "medianOffsetMs": -11.6,
+          "iqrMs": 6.1
+        },
+        {
+          "startSeconds": 159.76,
+          "endSeconds": 175.76,
+          "matches": 34,
+          "medianOffsetMs": -7.8,
+          "iqrMs": 8.3
+        }
+      ],
+      "gridNotes": "The opening pulse and longer synth pattern agree near 124.965 BPM. Later sections have weaker onset matches in the same band. Check the bass and backbeat before locking the final phrases."
     }
   ]
 }

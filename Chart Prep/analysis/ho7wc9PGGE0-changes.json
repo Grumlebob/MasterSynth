@@ -1,0 +1,131 @@
+{
+ "version": 2,
+ "audioSha256": "2dcca88802566bb72cf0c28360c34347d52bf2afa48ae896f7057b1edc65ffa8",
+ "bpm": 124.965,
+ "anchor": 0.412,
+ "videoId": "ho7wc9PGGE0",
+ "changes": [
+  {
+   "bar": 7,
+   "time": 13.932,
+   "score": 2.5,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 11,
+   "time": 23.011,
+   "score": 4.32,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 11,
+   "time": 23.452,
+   "score": 5.07,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 12,
+   "time": 23.458,
+   "score": 1.52,
+   "kind": "midrange in, beat in, louder"
+  },
+  {
+   "bar": 28,
+   "time": 54.474,
+   "score": 2.66,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 29,
+   "time": 56.68,
+   "score": 3.26,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 36,
+   "time": 70.147,
+   "score": 2.61,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 39,
+   "time": 76.742,
+   "score": 3.42,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 41,
+   "time": 79.761,
+   "score": 2.75,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 41,
+   "time": 80.573,
+   "score": 2.64,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 45,
+   "time": 88.189,
+   "score": 2.84,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 47,
+   "time": 92.021,
+   "score": 2.56,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 53,
+   "time": 102.47,
+   "score": 2.62,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 58,
+   "time": 112.385,
+   "score": 2.57,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 59,
+   "time": 113.724,
+   "score": 1.05,
+   "kind": "beat out"
+  },
+  {
+   "bar": 77,
+   "time": 150.21,
+   "score": 2.69,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 78,
+   "time": 150.214,
+   "score": 1.42,
+   "kind": "beat in"
+  },
+  {
+   "bar": 96,
+   "time": 184.784,
+   "score": 1.79,
+   "kind": "beat out"
+  }
+ ]
+}
