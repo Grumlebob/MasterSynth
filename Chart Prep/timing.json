@@ -1680,6 +1680,91 @@
       "gridStatus": "waveform-checked for choreography",
       "beatsPerBar": 4,
       "audioName": "Your Lips Are My Cigarette.ogg"
+    },
+    {
+      "videoId": "GY_SePY0EPI",
+      "source": "https://www.youtube.com/watch?v=GY_SePY0EPI",
+      "artist": "Koda",
+      "title": "Outside",
+      "audio": "audio/GY_SePY0EPI.ogg",
+      "output": "Songs/Koda - Outside (Master).synth",
+      "durationSeconds": 133.695986,
+      "sourceDurationSeconds": 133.695986,
+      "sourceStartCutSeconds": 0,
+      "sha256": "e49936c896c413e974eee3904f446bd740119ba0dbbc089d12240daf1e77e23d",
+      "explicit": null,
+      "phaseCheckBand": "hat",
+      "gridChecks": [
+        {
+          "startSeconds": 9.09,
+          "endSeconds": 25.09,
+          "matches": 27,
+          "medianOffsetMs": -0.5,
+          "iqrMs": 2.9
+        },
+        {
+          "startSeconds": 55.5,
+          "endSeconds": 71.5,
+          "matches": 28,
+          "medianOffsetMs": -0.4,
+          "iqrMs": 3.2
+        },
+        {
+          "startSeconds": 101.91,
+          "endSeconds": 117.91,
+          "matches": 27,
+          "medianOffsetMs": -0.0,
+          "iqrMs": 2.9
+        }
+      ],
+      "gridNotes": "Alternating snare and bass support a 103 BPM pulse. The opening bass and repeated pattern suggest this bar phase. Audition the syncopated subdivisions.",
+      "landmarks": [
+        {
+          "seconds": 0.404,
+          "cue": "First low contact"
+        },
+        {
+          "seconds": 19.5,
+          "cue": "Low percussion develops"
+        },
+        {
+          "seconds": 27.3,
+          "cue": "Bass lift"
+        },
+        {
+          "seconds": 40.4,
+          "cue": "Low layer recedes"
+        },
+        {
+          "seconds": 46.5,
+          "cue": "Low-end return"
+        },
+        {
+          "seconds": 66.1,
+          "cue": "Upper layer thins"
+        },
+        {
+          "seconds": 74.7,
+          "cue": "Quieter passage"
+        },
+        {
+          "seconds": 83.8,
+          "cue": "Energy returns"
+        },
+        {
+          "seconds": 102.4,
+          "cue": "Later bass lift"
+        },
+        {
+          "seconds": 121.3,
+          "cue": "Outro thins"
+        }
+      ],
+      "bpm": 103,
+      "beatAnchorSeconds": 0.421,
+      "gridStatus": "waveform-checked for choreography",
+      "beatsPerBar": 4,
+      "audioName": "Outside.ogg"
     }
   ]
 }

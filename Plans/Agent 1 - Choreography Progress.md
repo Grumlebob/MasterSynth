@@ -77,3 +77,13 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. The prepared timing guide, onsets and lyric windows supply cue identities. Listening confirmation remains pending, especially the short vocal group near 0:52.65. The section change tool still flags the 8.25, 87.34 and 90.33 s candidates for review.
 - Game import remains pending. Headset play remains pending. Check 0:00–0:08, both title calls at 0:31.453 and 1:15.249, and the three-contact climb at 0:52.610–0:53.134.
 - Package is `Songs/cursedcry - Your Lips Are My Cigarette (Master).synth`. SHA-256 is `aca91ed4740db63b35a165cc1d080ed5040ee4785f9e5feeac7d36280173cd89`.
+
+## Outside
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline uses 103 BPM at 0.421 s. Prepared phase checks near 0:09, 0:55 and 1:42 measure median offsets within 0.5 ms.
+- The 0.424 s bass step sets up a wide left-center-right sway. The title plants low left at 7.413 s and answers high right at 8.571 s. The return at 54.012 and 55.175 s flips the lead and lifts the second contact. Both a joined first landing and a split first landing played at 1×. The split lets the low hand carry the rail while the other hand answers above it.
+- A low left rail holds the question from 36.826 s. The answer has a separate high right release at 41.486 s. The sparse pocket around 74.984 s narrows the steps and hands off the rail between arms. The title returns at smaller reach at 119.259 and 120.451 s before the final low pulse at 130.319 s.
+- The published Master has 577 targets and 216 rails. It clears ten musical cues, the selected standout peaks, four full-size turn runs and 85.6% strong-hit coverage. The opening travels 1.72 units/s across ten side changes. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared lyric windows and measured onsets. Listening confirmation remains pending. The section change tool still flags the 46.14 s fill, where a peak accent passed the placement check.
+- Game import remains pending. Headset play remains pending. Check 0:07.413–0:08.571, 0:36.826–0:41.486 and 1:14.984–1:18.
+- Package is `Songs/Koda - Outside (Master).synth`. SHA-256 is `dc8d5a1b31046fefd8bcacde8ccb3c4840ccf70cb9c01c4479d46a0df0f5524b`.
