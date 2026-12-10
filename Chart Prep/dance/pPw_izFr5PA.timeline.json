@@ -210,7 +210,10 @@
   {
    "bar": 14,
    "beat": 3,
-   "move": "swoop_rotation"
+   "move": "swoop_rotation",
+   "skip": [
+    1e-06
+   ]
   },
   {
    "bar": 15,
@@ -1609,6 +1612,142 @@
    "hand": "right",
    "gx": 2,
    "gy": -1
+  },
+  {
+   "bar": 14,
+   "beat": 2.9279,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 14,
+     "beat": 3.068525,
+     "gx": 3.878,
+     "gy": 0.355
+    },
+    {
+     "bar": 14,
+     "beat": 3.131025,
+     "gx": 3.736,
+     "gy": -0.473
+    },
+    {
+     "bar": 14,
+     "beat": 3.193525,
+     "gx": 3.536,
+     "gy": -1.375
+    },
+    {
+     "bar": 14,
+     "beat": 3.256025,
+     "gx": 3.252,
+     "gy": -2.189
+    },
+    {
+     "bar": 14,
+     "beat": 3.318526,
+     "gx": 2.839,
+     "gy": -2.794
+    },
+    {
+     "bar": 14,
+     "beat": 3.443525,
+     "gx": 1.518,
+     "gy": -3.519
+    },
+    {
+     "bar": 14,
+     "beat": 3.506025,
+     "gx": 0.802,
+     "gy": -3.744
+    },
+    {
+     "bar": 14,
+     "beat": 3.568525,
+     "gx": 0.23,
+     "gy": -3.914
+    },
+    {
+     "bar": 14,
+     "beat": 3.599775,
+     "gx": 0.0,
+     "gy": -3.99
+    }
+   ]
+  },
+  {
+   "bar": 14,
+   "beat": 2.9279,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 1.77165,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 17,
+   "beat": 4.287275,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 40,
+   "beat": 4.3029,
+   "hand": "left",
+   "gx": 1.3772,
+   "gy": -3.5668,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 2.2404,
+   "hand": "right",
+   "gx": 1.2571,
+   "gy": 4.951,
+   "tap": true
+  },
+  {
+   "bar": 25,
+   "beat": 4.287275,
+   "hand": "left",
+   "gx": -4.7966,
+   "gy": 1.8999,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 3.02165,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 30,
+   "beat": 4.5529,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 24,
+   "beat": 4.3029,
+   "hand": "right",
+   "gx": 3.4468,
+   "gy": -2.1626,
+   "tap": true
   }
  ],
  "walls": [
@@ -1705,7 +1844,7 @@
    "beat": 1.0
   }
  ],
- "status": "Reopened for headset review. The early kick replies and standout peak contacts are preserved. Later drum attacks land during the traveling figures.",
+ "status": "Reopened for headset review. The early kick replies and standout peak contacts are preserved. Later drum attacks land during the traveling figures. Give exposed drums a short contact between the travelling rails and keep the late crossing sequence and the stops open.",
  "musicalCues": [
   {
    "name": "Drum pickup on the late crossing rail",
