@@ -44,3 +44,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - The source reproduces the preview, and the package carries the exact Ogg and song-named art. Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the recovered notes and measured transients. Listening confirmation remains pending.
 - Game import remains pending. Headset play remains pending. Check 0:00–0:08, 0:59.190–1:01.286 and 2:17.328–2:19.428. At the two title runs, feel whether the off-hand reply reads as a separate movement.
 - Package is `Songs/Johnny Orlando - Last Summer (Master).synth`. SHA-256 is `5b230da71fbbc27439f0324142ffb46c1caeab42cffbd5d67e9c082892a8fa19`. The comparison source, preview and package are in the worktree archive under `revisions/agent-1/last-summer/before/`.
+
+## Annie’s Song
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline keeps 147 BPM at 0.9429 s for editor ticks. The waltz and the free phrases use measured elapsed time.
+- The opening guitar bass near 0.938, 2.145 and 3.337 s carries the side changes in threes. The two lighter counts lift the upper hand and release it toward the next bass step. The first eight seconds travel 2.08 units/s across eight side changes.
+- The vocal payoff at 8.935 s begins a three-count hand trade and releases to the left. The reprise at 126.100 s trades the upper hand and opens right. The measured kick response at 126.806 s stays in the chart. Both the recovered centered stacks and the traveling version played at 1×. The traveling version gives the third count a distinct exit.
+- The falling call and reply at 150.443 and 150.663 s now release before the breath. The free pickup at 151.760 s and the low contact at 152.868 s prepare a separate bass step at 153.800 s. The final cadence lands high at 170.592 s, then a soft joined strike at 171.695 s carries a short rail into the remaining decay.
+- The published Master has 880 targets and 224 rails. Both full-size turn runs, all 14 cues and 19 standout peaks pass. Strong-hit coverage is 75.1%. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared timing guide, waveform attacks and recovered cue evidence. Listening confirmation remains pending.
+- Game import remains pending. Headset play remains pending. Check 0:08.935–0:10.1, 2:06.100–2:07.2 and 2:30.443–2:34.239.
+- Package is `Songs/John Denver - Annie's Song (Master).synth`. SHA-256 is `e4f0898077dca59abb2a9fc2fbbf7252fcca3b99ea634ecb1dbd30f954bf49c3`. The comparison source, preview and package are in the worktree archive under `revisions/agent-1/annies-song/before/`.

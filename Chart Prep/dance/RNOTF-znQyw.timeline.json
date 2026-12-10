@@ -17,7 +17,7 @@
   {
    "bar": 4,
    "beat": 3.269895,
-   "name": "First vocal lift"
+   "name": "High vocal pickup and three-count side sweep"
   },
   {
    "bar": 22,
@@ -37,12 +37,12 @@
   {
    "bar": 91,
    "beat": 2.802395,
-   "name": "Free release"
+   "name": "Falling call and answer into the breath"
   },
   {
    "bar": 93,
-   "beat": 3.507245,
-   "name": "Closing waltz restarts"
+   "beat": 3.499895,
+   "name": "Closing waltz: first downbeat after the breath"
   },
   {
    "bar": 102,
@@ -55,164 +55,112 @@
    "name": "Fade release"
   }
  ],
- "moves": [
-  {
-   "bar": 4,
-   "beat": 4.580645,
-   "move": "annie_waltz_cross"
-  },
-  {
-   "bar": 76,
-   "beat": 3.634895,
-   "move": "annie_waltz_cross",
-   "mirror": true
-  }
- ],
+ "moves": [],
  "accents": [
   {
-   "bar": 0,
-   "beat": 1.0,
+   "bar": -1,
+   "beat": 4.98775,
    "hand": "left",
-   "gx": -5.0,
-   "gy": 0.0
+   "gx": -5,
+   "gy": 0
   },
   {
-   "bar": 0,
-   "beat": 1.0,
+   "bar": -1,
+   "beat": 4.98775,
    "hand": "right",
-   "gx": -3.0,
-   "gy": 0.0
-  },
-  {
-   "bar": 0,
-   "beat": 1.488775,
-   "hand": "left",
-   "gx": 0.0,
-   "gy": -3.0
+   "gx": -2.75,
+   "gy": -0.45
   },
   {
    "bar": 0,
    "beat": 1.488775,
    "hand": "right",
-   "gx": 0.0,
-   "gy": 5.0
+   "gx": -1.6,
+   "gy": 3.8
   },
   {
    "bar": 0,
    "beat": 1.977795,
    "hand": "left",
-   "gx": 3.0,
-   "gy": 0.0
-  },
-  {
-   "bar": 0,
-   "beat": 1.977795,
-   "hand": "right",
-   "gx": 4.643524195107269,
-   "gy": 0.35647580489273073
+   "gx": -4.1,
+   "gy": 2.1
   },
   {
    "bar": 0,
    "beat": 2.46657,
+   "hand": "right",
+   "gx": -1.9,
+   "gy": 1.1
+  },
+  {
+   "bar": 0,
+   "beat": 2.955345,
    "hand": "left",
-   "gx": 0.0,
-   "gy": 5.0
-  },
-  {
-   "bar": 0,
-   "beat": 2.46657,
-   "hand": "right",
-   "gx": 0.0,
-   "gy": -3.0
+   "gx": -3.4,
+   "gy": -2.2
   },
   {
    "bar": 0,
    "beat": 2.955345,
    "hand": "right",
-   "gx": 4.640848945576481,
-   "gy": 1.6417509455604722,
-   "rail": [
-    {
-     "bar": 0,
-     "beat": 3.2031574800000002,
-     "gx": 5.1171189032629165,
-     "gy": 0.9822929036061243
-    },
-    {
-     "bar": 0,
-     "beat": 3.4509699599999997,
-     "gx": 5.445548860949353,
-     "gy": -0.13636513834822367
-    },
-    {
-     "bar": 0,
-     "beat": 3.68226084,
-     "gx": 5.619848945576481,
-     "gy": -1.5942490544395278
-    }
-   ]
+   "gx": -0.75,
+   "gy": -0.9
   },
   {
    "bar": 0,
-   "beat": 3.93314,
+   "beat": 3.94539,
    "hand": "left",
-   "gx": 3.95,
-   "gy": -1.975
+   "gx": 2.55,
+   "gy": -2.1
   },
   {
    "bar": 0,
-   "beat": 3.95787,
+   "beat": 3.94539,
    "hand": "right",
-   "gx": 5.9,
-   "gy": -1.975,
-   "rail": [
-    {
-     "bar": 0,
-     "beat": 4.205681520000001,
-     "gx": 2.725884462886537,
-     "gy": -1.6569819484023482
-    },
-    {
-     "bar": 0,
-     "beat": 4.45349592,
-     "gx": 0.734491710857694,
-     "gy": -0.04424608427044241
-    },
-    {
-     "bar": 0,
-     "beat": 4.6847867999999995,
-     "gx": 0.042,
-     "gy": 2.626
-    }
-   ]
+   "gx": 5.2,
+   "gy": -0.55
   },
   {
    "bar": 0,
-   "beat": 4.942246,
+   "beat": 4.42216,
+   "hand": "left",
+   "gx": 0.85,
+   "gy": -0.75
+  },
+  {
+   "bar": 0,
+   "beat": 4.910935,
    "hand": "right",
-   "gx": 0.0,
-   "gy": 4.023
+   "gx": 4.15,
+   "gy": 4.35
+  },
+  {
+   "bar": 1,
+   "beat": 1.399955,
+   "hand": "left",
+   "gx": 1.8,
+   "gy": 2.2
   },
   {
    "bar": 1,
    "beat": 1.88873,
-   "hand": "left",
-   "gx": -4.974,
-   "gy": 1.975
-  },
-  {
-   "bar": 1,
-   "beat": 2.867505,
-   "hand": "left",
-   "gx": 3.0,
-   "gy": 0.0
-  },
-  {
-   "bar": 1,
-   "beat": 2.867505,
    "hand": "right",
-   "gx": 5.0,
-   "gy": 0.0
+   "gx": 2.6,
+   "gy": 0.25
+  },
+  {
+   "bar": 1,
+   "beat": 2.866525,
+   "hand": "left",
+   "gx": -5.0,
+   "gy": -0.8
+  },
+  {
+   "bar": 1,
+   "beat": 2.866525,
+   "hand": "right",
+   "gx": -2.45,
+   "gy": 0.5
   },
   {
    "bar": 1,
@@ -537,6 +485,83 @@
    "hand": "left",
    "gx": 0.0,
    "gy": 2.999
+  },
+  {
+   "bar": 4,
+   "beat": 4.580645,
+   "hand": "both",
+   "gx": 0,
+   "gy": 4
+  },
+  {
+   "bar": 5,
+   "beat": 1.0806459,
+   "hand": "left",
+   "gx": 1,
+   "gy": 4.85
+  },
+  {
+   "bar": 5,
+   "beat": 1.0806459,
+   "hand": "right",
+   "gx": 0,
+   "gy": -0.75
+  },
+  {
+   "bar": 5,
+   "beat": 1.545945,
+   "hand": "left",
+   "gx": 0.5,
+   "gy": -0.65,
+   "rail": [
+    {
+     "bar": 5,
+     "beat": 1.815445,
+     "gx": -0.95,
+     "gy": 0.5
+    },
+    {
+     "bar": 5,
+     "beat": 2.126595,
+     "gx": -2.1,
+     "gy": 1.4
+    }
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 1.545945,
+   "hand": "right",
+   "gx": -0.5,
+   "gy": 4.55,
+   "rail": [
+    {
+     "bar": 5,
+     "beat": 1.805645,
+     "gx": 0.65,
+     "gy": 3.7
+    },
+    {
+     "bar": 5,
+     "beat": 2.089845,
+     "gx": -0.7,
+     "gy": 2.6
+    }
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 2.498995,
+   "hand": "left",
+   "gx": -2,
+   "gy": 4.45
+  },
+  {
+   "bar": 5,
+   "beat": 2.498995,
+   "hand": "right",
+   "gx": -2,
+   "gy": -0.95
   },
   {
    "bar": 5,
@@ -7723,11 +7748,88 @@
    "gy": 0
   },
   {
+   "bar": 76,
+   "beat": 3.634895,
+   "hand": "both",
+   "gx": 0,
+   "gy": 4
+  },
+  {
+   "bar": 76,
+   "beat": 4.1348959,
+   "hand": "right",
+   "gx": -1,
+   "gy": 4.85
+  },
+  {
+   "bar": 76,
+   "beat": 4.1348959,
+   "hand": "left",
+   "gx": 0,
+   "gy": -0.75
+  },
+  {
+   "bar": 76,
+   "beat": 4.668795,
+   "hand": "right",
+   "gx": -0.5,
+   "gy": -0.65,
+   "rail": [
+    {
+     "bar": 76,
+     "beat": 4.948095,
+     "gx": 0.95,
+     "gy": 0.5
+    },
+    {
+     "bar": 77,
+     "beat": 1.237195,
+     "gx": 2.1,
+     "gy": 1.4
+    }
+   ]
+  },
+  {
+   "bar": 76,
+   "beat": 4.668795,
+   "hand": "left",
+   "gx": 0.5,
+   "gy": 4.55,
+   "rail": [
+    {
+     "bar": 76,
+     "beat": 4.884395,
+     "gx": -0.1,
+     "gy": 3.6
+    },
+    {
+     "bar": 77,
+     "beat": 1.097545,
+     "gx": 0.72,
+     "gy": 2.8
+    }
+   ]
+  },
+  {
    "bar": 77,
    "beat": 1.364595,
    "hand": "left",
    "gx": 1.0,
    "gy": 2.0
+  },
+  {
+   "bar": 77,
+   "beat": 1.673295,
+   "hand": "right",
+   "gx": 2.4,
+   "gy": 4.6
+  },
+  {
+   "bar": 77,
+   "beat": 1.673295,
+   "hand": "left",
+   "gx": 2.4,
+   "gy": -0.5
   },
   {
    "bar": 77,
@@ -8826,21 +8928,15 @@
    "rail": [
     {
      "bar": 91,
-     "beat": 4.148072200000001,
-     "gx": -3.325344545454544,
-     "gy": 0.5695745454545458
+     "beat": 3.696645,
+     "gx": -4.55,
+     "gy": -2.2
     },
     {
-     "bar": 92,
-     "beat": 1.0208994000000189,
-     "gx": -1.2006890909090888,
-     "gy": 1.4551490909090918
-    },
-    {
-     "bar": 92,
-     "beat": 1.8355381200000238,
-     "gx": 1.213,
-     "gy": 0.688
+     "bar": 91,
+     "beat": 4.394895,
+     "gx": -2.75,
+     "gy": -2.85
     }
    ]
   },
@@ -8853,21 +8949,15 @@
    "rail": [
     {
      "bar": 91,
-     "beat": 4.644736200000011,
-     "gx": 0.073295454545453,
-     "gy": 3.3638109090909087
+     "beat": 4.260145,
+     "gx": 0.4,
+     "gy": 2.35
     },
     {
-     "bar": 92,
-     "beat": 1.4752273999999943,
-     "gx": 1.534590909090906,
-     "gy": 3.8073418181818175
-    },
-    {
-     "bar": 92,
-     "beat": 2.2503525199999785,
-     "gx": 3.227,
-     "gy": 3.371
+     "bar": 91,
+     "beat": 4.833445,
+     "gx": 1.45,
+     "gy": 0.35
     }
    ]
   },
@@ -8875,15 +8965,15 @@
    "bar": 92,
    "beat": 2.501895,
    "hand": "left",
-   "gx": 2.341,
-   "gy": 0.0
+   "gx": 1.95,
+   "gy": -0.6
   },
   {
    "bar": 92,
    "beat": 2.893895,
    "hand": "right",
-   "gx": 4.023,
-   "gy": 2.999,
+   "gx": 4.0,
+   "gy": 3.15,
    "rail": [
     {
      "bar": 92,
@@ -8914,66 +9004,52 @@
   },
   {
    "bar": 93,
-   "beat": 3.507735,
+   "beat": 3.499895,
    "hand": "left",
    "gx": -5.0,
    "gy": 0.0
   },
   {
    "bar": 93,
-   "beat": 3.507735,
+   "beat": 3.499895,
    "hand": "right",
    "gx": -3.0,
    "gy": 0.0
   },
   {
    "bar": 93,
-   "beat": 4.034485,
+   "beat": 4.051145,
    "hand": "left",
-   "gx": 0.0,
-   "gy": -3.0
+   "gx": -3.9,
+   "gy": -2.7
   },
   {
    "bar": 93,
-   "beat": 4.034485,
+   "beat": 4.575445,
+   "hand": "left",
+   "gx": -2.75,
+   "gy": -0.6
+  },
+  {
+   "bar": 93,
+   "beat": 4.575445,
    "hand": "right",
-   "gx": 0.0,
-   "gy": 5.0
-  },
-  {
-   "bar": 93,
-   "beat": 4.55707,
-   "hand": "left",
-   "gx": 3.0,
-   "gy": 0.0
-  },
-  {
-   "bar": 93,
-   "beat": 4.55707,
-   "hand": "right",
-   "gx": 4.962420559848767,
-   "gy": 0.037579440151232754
-  },
-  {
-   "bar": 94,
-   "beat": 1.07549,
-   "hand": "left",
-   "gx": 0.0,
-   "gy": 5.0
+   "gx": -0.95,
+   "gy": 4.3
   },
   {
    "bar": 94,
    "beat": 1.07549,
    "hand": "right",
-   "gx": 0.0,
-   "gy": -3.0
+   "gx": 0.75,
+   "gy": 2
   },
   {
    "bar": 94,
    "beat": 1.592685,
    "hand": "right",
-   "gx": 4.910823674870668,
-   "gy": 1.9118050908656286,
+   "gx": 3.45,
+   "gy": 1.6,
    "rail": [
     {
      "bar": 94,
@@ -9930,22 +10006,22 @@
    "gy": -1.975,
    "rail": [
     {
-     "bar": 105,
-     "beat": 1.9416049999999814,
-     "gx": 0.7511271497584546,
-     "gy": -0.10104695652173978
+     "bar": 104,
+     "beat": 4.491695,
+     "gx": -0.95,
+     "gy": -1.7
     },
     {
      "bar": 105,
-     "beat": 4.293604999999957,
-     "gx": 1.344143574879228,
-     "gy": -2.2480034782608707
+     "beat": 1.525595,
+     "gx": -1.35,
+     "gy": -2.35
     },
     {
-     "bar": 106,
-     "beat": 2.645605000000046,
-     "gx": 1.609,
-     "gy": -3.658
+     "bar": 105,
+     "beat": 2.221395,
+     "gx": -1.4,
+     "gy": -2.8
     }
    ]
   }
@@ -10013,6 +10089,12 @@
    "minY": -0.4
   },
   {
+   "name": "First downbeat of the closing waltz",
+   "time": 153.8,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "Closing phrase lift",
    "time": 158.809,
    "hand": "right",
@@ -10041,5 +10123,6 @@
    "minY": -0.4
   }
  ],
- "meterNote": "Three-beat waltz figures are mapped through the measured elapsed-time guide; the affine 147 BPM grid is an editor coordinate frame."
+ "meterNote": "Three-beat waltz figures are mapped through the measured elapsed-time guide; the affine 147 BPM grid is an editor coordinate frame.",
+ "status": "Agent 1 rework. Bass attacks carry the first weight transfers. The vocal pickup opens into a three-count side sweep and the reprise trades the upper hand. A falling handoff releases before the breath, followed by a closing bass step."
 }
