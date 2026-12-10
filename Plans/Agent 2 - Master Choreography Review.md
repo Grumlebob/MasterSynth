@@ -96,3 +96,22 @@ The 1,122-target, 490-rail Master package passes all 14 cues, the standout peaks
 - Package SHA-256 `913cbffc65bf8f1e29191430cb24c2a20c4e0e532173cdecfe9610ea54e90297`
 - Game import pending.
 - Headset play pending.
+
+## We Own It
+
+The prepared Ogg and matching cover match their manifest hashes. The local voice and drum bands place the joined title attacks at 64.957, 120.776, 187.050 and 214.956 s. The first return falls 80 beats after the first title on the 86 BPM editor grid.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:02.991–0:05.781** and **0:44.153–0:49.607** | Steer low with one hand while the other answers near shoulder height. The chorus pickup uses a longer waist-level sweep and a short raised answer. |
+| **1:04.254–1:06.000** and **1:59.379–2:01.813** | Pull in low, then put the joined title well outside at 64.957 s. Cut up with the right. On the return the joined hands step right at 120.776 s, with a shorter release into a left-hand answer. |
+| **3:06.479–3:08.796**, **3:20.305–3:22.679** and **3:34.386–3:35.306** | The closing title steps left at 187.050 s and the voices trade high and low contacts through the answer run. The last joined title takes the widest low landing at 214.956 s. |
+
+The recovered title landed near center. Both prototypes use the same timed contact. The selected wider position makes the weight transfer visible and leaves a distinct diagonal for the answer in the 1× trajectory preview. The final drum reply at 223.178 s releases into the decay. The opening, pickup, title, both returns, closing exchange and finish ran at 1× with hand trails and locally triggered hit sounds.
+
+The 825-target, 287-rail Master package passes all 14 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 85.8%. No peak waivers. The change scan flags 8.44, 11.21, 23.24, 78.21, 86.56, 111.69 and 111.70 s. Verification of the vocal stresses by ear is pending.
+
+- Local package `Songs/2 Chainz & Wiz Khalifa - We Own It (Fast & Furious) (Master).synth`
+- Package SHA-256 `73c03a06f9d3dcc0806dcee4900f218fba3de2dffcf113d205807991fc372889`
+- Game import pending.
+- Headset play pending.
