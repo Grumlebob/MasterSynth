@@ -120,3 +120,13 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. The prepared lyric windows and measured onsets supply cue identities. Listening confirmation remains pending, particularly the closing calls. The section change tool still flags the texture change near 151.18 s.
 - Game import remains pending. Headset play remains pending. Check 0:11.040 and 0:16.148, the rise and title at 0:35.820–0:41.735, and the closing sequence at 2:27.375–2:32.020.
 - Package is `Songs/Phil Collins - Son of Man (Master).synth`. SHA-256 is `ee482f4358e65fd4925618614a7131742a1b9c53a376a6b4f2bbc207c7bb0fde`.
+
+## I Dare You
+
+- The opening gives each hand a separate high and low reach. The first eight seconds travel 1.95 units/s across six side changes.
+- The vocal curve climbs on the right at 38.607 s, then both hands join at 39.565 s on the open side of a wall. It returns on the left at 114.804 s and joins on the opposite side at 115.757 s. The chosen and alternate shapes played at 1×. The recovered scoops at 55.759 and 173.855 s still fit the longer notes.
+- The bridge passes its rising rail from right to left around 130.044–131.531 s. An upper reach at 152.424 s prepares the overhead join at 152.898 s. A high snare at 186.237 s marks the late transition.
+- The published Master has 1,014 targets and 364 rails. It clears nine checked cues, five full-size rotation runs and all applicable gates. Strong-hit coverage increases from 78.7% to 84.9%. Eighteen taps fit the free hand without splitting an existing rail. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. Listening confirmation remains pending. The section change tool leaves eight candidates for follow-up, including the texture change at 138.14 s and the late change at 208.54 s.
+- Game import remains pending. Headset play remains pending. Check 0:38.607 and 1:54.804, the bridge at 2:10–2:12, the join at 2:32.898 and the late snare at 3:06.237.
+- Package is `Songs/The xx - I Dare You (Master).synth`. SHA-256 is `2eac205fcfcfd818677b0322cb02fe963b3821f5a6af7abcea972487d4dbe7c5`.
