@@ -9,7 +9,7 @@
  "bounce": 1.72,
  "useMoveWalls": false,
  "useCrouchWalls": false,
- "status": "The title steps sideways and points high. The recurring synth curls out of the same low contact, with a wider late answer.",
+ "status": "The title steps sideways and points high. The recurring synth curls out of the same low contact, with a wider late answer. Trade a grounded drum step under the wide synth curl and keep the high travelling title point clear.",
  "sections": [
   {
    "bar": -8,
@@ -235,7 +235,8 @@
    "move": "rail_rebound",
    "skip": [
     0.0,
-    1.5
+    1.5,
+    3.25
    ]
   },
   {
@@ -339,7 +340,11 @@
   {
    "bar": 45,
    "beat": 1.062,
-   "move": "rail_rebound"
+   "move": "rail_rebound",
+   "skip": [
+    2.75,
+    3.25
+   ]
   },
   {
    "bar": 46,
@@ -594,7 +599,7 @@
  "accents": [
   {
    "bar": -8,
-   "beat": 1.5661388,
+   "beat": 1.719464,
    "hand": "right",
    "gx": -2.25,
    "gy": -1.7
@@ -1709,7 +1714,7 @@
   },
   {
    "bar": 24,
-   "beat": 1.544,
+   "beat": 1.719464,
    "hand": "right",
    "gx": 3.65,
    "gy": -2.25
@@ -2643,7 +2648,7 @@
   },
   {
    "bar": 39,
-   "beat": 3.918096,
+   "beat": 4.063214,
    "hand": "right",
    "gx": 2.45,
    "gy": -2.3
@@ -4033,14 +4038,14 @@
   },
   {
    "bar": 64,
-   "beat": 2.1959007,
+   "beat": 2.031964,
    "hand": "left",
    "gx": -1.85,
    "gy": -1.15
   },
   {
    "bar": 64,
-   "beat": 2.1959007,
+   "beat": 2.031964,
    "hand": "right",
    "gx": 0.65,
    "gy": 1.2
@@ -7275,6 +7280,102 @@
      "gy": -1.8
     }
    ]
+  },
+  {
+   "bar": 45,
+   "beat": 4.500714,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 20,
+   "beat": 4.500714,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 45,
+   "beat": 3.985089,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 72,
+   "beat": 1.500714,
+   "hand": "right",
+   "gx": -0.5129,
+   "gy": -3.4792,
+   "tap": true
+  },
+  {
+   "bar": 111,
+   "beat": 1.000714,
+   "hand": "left",
+   "gx": -3.5508,
+   "gy": -0.6978,
+   "tap": true
+  },
+  {
+   "bar": 39,
+   "beat": 2.985089,
+   "hand": "right",
+   "gx": 2.5344,
+   "gy": 0.376,
+   "tap": true
+  },
+  {
+   "bar": 23,
+   "beat": 4.656964,
+   "hand": "left",
+   "gx": -2.2336,
+   "gy": -1.2323,
+   "tap": true
+  },
+  {
+   "bar": 41,
+   "beat": 2.985089,
+   "hand": "right",
+   "gx": -1.6869,
+   "gy": 0.1403,
+   "tap": true
+  },
+  {
+   "bar": 67,
+   "beat": 4.672589,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 111,
+   "beat": 3.000714,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 68,
+   "beat": 2.985089,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 39,
+   "beat": 1.000714,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 3.0,
+   "tap": true
   }
  ],
  "walls": [],
