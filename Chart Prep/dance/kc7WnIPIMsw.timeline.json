@@ -141,7 +141,10 @@
   {
    "bar": 13,
    "beat": 1.0,
-   "move": "fist_pump"
+   "move": "fist_pump",
+   "skip": [
+    3.499999
+   ]
   },
   {
    "bar": 14,
@@ -892,6 +895,14 @@
    "hand": "left",
    "gx": -1,
    "gy": -0.7
+  },
+  {
+   "bar": 13,
+   "beat": 4.499999,
+   "hand": "right",
+   "gx": 3.5,
+   "gy": 3.0,
+   "tap": true
   },
   {
    "bar": 30,
@@ -2285,5 +2296,5 @@
    "minY": 0.1
   }
  ],
- "status": "Agent 1 rework. A vocal pickup prepares the first low side landing, the title returns with the other hand rising, and two bass entrances use the same staggered stack with opposite upper hands. The low break opens into a pendulum, followed by a two-hand wind-down."
+ "status": "Agent 1 rework. A vocal pickup prepares the first low side landing, the title returns with the other hand rising, and two bass entrances use the same staggered stack with opposite upper hands. The low break opens into a pendulum, followed by a two-hand wind-down. Give the upper reply one lead hand before the joined snare."
 }
