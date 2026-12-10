@@ -52,7 +52,9 @@ The rounds are in the order the user played them. All dates are 2026.
 - **One change since the played build:** the crooked `compact_roll` windmills at 1:07.7 and 1:38.2 became `double_windmill` when the crooked moves were removed from the library.
 - **Waivers:** the plain-pair, figure and yellow gates, because the user liked it as it is.
 
-## Beggin' (`zrFI2gJSuwA`), final
+## Beggin' (`zrFI2gJSuwA`), reopened
+
+- **Dec 10, reopened.** Strong-hit coverage rose from 281/371 (75.7%) to 304/371 (81.9%). The late hook opens out at 3:04.865 with a right-hand offbeat, a left-hand answer, and a paired rebound at 3:07.654 before the next joined vocal. All 40 yellow BEG targets and the three reaching rails from Dec 9 remain. The export passes all 49 musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Added or reshaped reaching rails at 0:34.405, 1:18.591 and 2:25.568. The recurring midrange attacks and the 40 existing joined BEG cues guided the placement. All 40 cues pass on the export. Density remains 5.50 targets/s, and the variety scan found no three-bar run of one gesture. Check the sung phrasing at song speed in the headset.
 
@@ -71,7 +73,9 @@ The rounds are in the order the user played them. All dates are 2026.
 - **Round 4:** make it final, "really nice and clean". Keep it difficult, and "give them a bit juice" if they feel too samey.
 - **What we learned:** the fourth build's rail splits left 13 rails shorter than ⅛ beat. Two fell below the cutoff only after rounding. `recraft.drop_stubs()` now uses the exported tick lengths.
 
-## Yale Yale (`mHodVJy4eXQ`), final
+## Yale Yale (`mHodVJy4eXQ`), reopened
+
+- **Dec 10, reopened.** Strong-hit coverage rose from 149/187 (79.7%) to 160/187 (85.6%). The four yellow swing targets at 1:21.410, 1:21.904, 1:22.383 and 1:22.862 now land on the offbeats. The last left reach comes in slightly to set up the next right-hand sweep. The opening dodges, high chant, pre-drop suspension and 1:42.188 flap remain. The export passes all seven musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Published the 1:42.188 flap fix. At 2:07.326, the right hand rises and the left stays near its reset before the fist pump. Removed both rail stubs. The opening gets right, left and right dodges at 0:03.816, 0:05.735 and 0:08.885. The played high chant at 0:13.5 stays in place. The late yellow run opens into a broader arc around 1:54. The calm pre-drop keeps its suspension and marks three audible attacks at 1:28.654, 1:29.132 and 1:29.492.
 
@@ -176,13 +180,15 @@ The rounds are in the order the user played them. All dates are 2026.
   - The drop opens with a yellow peak target at 0:38.20, then `hip_sweep`.
 - **System finding:** the same calm `suspended_wave` → `side_lift` pair, with identical targets, comes before a drop in Whine Dat (bar 14), Yale Yale (bar 22) and Hustlin' Pirates (bar 29). The build-ups follow a template, not their songs. Check every build against its music, especially the snare rolls, kick bursts and stops.
 
-## Water (`6IePXKswTmU`), final
+## Water (`6IePXKswTmU`), reopened
+
+- **Dec 10, reopened.** Strong-hit coverage rose from 86/167 (51.5%) to 140/167 (83.8%). The side-step pickups at 0:59.984 and 2:26.542 and the crossed pickups at 1:07.856 and 2:34.414 mirror each other on the drum attacks. New contacts follow the existing paths through the rail phrases, and the 0:50.795 snare fix and straight windmills carry over. Figures cover 20.05% and rail-only windows fell from 14.40% to 9.69%. The strong-hit, figure and rail-only waivers are cleared. The plain-pair and yellow waivers keep the played pair steps and separate hand routes. The export passes all ten musical cues and the movement audit. Previewed against the prepared recording at 1×. Game import and headset play are pending.
 
 - **Dec 9, final pass — Done.** Retimed a left target from 0:50.779 to 0:50.794 for the snare at 0:50.795. Package comparison found one target changed. The choreography, waivers and straight windmills carry over from round 4. Their musical fit is pending headset confirmation.
 
 - **Dec 9, start:** "Same with Water as Too Easy, I like it, clean it up."
 - **Round 3:** "I don't like those windmills that are not directly bottom top and are crooked." The user then said: "All those crooked windmills, remove that move from our library." → Done: `shoulder_roll`, `shoulder_roll_trip`, `center_propeller` and `compact_roll` were removed and replaced.
-- **Waivers:** the figure, yellow, rail-only and strong-hit gates.
+- **Prior waivers:** plain pairs, figures, yellow targets, rail-only windows and strong hits.
 - Not replayed since then.
 - **Round 4:** "We should also cleanup Water and finalize it." → See the final pass above.
 

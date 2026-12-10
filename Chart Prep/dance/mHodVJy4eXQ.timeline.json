@@ -1,9 +1,5 @@
 {
  "videoId": "mHodVJy4eXQ",
- "final": {
-  "date": "2026-12-09",
-  "reason": "Round 4 final pass: compact peak answers, clean rails, opening chant dodges and a late yellow variation."
- },
  "bpm": 124.1,
  "anchor": 44.412,
  "feel": "straight",
@@ -221,13 +217,19 @@
    "bar": -2,
    "beat": 1,
    "move": "lateral_sweep",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.5
+   ]
   },
   {
    "bar": -1,
    "beat": 1,
    "move": "skate_turn",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.750001
+   ]
   },
   {
    "bar": 0,
@@ -390,7 +392,13 @@
   {
    "bar": 19,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "yellow_swing",
+   "skip": [
+    0,
+    1,
+    2,
+    3
+   ]
   },
   {
    "bar": 20,
@@ -580,7 +588,10 @@
   {
    "bar": 46,
    "beat": 1,
-   "move": "duck_step"
+   "move": "duck_step",
+   "skip": [
+    1.499999
+   ]
   },
   {
    "bar": 47,
@@ -2278,39 +2289,9 @@
     },
     {
      "bar": 48,
-     "beat": 3.813055,
-     "gx": -1.396,
-     "gy": -0.842
-    },
-    {
-     "bar": 48,
-     "beat": 3.875556,
-     "gx": -0.842,
-     "gy": -0.403
-    },
-    {
-     "bar": 48,
-     "beat": 4.000556,
-     "gx": 0.002,
-     "gy": -0.001
-    },
-    {
-     "bar": 48,
-     "beat": 4.125555,
-     "gx": 0.387,
-     "gy": -0.307
-    },
-    {
-     "bar": 48,
-     "beat": 4.250555,
-     "gx": 0.616,
-     "gy": -0.911
-    },
-    {
-     "bar": 48,
-     "beat": 4.280555,
-     "gx": 0.675,
-     "gy": -1.025
+     "beat": 3.79618,
+     "gx": -1.547,
+     "gy": -0.968
     }
    ]
   },
@@ -2653,6 +2634,278 @@
    "hand": "both",
    "gx": -4,
    "gy": -0.35
+  },
+  {
+   "bar": -2,
+   "beat": 1.5,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": -2,
+     "beat": 1.563055,
+     "gx": 0.842,
+     "gy": -0.146
+    },
+    {
+     "bar": -2,
+     "beat": 1.688055,
+     "gx": 0.294,
+     "gy": -0.913
+    },
+    {
+     "bar": -2,
+     "beat": 1.750556,
+     "gx": -0.069,
+     "gy": -1.489
+    },
+    {
+     "bar": -2,
+     "beat": 1.875556,
+     "gx": -0.846,
+     "gy": -2.552
+    },
+    {
+     "bar": -2,
+     "beat": 2.000555,
+     "gx": -1.545,
+     "gy": -2.843
+    },
+    {
+     "bar": -2,
+     "beat": 2.125555,
+     "gx": -2.099,
+     "gy": -2.031
+    },
+    {
+     "bar": -2,
+     "beat": 2.188056,
+     "gx": -2.325,
+     "gy": -1.364
+    },
+    {
+     "bar": -2,
+     "beat": 2.313056,
+     "gx": -2.738,
+     "gy": 0.002
+    },
+    {
+     "bar": -2,
+     "beat": 2.438055,
+     "gx": -3.29,
+     "gy": 0.881
+    },
+    {
+     "bar": -2,
+     "beat": 2.563055,
+     "gx": -3.977,
+     "gy": 1.105
+    },
+    {
+     "bar": -2,
+     "beat": 2.625556,
+     "gx": -4.271,
+     "gy": 1.166
+    },
+    {
+     "bar": -2,
+     "beat": 2.688055,
+     "gx": -4.5,
+     "gy": 1.33
+    }
+   ]
+  },
+  {
+   "bar": -2,
+   "beat": 1.5,
+   "hand": "right",
+   "gx": 3.0,
+   "gy": -3.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": -2,
+     "beat": 1.563055,
+     "gx": 2.87,
+     "gy": -3.003
+    },
+    {
+     "bar": -2,
+     "beat": 1.688055,
+     "gx": 2.579,
+     "gy": -2.709
+    },
+    {
+     "bar": -2,
+     "beat": 1.750556,
+     "gx": 2.448,
+     "gy": -2.37
+    },
+    {
+     "bar": -2,
+     "beat": 1.875556,
+     "gx": 2.173,
+     "gy": -1.486
+    },
+    {
+     "bar": -2,
+     "beat": 1.999305,
+     "gx": 1.751,
+     "gy": -0.748
+    }
+   ]
+  },
+  {
+   "bar": -2,
+   "beat": 2.219305,
+   "hand": "right",
+   "gx": 0.335,
+   "gy": -0.872,
+   "tap": true,
+   "rail": [
+    {
+     "bar": -2,
+     "beat": 2.250555,
+     "gx": 0.103,
+     "gy": -0.998
+    },
+    {
+     "bar": -2,
+     "beat": 2.313056,
+     "gx": -0.362,
+     "gy": -1.279
+    },
+    {
+     "bar": -2,
+     "beat": 2.438055,
+     "gx": -1.242,
+     "gy": -1.606
+    },
+    {
+     "bar": -2,
+     "beat": 2.563055,
+     "gx": -1.939,
+     "gy": -1.414
+    },
+    {
+     "bar": -2,
+     "beat": 2.625556,
+     "gx": -2.222,
+     "gy": -1.312
+    },
+    {
+     "bar": -2,
+     "beat": 2.688055,
+     "gx": -2.5,
+     "gy": -1.33
+    }
+   ]
+  },
+  {
+   "bar": 48,
+   "beat": 4.01618,
+   "hand": "left",
+   "gx": 0.06,
+   "gy": -0.023,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 48,
+     "beat": 4.063054,
+     "gx": 0.233,
+     "gy": -0.091
+    },
+    {
+     "bar": 48,
+     "beat": 4.125555,
+     "gx": 0.387,
+     "gy": -0.307
+    },
+    {
+     "bar": 48,
+     "beat": 4.266179,
+     "gx": 0.675,
+     "gy": -1.025
+    }
+   ]
+  },
+  {
+   "bar": 44,
+   "beat": 2.250555,
+   "hand": "right",
+   "gx": 2.494,
+   "gy": -2.004,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 1.531805,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 0.254,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 2.29743,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 46,
+   "beat": 2.29743,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 20,
+   "beat": 3.531805,
+   "hand": "left",
+   "gx": -1.659,
+   "gy": 0.532,
+   "tap": true
+  },
+  {
+   "bar": -1,
+   "beat": 1.875555,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 19,
+   "beat": 1.524197,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4
+  },
+  {
+   "bar": 19,
+   "beat": 2.545953,
+   "hand": "both",
+   "gx": 5,
+   "gy": 4
+  },
+  {
+   "bar": 19,
+   "beat": 3.536685,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4
+  },
+  {
+   "bar": 19,
+   "beat": 4.527417,
+   "hand": "both",
+   "gx": -2.9,
+   "gy": 2.8
   }
  ],
  "walls": [
@@ -2769,6 +3022,20 @@
    "time": 8.885,
    "hand": "right",
    "kind": "dodge"
+  },
+  {
+   "name": "Pre-break kick: joined left landing of the yellow swing",
+   "time": 82.862,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined",
+   "minY": 0.31
+  },
+  {
+   "name": "Finale: right hand leads into the windmill stack",
+   "time": 130.109,
+   "hand": "right",
+   "kind": "hit"
   }
  ]
 }
