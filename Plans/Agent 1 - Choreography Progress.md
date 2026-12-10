@@ -141,3 +141,17 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. The section change tool still flags 0:37.48, 0:52.11 and 1:29.91. The latter two have local accents that pass the cue checks. Listening confirmation remains pending.
 - Game import remains pending. Headset play remains pending. Check the cross-and-duck returns at 1:03–1:10, 2:03–2:10 and 4:03–4:10. Compare the instrumental at 2:40 and 3:00 with the riff and vocal handoff at 3:35–3:42.
 - Package is `Songs/Sebastian Gampl - Under Control (Master).synth`. SHA-256 is `4fae19e2affb30df83add4d28d29fa184c3875590df460dba6ffd5a5cf6724fd`.
+
+## Reopened charts
+
+The user reopened BLKKK SKKKN HEAD, Beggin', Yale Yale, GOOBA and Water on December 10. The five revised packages preserve every previously covered strong hit. Their song records in songCorrections.md give the moves and headset checkpoints.
+
+| Chart | Strong-hit coverage | Branch and commit |
+| --- | ---: | --- |
+| BLKKK SKKKN HEAD | 75.4% → 83.1% | `charts/choreography-1` · `3ce4140` |
+| Beggin' | 75.7% → 81.9% | `charts/choreography-2-reopened` · `b1d81e0` |
+| Yale Yale | 79.7% → 85.6% | `charts/choreography-2-reopened` · `0f8e87d` |
+| GOOBA | 81.5% → 86.7% | `charts/choreography-1` · `5032808` |
+| Water | 51.5% → 83.8% | `charts/choreography-2-reopened` · `3d378ff` |
+
+The local packages are in `Songs/` in each worktree. The earlier charts are in the worktrees' local `Chart Prep/history.zip`. Agent 2 archived its three comparisons under `revisions/agent-2-reopened/`. Agent 1 archived its comparisons under `revisions/agent-1/`. The two branches both update `songCorrections.md` in different song sections. Agent 1 also updates the reopening status in `AGENTS.md`. Too Easy and Hustlin' Pirates retain their final timelines and packages.

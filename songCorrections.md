@@ -13,9 +13,9 @@ Only headset play confirms a change.
 | Song | ID | State | Open corrections |
 | --- | --- | --- | --- |
 | Too Easy | `zOVkU-P3SyA` | **Final** (2026-12-09) | None. Never change it again. |
-| Beggin' | `zrFI2gJSuwA` | **Final** (2026-12-09) | Headset check for the chorus reaches |
+| Beggin' | `zrFI2gJSuwA` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the late hook rebound and yellow vocal accents |
 | BLKKK SKKKN HEAD | `q604eed4ad0` | Reopened and rebuilt (2026-12-10) | Headset check for the chorus accents and late offbeat swing |
-| Yale Yale | `mHodVJy4eXQ` | **Final** (2026-12-09) | Headset check for the two peak fixes and opening chant |
+| Yale Yale | `mHodVJy4eXQ` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the bridge offbeats and opening chant |
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | Headset check for the final brass slash |
 | GOOBA | `pPw_izFr5PA` | Reopened and rebuilt (2026-12-10) | Headset check for the late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | Reworked and published (2026-12-10) | Headset check for whole-chart variety and beat accents |
@@ -23,7 +23,7 @@ Only headset play confirms a change.
 | Under Control | `E2oArmXzPfo` | Reworked and published | Headset check for vocal and instrumental contrast |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** | None. The user is deleting it because they don't care for the song, not because of its dance |
 | Whine Dat | `vLim2Uxn5DM` | Reworked and published | Headset check for the first build-up and drop |
-| Water | `6IePXKswTmU` | **Final** (2026-12-09) | Headset check for the straight windmills |
+| Water | `6IePXKswTmU` | Reopened and rebuilt in Agent 2 worktree (2026-12-10) | Headset check for the two mirrored pickups and straight windmills |
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** | None. Same reason as The Last Ride |
 | Only Be Me | `DkWqeSZYl1c` | No song-specific feedback | Only system-wide feedback applies |
 
