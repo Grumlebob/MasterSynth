@@ -9,7 +9,7 @@
  "finishSeconds": 189.881202,
  "stretch": 1.33,
  "bounce": 2.5,
- "status": "A high chant wave and low hip reply return with exchanged hands. The final wave opens wider before the low rebound.",
+ "status": "A high chant wave and low hip reply return with exchanged hands. The final wave opens wider before the low rebound. Give the snare a brief lift below the repeating overhead chant and leave room for the low returning answer.",
  "sections": [
   {
    "bar": -1,
@@ -290,7 +290,10 @@
   {
    "bar": 15,
    "beat": 3.5,
-   "move": "hip_sweep"
+   "move": "hip_sweep",
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 16,
@@ -726,6 +729,7 @@
    "move": "yellow_swing",
    "mirror": true,
    "skip": [
+    -0.0,
     1.0,
     3.0
    ]
@@ -2044,7 +2048,7 @@
   },
   {
    "bar": 72,
-   "beat": 2.00266667,
+   "beat": 2.11185,
    "hand": "right",
    "gx": 1.872,
    "gy": 1.45
@@ -2352,6 +2356,86 @@
      "gy": 0.15
     }
    ]
+  },
+  {
+   "bar": 90,
+   "beat": 2.0181,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.6431,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 15,
+   "beat": 4.6431,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 92,
+   "beat": 4.5181,
+   "hand": "left",
+   "gx": 2.2854,
+   "gy": -2.0554,
+   "tap": true
+  },
+  {
+   "bar": 45,
+   "beat": 3.5181,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 92,
+   "beat": 3.5181,
+   "hand": "left",
+   "gx": -3.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 61,
+   "beat": 2.0181,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 27,
+   "beat": 2.033725,
+   "hand": "left",
+   "gx": 0.0847,
+   "gy": -3.1659,
+   "tap": true
+  },
+  {
+   "bar": 20,
+   "beat": 2.98685,
+   "hand": "right",
+   "gx": -3.3679,
+   "gy": 3.4904,
+   "tap": true
+  },
+  {
+   "bar": 60,
+   "beat": 4.0181,
+   "hand": "right",
+   "gx": 2.0,
+   "gy": 3.0,
+   "tap": true
   }
  ]
 }
