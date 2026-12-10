@@ -8,7 +8,7 @@
  "stretch": 1.2,
  "widen": 0.9,
  "bounce": 2.75,
- "status": "Agent 1 rework. The pickup shifts from side to centre with separated arms, then drops low into the first chant accent. The angular samples trade short slashes and make space before the restart. The returning title step trades the upper hand.",
+ "status": "Agent 1 rework. The pickup shifts from side to centre with separated arms, then drops low into the first chant accent. The angular samples trade short slashes and make space before the restart. The returning title step trades the upper hand. Add a low kick and higher answering snare through the rap passages. Keep the angular stops, separate exclamations and returning title step.",
  "sections": [
   {
    "bar": 0,
@@ -183,7 +183,11 @@
    "bar": 9,
    "beat": 3,
    "move": "butterfly",
-   "bounce": 2.75
+   "bounce": 2.75,
+   "skip": [
+    0.0,
+    0.999999
+   ]
   },
   {
    "bar": 10,
@@ -196,7 +200,10 @@
    "bar": 10,
    "beat": 3,
    "move": "chop_rotation",
-   "bounce": 2.75
+   "bounce": 2.75,
+   "skip": [
+    0.0
+   ]
   },
   {
    "bar": 12,
@@ -272,7 +279,10 @@
    "bar": 18,
    "beat": 3,
    "move": "power_pickup",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.0
+   ]
   },
   {
    "bar": 19,
@@ -1054,6 +1064,204 @@
    "hand": "right",
    "gx": 1.0,
    "gy": -1.5
+  },
+  {
+   "bar": 18,
+   "beat": 3.111467,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 3.111467,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": 1.0,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 3.080217,
+   "hand": "right",
+   "gx": -0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 10,
+   "beat": 3.080217,
+   "hand": "left",
+   "gx": -0.0,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 10,
+     "beat": 3.144809,
+     "gx": -0.999,
+     "gy": 3.715
+    },
+    {
+     "bar": 10,
+     "beat": 3.269808,
+     "gx": -3.186,
+     "gy": 2.963
+    },
+    {
+     "bar": 10,
+     "beat": 3.332309,
+     "gx": -4.189,
+     "gy": 2.53
+    },
+    {
+     "bar": 10,
+     "beat": 3.457308,
+     "gx": -5.771,
+     "gy": 1.486
+    },
+    {
+     "bar": 10,
+     "beat": 3.519809,
+     "gx": -5.952,
+     "gy": 0.811
+    },
+    {
+     "bar": 10,
+     "beat": 3.644808,
+     "gx": -5.498,
+     "gy": -1.017
+    },
+    {
+     "bar": 10,
+     "beat": 3.707309,
+     "gx": -4.801,
+     "gy": -1.988
+    },
+    {
+     "bar": 10,
+     "beat": 3.816684,
+     "gx": -3.0,
+     "gy": -3.6
+    }
+   ]
+  },
+  {
+   "bar": 9,
+   "beat": 3.0,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 9,
+     "beat": 3.064592,
+     "gx": 1.715,
+     "gy": -1.625
+    },
+    {
+     "bar": 9,
+     "beat": 3.189591,
+     "gx": 3.108,
+     "gy": -0.293
+    },
+    {
+     "bar": 9,
+     "beat": 3.236466,
+     "gx": 3.5,
+     "gy": 0.36
+    }
+   ]
+  },
+  {
+   "bar": 9,
+   "beat": 3.0,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": -2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 9,
+     "beat": 3.064592,
+     "gx": -1.715,
+     "gy": -1.625
+    },
+    {
+     "bar": 9,
+     "beat": 3.131683,
+     "gx": -2.563,
+     "gy": -1.02
+    }
+   ]
+  },
+  {
+   "bar": 9,
+   "beat": 3.267717,
+   "hand": "left",
+   "gx": -3.5,
+   "gy": 0.36,
+   "tap": true
+  },
+  {
+   "bar": 9,
+   "beat": 3.999999,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": 2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 9,
+     "beat": 4.064592,
+     "gx": 1.402,
+     "gy": 1.182
+    },
+    {
+     "bar": 9,
+     "beat": 4.189591,
+     "gx": 2.813,
+     "gy": -0.124
+    },
+    {
+     "bar": 9,
+     "beat": 4.236466,
+     "gx": 3.5,
+     "gy": -0.36
+    }
+   ]
+  },
+  {
+   "bar": 9,
+   "beat": 3.999999,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 2.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 9,
+     "beat": 4.064592,
+     "gx": -1.402,
+     "gy": 1.182
+    },
+    {
+     "bar": 9,
+     "beat": 4.131683,
+     "gx": -2.048,
+     "gy": 0.288
+    }
+   ]
+  },
+  {
+   "bar": 9,
+   "beat": 4.267717,
+   "hand": "left",
+   "gx": -3.5,
+   "gy": -0.36,
+   "tap": true
   }
  ],
  "musicalCues": [
