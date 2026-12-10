@@ -153,3 +153,22 @@ The 846-target, 212-rail Master package passes all 21 cues, including three dodg
 - Package SHA-256 `52fa245ee3849940456a3da1d911065cb3820ac997d5b05938d8e2862aef226b`
 - Game import pending.
 - Headset play pending.
+
+## Only Be Me
+
+The Ogg hash matches the manifest. The local cover matches the recovered package, and its hash is now recorded in the track's manifest row. A 260 ms comparison around the recurring lead places its attack at 40.428 and 136.428 s with 0.88 normalized waveform correlation in the 290–2,900 Hz band. The two drop attacks fall at 68.679 and 164.676 s.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:39.967–0:42.110** and **2:15.110–2:18.110** | Draw the midrange lead outward and up while the right hand answers low. Reverse both roles on the returned line. |
+| **1:06.968–1:09.538** and **2:42.965–2:45.539** | Give the first pickup a short gap before the joined low-left landing. The second pickup climbs in the other hand and turns into the wide right landing. Lean through the corresponding open side after each hit. |
+| **2:46.395–2:48.110** and **3:23.804–3:25.574** | Pass the higher attack between hands against separate low drum replies. Let the closing line fall outward and leave the decay after the soft 205.229 s answer. |
+
+The recovered lead used a paired floor sweep. Both prototypes use the same head times and keep the reply below the lead. The selected curl moves to the outside before returning, making the rising gesture easier to read in the 1× trajectory preview. Distinct responses at 77.464 and 173.890 s replace parts of the repeated pump and flap runs. The opening, lead, pickups, drops, traded replies and finish ran at 1× with hand trails and locally triggered hit sounds.
+
+The 1,164-target, 392-rail Master package passes all 18 cues, including both dodges, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 79.4%. No peak waivers. The change scan finds zero repeated four-bar blocks and leaves eight texture or fill candidates for review at 41.25, 69.43, 81.25, 88.10, 88.35, 157.99, 184.67 and 191.52 s. Verification of the vocal phrasing by ear is pending.
+
+- Local package `Songs/DROELOE - Only Be Me (Master).synth`
+- Package SHA-256 `c19f103c54c0d7eb3f22e405b877bec0d28ef20143d14633fb0cb45faf29d1e8`
+- Game import pending.
+- Headset play pending.

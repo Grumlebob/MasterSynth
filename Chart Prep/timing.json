@@ -707,6 +707,8 @@
       "artist": "DROELOE",
       "title": "Only Be Me",
       "audio": "audio/DkWqeSZYl1c.ogg",
+      "cover": "covers/DkWqeSZYl1c.png",
+      "coverSha256": "7833c87ea0b25c0d3fa1c002dcae2fea59e8570f00bd63fdfa229484db243d84",
       "output": "Songs/DROELOE - Only Be Me (Master).synth",
       "durationSeconds": 208.329433,
       "sourceDurationSeconds": 208.329433,
