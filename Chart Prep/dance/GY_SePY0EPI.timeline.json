@@ -183,7 +183,8 @@
    "beat": 1,
    "move": "rail_rebound",
    "skip": [
-    2.0
+    2.0,
+    2.75
    ]
   },
   {
@@ -467,7 +468,9 @@
    "beat": 1,
    "move": "rail_rebound",
    "skip": [
-    2.0
+    0.750001,
+    2.0,
+    2.75
    ]
   },
   {
@@ -2009,6 +2012,62 @@
      "gy": -1.24
     }
    ]
+  },
+  {
+   "bar": 50,
+   "beat": 3.996033,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 50,
+   "beat": 1.996033,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.0,
+   "tap": true
+  },
+  {
+   "bar": 14,
+   "beat": 3.902283,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -2.0,
+   "tap": true
+  },
+  {
+   "bar": 19,
+   "beat": 3.996033,
+   "hand": "right",
+   "gx": 1.3198,
+   "gy": 3.6282,
+   "tap": true
+  },
+  {
+   "bar": 43,
+   "beat": 3.996033,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": 2.0,
+   "tap": true
+  },
+  {
+   "bar": 40,
+   "beat": 1.433533,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 47,
+   "beat": 4.761658,
+   "hand": "left",
+   "gx": -1.0,
+   "gy": 0.0,
+   "tap": true
   }
  ],
  "musicalCues": [
@@ -2078,5 +2137,5 @@
    "shape": "joined"
   }
  ],
- "status": "The repeating title uses a low outside landing and an opposite-side high answer. The held question gives way to a separate release. The sparse pocket and final replies narrow the stance."
+ "status": "The repeating title uses a low outside landing and an opposite-side high answer. The held question gives way to a separate release. The sparse pocket and final replies narrow the stance. Answer the drum fills inside the quieter rap pocket with staggered low and high hands. Keep the opposite-side title calls and the held question."
 }
