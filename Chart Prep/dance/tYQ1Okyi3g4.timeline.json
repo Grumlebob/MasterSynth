@@ -20,7 +20,7 @@
   "double_windmill",
   "hands_up_wave"
  ],
- "status": "Low steering turns and independent replies set up opposite joined title steps and different releases.",
+ "status": "Low steering turns and independent replies set up opposite joined title steps and different releases. Keep the low steering gesture and its hard outside title landings. Let the freer hand take short drum accents around each move.",
  "sections": [
   {
    "bar": -1,
@@ -260,6 +260,8 @@
    "move": "power_hook",
    "mirror": true,
    "skip": [
+    0.0,
+    0.75,
     2.75
    ]
   },
@@ -328,14 +330,6 @@
     1.0,
     1.5,
     2.0
-   ]
-  },
-  {
-   "bar": 16,
-   "beat": 2.1849,
-   "move": "chop_rotation",
-   "skip": [
-    0.0
    ]
   },
   {
@@ -485,6 +479,7 @@
    "beat": 4.1849,
    "move": "bass_pocket",
    "skip": [
+    0.0,
     0.75,
     2.0,
     2.75
@@ -493,7 +488,12 @@
   {
    "bar": 43,
    "beat": 4.1849,
-   "move": "yellow_swing"
+   "move": "yellow_swing",
+   "skip": [
+    -0.0,
+    1.0,
+    2.0
+   ]
   },
   {
    "bar": 45,
@@ -517,7 +517,10 @@
   {
    "bar": 48,
    "beat": 4.0,
-   "move": "stack_and_glide"
+   "move": "stack_and_glide",
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 49,
@@ -531,7 +534,11 @@
    "bar": 51,
    "beat": 1.1849,
    "move": "yellow_swing",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    -1e-06,
+    1.0
+   ]
   },
   {
    "bar": 52,
@@ -656,7 +663,10 @@
   {
    "bar": 76,
    "beat": 2.1849,
-   "move": "finger_guns"
+   "move": "finger_guns",
+   "skip": [
+    0.0
+   ]
   },
   {
    "bar": 77,
@@ -1574,14 +1584,14 @@
   },
   {
    "bar": 22,
-   "beat": 4.18436667,
+   "beat": 4.007608,
    "hand": "left",
    "gx": -1.75,
    "gy": -0.85
   },
   {
    "bar": 22,
-   "beat": 4.18436667,
+   "beat": 4.007608,
    "hand": "right",
    "gx": 1.3,
    "gy": -2.55
@@ -2084,7 +2094,7 @@
   },
   {
    "bar": 53,
-   "beat": 2.1849,
+   "beat": 2.007608,
    "hand": "right",
    "gx": -1.0,
    "gy": 0.0,
@@ -2190,7 +2200,7 @@
   },
   {
    "bar": 53,
-   "beat": 2.1849,
+   "beat": 2.007608,
    "hand": "left",
    "gx": -3.0,
    "gy": -1.0,
@@ -3079,6 +3089,290 @@
      "gy": -0.75
     }
    ]
+  },
+  {
+   "bar": 41,
+   "beat": 4.007608,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 41,
+   "beat": 4.007608,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": -3.0,
+   "tap": true
+  },
+  {
+   "bar": 44,
+   "beat": 2.007608,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 76,
+   "beat": 2.007608,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": 1.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 76,
+     "beat": 2.241983,
+     "gx": -0.762,
+     "gy": 1.233
+    },
+    {
+     "bar": 76,
+     "beat": 2.304483,
+     "gx": -0.5,
+     "gy": 1.604
+    },
+    {
+     "bar": 76,
+     "beat": 2.366984,
+     "gx": -0.388,
+     "gy": 2.161
+    },
+    {
+     "bar": 76,
+     "beat": 2.460734,
+     "gx": -0.4,
+     "gy": 3.059
+    }
+   ]
+  },
+  {
+   "bar": 76,
+   "beat": 2.007608,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 0.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 76,
+     "beat": 2.241983,
+     "gx": -3.963,
+     "gy": 0.509
+    },
+    {
+     "bar": 76,
+     "beat": 2.304483,
+     "gx": -3.857,
+     "gy": 1.156
+    },
+    {
+     "bar": 76,
+     "beat": 2.366984,
+     "gx": -3.595,
+     "gy": 1.733
+    },
+    {
+     "bar": 76,
+     "beat": 2.460734,
+     "gx": -3.1,
+     "gy": 2.394
+    }
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 1.007608,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": 51,
+   "beat": 1.007608,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 43,
+   "beat": 4.007608,
+   "hand": "both",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 44,
+   "beat": 1.023233,
+   "hand": "both",
+   "gx": 5.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": 4,
+   "beat": 4.1849,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": -1.0,
+   "tap": true
+  },
+  {
+   "bar": 4,
+   "beat": 4.007608,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": 4.199,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 4,
+     "beat": 4.241984,
+     "gx": 2.841,
+     "gy": 5.0
+    },
+    {
+     "bar": 4,
+     "beat": 4.366984,
+     "gx": 2.33,
+     "gy": 5.0
+    },
+    {
+     "bar": 4,
+     "beat": 4.491983,
+     "gx": 1.721,
+     "gy": 5.0
+    },
+    {
+     "bar": 4,
+     "beat": 4.554484,
+     "gx": 1.435,
+     "gy": 5.0
+    },
+    {
+     "bar": 4,
+     "beat": 4.679483,
+     "gx": 1.0,
+     "gy": 5.0
+    }
+   ]
+  },
+  {
+   "bar": 51,
+   "beat": 2.007608,
+   "hand": "both",
+   "gx": -5.0,
+   "gy": 4.0,
+   "tap": true
+  },
+  {
+   "bar": 48,
+   "beat": 4.929483,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": 3.0,
+   "tap": true
+  },
+  {
+   "bar": 48,
+   "beat": 4.929483,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 16,
+   "beat": 3.007608,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 4.0,
+   "tap": true,
+   "rail": [
+    {
+     "bar": 16,
+     "beat": 3.241983,
+     "gx": 0.44,
+     "gy": 3.739
+    },
+    {
+     "bar": 16,
+     "beat": 3.304484,
+     "gx": 1.107,
+     "gy": 3.377
+    },
+    {
+     "bar": 16,
+     "beat": 3.366984,
+     "gx": 1.869,
+     "gy": 2.931
+    },
+    {
+     "bar": 16,
+     "beat": 3.491984,
+     "gx": 3.193,
+     "gy": 1.787
+    },
+    {
+     "bar": 16,
+     "beat": 3.616983,
+     "gx": 3.635,
+     "gy": 0.309
+    },
+    {
+     "bar": 16,
+     "beat": 3.679484,
+     "gx": 3.587,
+     "gy": -0.622
+    },
+    {
+     "bar": 16,
+     "beat": 3.804483,
+     "gx": 3.27,
+     "gy": -2.551
+    },
+    {
+     "bar": 16,
+     "beat": 3.866984,
+     "gx": 3.105,
+     "gy": -3.364
+    },
+    {
+     "bar": 16,
+     "beat": 3.929483,
+     "gx": 3.0,
+     "gy": -3.99
+    }
+   ]
+  },
+  {
+   "bar": 16,
+   "beat": 3.007608,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -4.0,
+   "tap": true
+  },
+  {
+   "bar": 5,
+   "beat": 1.507608,
+   "hand": "left",
+   "gx": -0.6648,
+   "gy": 2.5098,
+   "tap": true
+  },
+  {
+   "bar": 79,
+   "beat": 4.257608,
+   "hand": "right",
+   "gx": 1.0,
+   "gy": -2.0,
+   "tap": true
   }
  ]
 }
