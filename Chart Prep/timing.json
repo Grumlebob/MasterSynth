@@ -1626,6 +1626,60 @@
       ],
       "gridStatus": "waveform-checked at three sections",
       "audioName": "Back in the 90s.ogg"
+    },
+    {
+      "videoId": "JntPGNh-6kI",
+      "source": "https://www.youtube.com/watch?v=JntPGNh-6kI",
+      "artist": "cursedcry",
+      "title": "Your Lips Are My Cigarette",
+      "audio": "audio/JntPGNh-6kI.ogg",
+      "output": "Songs/cursedcry - Your Lips Are My Cigarette (Master).synth",
+      "durationSeconds": 100.96,
+      "sourceDurationSeconds": 100.96,
+      "sourceStartCutSeconds": 0,
+      "sha256": "c8f650ec78ae76d413272538b8296e974ea7cff5f8df7f21f2ee052924b853d0",
+      "explicit": null,
+      "phaseCheckBand": "voice",
+      "gridNotes": "The timing map follows the acceleration in a four-beat, half-time count. Use its recorded subdivisions for the quicker drum replies. The first low groove reinforces that count near 2.873 s.",
+      "landmarks": [
+        {
+          "seconds": 3.6,
+          "cue": "Low layer comes forward"
+        },
+        {
+          "seconds": 10.5,
+          "cue": "Percussion brightens"
+        },
+        {
+          "seconds": 22.2,
+          "cue": "Upper percussion thins"
+        },
+        {
+          "seconds": 33.2,
+          "cue": "Lower-energy break"
+        },
+        {
+          "seconds": 43,
+          "cue": "Bright percussion returns"
+        },
+        {
+          "seconds": 66.4,
+          "cue": "Second break"
+        },
+        {
+          "seconds": 86.4,
+          "cue": "Late lift"
+        },
+        {
+          "seconds": 95.9,
+          "cue": "Final release"
+        }
+      ],
+      "bpm": 88,
+      "beatAnchorSeconds": 0.0649,
+      "gridStatus": "waveform-checked for choreography",
+      "beatsPerBar": 4,
+      "audioName": "Your Lips Are My Cigarette.ogg"
     }
   ]
 }

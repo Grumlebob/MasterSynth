@@ -66,3 +66,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared waveform and phrase comparisons. Listening confirmation remains pending, including the character of the audio after the 37.535 s attack.
 - Game import remains pending. Headset play remains pending. Check 0:00–0:08, both picking appearances at 0:04.764 and 0:14.118, and the 0:37.535 closing chord.
 - Package is `Songs/Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) (Master).synth`. SHA-256 is `2decbf38d81d1e07538fe185350b8c6e965bd564a857c4641d5bedc5f5b74dda`.
+
+## Your Lips Are My Cigarette
+
+- The prepared Ogg and matching cover match their manifest SHA-256 values. The Ogg decodes end to end. The timeline encodes the measured half-time groove on an 88 BPM editor grid at 0.0649 s. The measured median pulse rises from 86.49 BPM early to 89.42 BPM near the end. Heads and rails follow the local subdivisions.
+- A tonal pickup at 0.065 s leads to the low left landing at 2.873 s, then both hands travel through crossed stacks. A joined reset at 7.039 s creates a separate landing. Opening travel is 1.45 units/s across five side changes.
+- The title curls up on the left at 31.453 s and returns on the right at 75.249 s. Both a rail and a high-contact prototype played at 1×. The rail makes the lift visible through the title phrase and leaves the other hand free for the low reply.
+- The short group near 52.65 s takes three climbing left-hand contacts at 52.610, 52.810 and 53.134 s. The final clear low release lands at 98.267 s before the remaining decay.
+- The published Master has 361 targets and 162 rails. It clears ten musical cues, the selected standout peaks, three full-size turn runs and 81.1% strong-hit coverage. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. The prepared timing guide, onsets and lyric windows supply cue identities. Listening confirmation remains pending, especially the short vocal group near 0:52.65. The section change tool still flags the 8.25, 87.34 and 90.33 s candidates for review.
+- Game import remains pending. Headset play remains pending. Check 0:00–0:08, both title calls at 0:31.453 and 1:15.249, and the three-contact climb at 0:52.610–0:53.134.
+- Package is `Songs/cursedcry - Your Lips Are My Cigarette (Master).synth`. SHA-256 is `aca91ed4740db63b35a165cc1d080ed5040ee4785f9e5feeac7d36280173cd89`.

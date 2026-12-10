@@ -1,0 +1,46 @@
+cursedcry - Your Lips Are My Cigarette | 88.0 BPM | anchor 0.065s | beat 0.68182s | bar 2.7273s | audio 100.960s
+Bar numbers count from the anchor bar (bar 0). Negative bars are pickups/intro.
+16th tab: |beat1|beat2|beat3|beat4|   triplet-8th tab after the slash   loudness
+
+Grid drift (median kick-peak offset to the beat, ms; IQR; count) per 16-bar window:
+  bars    0-  15 (   0.06s):   +0.1 ms  IQR 102.2  n=20
+  bars   16-  31 (  43.70s):  -86.0 ms  IQR 134.9  n=34
+  bars   32-  47 (  87.34s):  -47.9 ms  IQR  85.0  n=7
+
+bar    0    0.065s |S.S.|S...|....|.h..| / S.. S.. ... ..S  0.47 ##############
+bar    1    2.792s |.KkK|kK.k|.k.K|ks.S| / .KK k.S .KK k.s  0.75 ######################
+bar    2    5.519s |.KKK|kS.S|.KKK|kS.S| / .kk ks. .kK ks.  0.63 ##################
+bar    3    8.247s |SKKK|KSkk|sSK.|..vk| / SKk KKK sK. .S.  0.78 #######################
+bar    4   10.974s |..Ks|K.s.|sKkK|KkKK| / .Ks KS. sKk KSk  0.83 ########################
+bar    5   13.701s |ssK.|k.S.|ksKs|kskK| / sSs kSs ksS ksK  0.89 ##########################
+bar    6   16.429s |kKK.|K.K.|KkKK|KKSk| / ksK K.s KKk KKk  0.83 ########################
+bar    7   19.156s |SKKK|S.SK|SKKS|SSSS| / SKK S.s SKs SSs  0.88 ##########################
+bar    8   21.883s |SSSk|kKss|...K|.k..| / SKk k.K .S. .kk  0.72 #####################
+bar    9   24.610s |...k|kkkK|kkSk|.k..| / .SK kKK kSK .kS  0.76 ######################
+bar   10   27.338s |...K|.k.k|...k|kkkS| / ..K .kS ..K kKS  0.71 #####################
+bar   11   30.065s |...K|kK.K|SKsK|KKvK| / ..K kKS SkK KkS  0.80 #######################
+bar   12   32.792s |kKSk|.S.k|.s.K|.sSS| / kKS .k. .vS ..S  0.59 #################
+bar   13   35.519s |.v.K|KKKK|.SSK|kSkS| / .k. Kkk ..S kKs  0.62 ##################
+bar   14   38.247s |KS.K|kkSS|..SK|KKKS| / KkS kKK .S. KKk  0.70 #####################
+bar   15   40.974s |.S.S|KkkS|..vS|kSkS| / .s. KKk .S. kKS  0.72 #####################
+bar   16   43.701s |kKSS|KkKk|s..K|KkKk| / kKk KKk s.. KKk  0.79 #######################
+bar   17   46.429s |s.hs|KsKv|...S|sSKk| / s.. KKs ..S sKs  0.76 ######################
+bar   18   49.156s |kkKk|KhKK|s..v|KkSK| / kKK KKK s.. KKS  0.83 ########################
+bar   19   51.883s |...s|KsKS|k..s|KskS| / .S. KKk kk. KKs  0.77 #######################
+bar   20   54.610s |ks.s|Ksk.|s.sK|KKKK| / kKs KKs sSK KKk  0.90 ##########################
+bar   21   57.338s |kkKK|KskS|Ssss|KSks| / kSK KKS SSK KKs  0.89 ##########################
+bar   22   60.065s |sKs.|ksKs|sssk|Kkkk| / sSs kKs sSK KKk  0.90 ##########################
+bar   23   62.792s |kkks|K.sS|sKsK|sssS| / kSK KSS sSK sSS  0.93 ############################
+bar   24   65.519s |s.kK|kkK.|....|.kk.| / sSk kK. .SS .Kk  0.77 ######################
+bar   25   68.247s |...s|k.k.|....|K.Kk| / .S. kK. .SS KKk  0.75 ######################
+bar   26   70.974s |kkkk|K.Kv|.sSK|kkkS| / kSK KK. .S. kK.  0.71 #####################
+bar   27   73.701s |.SSK|SKkS|.KKK|SKkK| / .S. SKk .Kv Sk.  0.80 ########################
+bar   28   76.429s |kKss|.S.v|.v.K|.sSS| / kks ... ..s ..k  0.64 ###################
+bar   29   79.156s |...K|kKks|.vSK|kkkk| / ..K kKS ..K kKs  0.63 ##################
+bar   30   81.883s |..SK|.kks|....|SK..| / ..K .KS .SK Skv  0.74 ######################
+bar   31   84.610s |...k|kKk.|..KK|SkSK| / ..K kkk .Sk Sk.  0.72 #####################
+bar   32   87.338s |KSKk|KKK.|..Kk|Kkss| / K.K KK. ..k Kkk  0.82 ########################
+bar   33   90.065s |h.Ks|KSs.|sSsS|KkKK| / h.k Kks sKs KSk  0.86 #########################
+bar   34   92.792s |KsKs|KSs.|.S.v|.SsS| / KKs KS. .sv .ss  0.72 #####################
+bar   35   95.519s |Kk.S|.s.s|.S.s|....| / K.s ... ... .s.  0.59 #################
+bar   36   98.247s |S...|....|....|....| / S.. ... ... ...  0.17 #####
