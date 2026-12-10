@@ -1553,6 +1553,79 @@
           "cue": "Outro release"
         }
       ]
+    },
+    {
+      "videoId": "DhjtT3ojvFU",
+      "source": "https://www.youtube.com/watch?v=DhjtT3ojvFU",
+      "artist": "Alex Heflin",
+      "title": "Back in the 90’s (BoJack Horseman Guitar Ending)",
+      "audio": "audio/DhjtT3ojvFU.ogg",
+      "output": "Songs/Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) (Master).synth",
+      "durationSeconds": 44.698435,
+      "sourceDurationSeconds": 44.698435,
+      "sourceStartCutSeconds": 0,
+      "sha256": "f605ab6a48c05999539149b2d69371e6d8268f43f44224de237823f67a0e0bc4",
+      "explicit": null,
+      "bpm": 102.448,
+      "beatAnchorSeconds": 0.06,
+      "phaseCheckBand": "voice",
+      "phaseCheckSubdivision": 2,
+      "gridChecks": [
+        {
+          "startSeconds": 0.1,
+          "endSeconds": 10.5,
+          "matches": 22,
+          "medianOffsetMs": 2.4,
+          "iqrMs": 12.3
+        },
+        {
+          "startSeconds": 16,
+          "endSeconds": 28,
+          "matches": 23,
+          "medianOffsetMs": -0.4,
+          "iqrMs": 15.7
+        },
+        {
+          "startSeconds": 31,
+          "endSeconds": 42,
+          "matches": 21,
+          "medianOffsetMs": 0.2,
+          "iqrMs": 33.9
+        }
+      ],
+      "gridNotes": "The guitar’s main figure repeats at a roughly 9.36 s interval, close to four bars on the 102.448 BPM grid. The main picks line up with the eighth-note subdivisions early, midway and late. Audition the tentative bar phase and the ending release.",
+      "landmarks": [
+        {
+          "seconds": 0.02,
+          "cue": "Opening guitar"
+        },
+        {
+          "seconds": 5.1,
+          "cue": "Early picking change"
+        },
+        {
+          "seconds": 14.9,
+          "cue": "Softer figure"
+        },
+        {
+          "seconds": 19.7,
+          "cue": "Stronger attack returns"
+        },
+        {
+          "seconds": 32.6,
+          "cue": "Quieter setup"
+        },
+        {
+          "seconds": 37,
+          "cue": "Bright closing phrase"
+        },
+        {
+          "seconds": 43.7,
+          "cue": "Final sound"
+        }
+      ],
+      "gridStatus": "waveform-checked at three sections",
+      "audioName": "Back in the 90s.ogg"
     }
   ]
 }

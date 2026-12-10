@@ -55,3 +55,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared timing guide, waveform attacks and recovered cue evidence. Listening confirmation remains pending.
 - Game import remains pending. Headset play remains pending. Check 0:08.935–0:10.1, 2:06.100–2:07.2 and 2:30.443–2:34.239.
 - Package is `Songs/John Denver - Annie's Song (Master).synth`. SHA-256 is `e4f0898077dca59abb2a9fc2fbbf7252fcca3b99ea634ecb1dbd30f954bf49c3`. The comparison source, preview and package are in the worktree archive under `revisions/agent-1/annies-song/before/`.
+
+## Back in the 90’s (BoJack Horseman Guitar Ending)
+
+- The exact Ogg decodes end to end and matches the prepared manifest, as does the cover. The editor grid is 102.448 BPM at 0.060 s. Prepared waveform checks near the opening, middle and ending have median offsets of +2.4, −0.4 and +0.2 ms.
+- The first left-hand pluck lands at 0.080 s. The other hand takes the higher picking response, and the wide upper landing at 4.151 s prepares the first curved exchange. The first eight seconds travel 1.47 units/s across nine side changes.
+- The 4.764 and 14.118 s pluck phrases swap the rail lead. Two handed versions of the first reply played at 1×. The chosen first left lead flows into the left-side turning reply and leaves the right lead for the return. The second picking figure begins near 18.802 and 28.181 s with opposite leads.
+- A high-low split marks 19.376 s. The separate 23.796 s attack lands in a low joined turn. The 37.535 s bright attack begins the closing rail, then the remaining audio has space to decay.
+- The published Master has 129 targets and 21 rails. It passes ten cues, four standout peaks, two full-size turn runs and one pendulum. Strong-hit coverage is 78.5%. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. Cue identities rely on the prepared waveform and phrase comparisons. Listening confirmation remains pending, including the character of the audio after the 37.535 s attack.
+- Game import remains pending. Headset play remains pending. Check 0:00–0:08, both picking appearances at 0:04.764 and 0:14.118, and the 0:37.535 closing chord.
+- Package is `Songs/Alex Heflin - Back in the 90’s (BoJack Horseman Guitar Ending) (Master).synth`. SHA-256 is `2decbf38d81d1e07538fe185350b8c6e965bd564a857c4641d5bedc5f5b74dda`.
