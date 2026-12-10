@@ -115,3 +115,22 @@ The 825-target, 287-rail Master package passes all 14 cues, the standout peaks, 
 - Package SHA-256 `73c03a06f9d3dcc0806dcee4900f218fba3de2dffcf113d205807991fc372889`
 - Game import pending.
 - Headset play pending.
+
+## Yes
+
+The prepared Ogg and matching cover match their manifest hashes. Comparing the 290–2,900 Hz band on Redfoo's exact upload aligns the main chant attacks at 21.23, 81.23 and 171.23 s. The 350 ms excerpts have normalized correlations of 0.965 and 0.967 with the first passage. The short response also recurs at 23.107 and 173.107 s.
+
+| Headset timestamp | Sound and movement |
+| --- | --- |
+| **0:04.355–0:05.537** and **0:20.059–0:23.576** | The right hand waves over the low support hand. The short answer gets its own hip-level contact 469 ms after the main groove call. Meet the shared response with both hands low. |
+| **0:59.434–1:01.075** and **1:20.356–1:23.575** | Turn the quick replies into side-traveling seesaws. Open the recurring chant from the other side, with the left high and the right free for the low reply. |
+| **2:14.435–2:16.076**, **2:50.764–2:54.513** and **3:03.194–3:04.294** | Reverse the footwork through the late replies, then use the widest wave on the last chant. The song closes with a separate low rebound on the last drum answer before the fade. |
+
+The recovered refrain put its first strong hit low. Both prototypes use the same head times and keep the support hand below the lead. The selected wave opens farther to the side and flows into the next reply in the 1× trajectory preview. The opening, chant, short replies, mirrored return, late wave and finish ran at 1× with hand trails and locally triggered hit sounds.
+
+The 1,011-target, 368-rail Master package passes all 16 cues, the standout peaks, the challenge checks and the hand-path audit. Strong kick and snare coverage is 85.6%. No peak waivers. The change scan still flags 3.89, 4.34, 19.81, 32.01, 35.43, 88.40 and 137.44 s. Verification of the vocal stresses by ear is pending.
+
+- Local package `Songs/LMFAO - Yes (Master).synth`
+- Package SHA-256 `d92ed271606977d59ba03e7e0bba819a5279f8dc04ee9d9b87a317046efbcccc`
+- Game import pending.
+- Headset play pending.
