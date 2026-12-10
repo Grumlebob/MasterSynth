@@ -115,6 +115,8 @@ The rounds are in the order the user played them. All dates are 2026.
 
 ## Under Control (`E2oArmXzPfo`), reworked
 
+- **Dec 10, Agent 1 pass — Done.** Raised strong-hit coverage from 305/402 (75.9%) to 322/402 (80.1%). The midrange entrance climbs at 0:52.110, the low drum answers at 1:29.527 and the solo pickup lifts at 3:35.156. The vocal return opens into separate parts at 3:41.098. The three cross-and-duck returns and their wall placements carry over. All three original upper synth cues pass. The exported movement audit is clear. Game import and headset play are pending.
+
 - **Dec 9, correction pass — Done.** The second hook gets a looped pickup near 1:58. The final hook keeps the double cross and duck, climbs into the pickup near 3:58 and exits through a rail rebound. At 2:40 and 3:00, a rail rebound and a brass sweep give the instrumental its own motion. The lead riff at 3:35 and the vocal return at 3:40 split the five-bar yellow run into distinct shapes. Added percussion contacts at 1:05.780, 1:29.370, 3:09.990 and 3:19.630. Travel is 1.62 units/s versus 1.66 in round 4. All challenge, cue and package gates pass.
 - **Review tool — Done.** `music_changes.py` compares move families and rendered height, density and obstacles. It flags local midrange entries, drum fills and stops as audio candidates. At song speed, review the candidates near 0:52.11 and 1:29.91 and the vocal return at 3:40.48. The heuristic still flags those three for review.
 

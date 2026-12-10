@@ -130,3 +130,14 @@ Worktree branch `charts/choreography-1` starts at recovery checkpoint `d7c0fe9`.
 - Browser playback ran at 1× with hand paths and automated hit clicks. Listening confirmation remains pending. The section change tool leaves eight candidates for follow-up, including the texture change at 138.14 s and the late change at 208.54 s.
 - Game import remains pending. Headset play remains pending. Check 0:38.607 and 1:54.804, the bridge at 2:10–2:12, the join at 2:32.898 and the late snare at 3:06.237.
 - Package is `Songs/The xx - I Dare You (Master).synth`. SHA-256 is `2eac205fcfcfd818677b0322cb02fe963b3821f5a6af7abcea972487d4dbe7c5`.
+
+## Under Control
+
+- The prepared Ogg matches its manifest hash and decodes end to end. The prepared cover matches the recovered package. The editor grid is 96 BPM at 0.482 s.
+- A rising right rail answers the midrange entrance at 52.110 s. A low left contact at 89.527 s answers under the right synth tail. The three original upper synth cues still pass.
+- The swoop pickup and a higher pump-and-flick variant both played at 1× into the first double cross. The swoop leaves a steadier approach to the wall. The other chorus returns keep their looped and windmill pickups, and the final one exits through a rail rebound. All 27 side-wall segments and nine crouches retain their placements.
+- The instrumental rail rebound at 2:40 and wide brass sweep at 3:00 carry different rhythms. A right pickup enters the lead riff at 215.156 s. On the vocal return the right hand hits high at 221.098 s while the left curves up from below. Six unaccented notes were removed to give selected beat-length steps room.
+- The published Master has 1,266 targets and 313 rails. It clears eight cues and all export gates. Strong-hit coverage increases from 305/402 (75.9%) to 322/402 (80.1%) and retains every previously covered hit. Mean hand travel is 1.62 units/s. The staged and published movement audits are clear. The source reproduces the preview, and the package carries the exact Ogg and song-named art.
+- Browser playback ran at 1× with hand paths and automated hit clicks. The section change tool still flags 0:37.48, 0:52.11 and 1:29.91. The latter two have local accents that pass the cue checks. Listening confirmation remains pending.
+- Game import remains pending. Headset play remains pending. Check the cross-and-duck returns at 1:03–1:10, 2:03–2:10 and 4:03–4:10. Compare the instrumental at 2:40 and 3:00 with the riff and vocal handoff at 3:35–3:42.
+- Package is `Songs/Sebastian Gampl - Under Control (Master).synth`. SHA-256 is `4fae19e2affb30df83add4d28d29fa184c3875590df460dba6ffd5a5cf6724fd`.
