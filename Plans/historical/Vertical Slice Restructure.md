@@ -68,6 +68,6 @@ Not done: the three worktrees `synth-choreography-1`, `-2` and `-2-reopened` sta
 are in `main`, but their ignored files hold material found nowhere else: 37 playtest and A/B headset packages
 (`Headset test/Agent 1`, `Dead Wrong A/B`, `Girls A/B` and others), preview screenshots, comparison notes, and six
 2026-12-10 pre-recraft timelines missing from the primary `data/history.zip`. Their `Chart Prep/audio` and `covers`
-links pointed at the primary's old folder and no longer resolve. Next: the owner says which A/B packages still need a
+junctions now point at the primary's `data/audio` and `data/covers`. Next: the owner says which A/B packages still need a
 headset round; then copy those and the six timelines into the primary checkout and remove the worktrees with
 `git worktree remove`.
