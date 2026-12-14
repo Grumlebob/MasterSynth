@@ -303,7 +303,10 @@
   {
    "bar": 18,
    "beat": 1.9375,
-   "move": "hands_up_wave"
+   "move": "hands_up_wave",
+   "skip": [
+    3.0
+   ]
   },
   {
    "bar": 19,
@@ -1948,14 +1951,6 @@
    "tap": true
   },
   {
-   "bar": 53,
-   "beat": 4.938201,
-   "hand": "both",
-   "gx": -2,
-   "gy": -4,
-   "peak": true
-  },
-  {
    "bar": 62,
    "beat": 4.938201,
    "hand": "both",
@@ -2865,6 +2860,58 @@
    "gx": -4.7085,
    "gy": 2.8328,
    "tap": true
+  },
+  {
+   "bar": 18,
+   "beat": 4.98308275,
+   "hand": "left",
+   "gx": 1,
+   "gy": 5,
+   "why": "Lift the crest of the repeated wave on the chorus accent.",
+   "rail": [
+    {
+     "bar": 19,
+     "beat": 1.3275,
+     "gx": -0.49963,
+     "gy": 4.0
+    },
+    {
+     "bar": 19,
+     "beat": 1.7175,
+     "gx": -2.0,
+     "gy": 4.0
+    }
+   ]
+  },
+  {
+   "bar": 18,
+   "beat": 4.98308275,
+   "hand": "right",
+   "gx": 4,
+   "gy": 5,
+   "why": "Lift the crest of the repeated wave on the chorus accent.",
+   "rail": [
+    {
+     "bar": 19,
+     "beat": 1.3275,
+     "gx": 2.49963,
+     "gy": 4.0
+    },
+    {
+     "bar": 19,
+     "beat": 1.7175,
+     "gx": 1.0,
+     "gy": 4.0
+    }
+   ]
+  },
+  {
+   "bar": 53,
+   "beat": 4.98862625,
+   "hand": "both",
+   "gx": -2,
+   "gy": -4,
+   "why": "Separate the vocal pickup from the preceding joined beat before the sweep."
   }
  ]
 }

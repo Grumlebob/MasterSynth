@@ -9,7 +9,7 @@
  "finishSeconds": 281.0,
  "stretch": 1.33,
  "bounce": 2.5,
- "status": "Agent 1 rework. The midrange entrance climbs, and the low drum answers the synth tail. The solo pickup lifts between joined contacts. The vocal return opens into separate paths before the final double cross and duck. Lower the second left drum answer under the sustained synth.",
+ "status": "The synth rises and three cross-and-duck returns keep their timing. Free hands bring out the drum replies, and the lighter steps leave room for the beat.",
  "sections": [
   {
    "bar": 0,
@@ -222,8 +222,22 @@
    "bar": 8,
    "beat": 1,
    "move": "pendulum",
-   "repeat": 2,
-   "why": "Dragostea 0:22: locked pair swings side to side through a low centre dip."
+   "why": "Dragostea 0:22: locked pair swings side to side through a low centre dip.",
+   "mirror": false,
+   "skip": [
+    0.5
+   ]
+  },
+  {
+   "bar": 8,
+   "beat": 3,
+   "move": "pendulum",
+   "why": "Dragostea 0:22: locked pair swings side to side through a low centre dip.",
+   "mirror": false,
+   "skip": [
+    0.0,
+    1.5
+   ]
   },
   {
    "bar": 9,
@@ -232,7 +246,8 @@
    "why": "Cross and release twice as the high hand changes, then open into the next step.",
    "skip": [
     2,
-    2.5
+    2.5,
+    3.0
    ]
   },
   {
@@ -240,7 +255,10 @@
    "beat": 1,
    "move": "tilt_cross",
    "repeat": 1,
-   "why": "Stagger the pickup and draw a high-low turn around the midpoint."
+   "why": "Stagger the pickup and draw a high-low turn around the midpoint.",
+   "skip": [
+    2.0
+   ]
   },
   {
    "bar": 11,
@@ -298,7 +316,8 @@
    "mirror": true,
    "why": "Pull the rail diagonally across as the other hand traces a lower beat.",
    "skip": [
-    2
+    2,
+    2.75
    ]
   },
   {
@@ -318,7 +337,11 @@
    "bar": 18,
    "beat": 1,
    "move": "shoulder_step",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.5,
+    3.0
+   ]
   },
   {
    "bar": 19,
@@ -334,7 +357,10 @@
    "bar": 20,
    "beat": 1,
    "move": "propeller",
-   "repeat": 1
+   "repeat": 1,
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 21,
@@ -343,7 +369,8 @@
    "repeat": 1,
    "why": "Give the high line room to land before the low hand answers.",
    "skip": [
-    3.5
+    3.5,
+    0.75
    ]
   },
   {
@@ -436,7 +463,8 @@
    "why": "Start with a low rail and a high riff, then trade roles on the answer.",
    "skip": [
     1.75,
-    2.75
+    2.75,
+    0.75
    ]
   },
   {
@@ -448,14 +476,18 @@
    "why": "Travel on the beat, lift through the outside accent, and sweep back low.",
    "skip": [
     2,
-    2.5
+    2.5,
+    0.0
    ]
   },
   {
    "bar": 36,
    "beat": 1,
    "move": "hip_sweep",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 37,
@@ -507,8 +539,20 @@
    "bar": 42,
    "beat": 1,
    "move": "pendulum",
-   "repeat": 2,
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    0.5
+   ]
+  },
+  {
+   "bar": 42,
+   "beat": 3,
+   "move": "pendulum",
+   "mirror": true,
+   "skip": [
+    1.0,
+    0.0
+   ]
   },
   {
    "bar": 43,
@@ -639,7 +683,20 @@
    "bar": 59,
    "beat": 1,
    "move": "double_windmill",
-   "repeat": 2
+   "mirror": false,
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 59,
+   "beat": 3,
+   "move": "double_windmill",
+   "mirror": false,
+   "skip": [
+    1.0,
+    0.0
+   ]
   },
   {
    "bar": 60,
@@ -685,7 +742,8 @@
    "mirror": true,
    "why": "Follow the kick and snare through a larger side step.",
    "skip": [
-    0
+    0,
+    1.0
    ]
   },
   {
@@ -702,7 +760,16 @@
    "bar": 68,
    "beat": 1,
    "move": "pendulum",
-   "repeat": 2
+   "mirror": false,
+   "skip": [
+    1.0
+   ]
+  },
+  {
+   "bar": 68,
+   "beat": 3,
+   "move": "pendulum",
+   "mirror": false
   },
   {
    "bar": 69,
@@ -774,13 +841,17 @@
    "beat": 1,
    "move": "pendulum",
    "skip": [
-    0.0
+    0.0,
+    1.0
    ]
   },
   {
    "bar": 76,
    "beat": 3,
-   "move": "pendulum"
+   "move": "pendulum",
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 77,
@@ -813,7 +884,10 @@
    "beat": 1,
    "move": "upper_answer",
    "repeat": 1,
-   "why": "Give the high line room to land before the low hand answers."
+   "why": "Give the high line room to land before the low hand answers.",
+   "skip": [
+    3.0
+   ]
   },
   {
    "bar": 81,
@@ -959,8 +1033,22 @@
    "bar": 104,
    "beat": 1,
    "move": "shoulder_flick",
-   "repeat": 2,
-   "why": "The side pair lands together, then one hand flicks upward near center."
+   "why": "The side pair lands together, then one hand flicks upward near center.",
+   "mirror": false,
+   "skip": [
+    0.5
+   ]
+  },
+  {
+   "bar": 104,
+   "beat": 3,
+   "move": "shoulder_flick",
+   "why": "The side pair lands together, then one hand flicks upward near center.",
+   "mirror": false,
+   "skip": [
+    0.0,
+    1.0
+   ]
   },
   {
    "bar": 105,
@@ -972,13 +1060,25 @@
    "bar": 106,
    "beat": 1,
    "move": "duck_step",
-   "why": "Lower on the beat before the overhead wall and shift sideways before rising."
+   "why": "Lower on the beat before the overhead wall and shift sideways before rising.",
+   "skip": [
+    0.0
+   ]
   },
   {
    "bar": 107,
    "beat": 1,
    "move": "seesaw_flap",
-   "repeat": 2
+   "mirror": false
+  },
+  {
+   "bar": 107,
+   "beat": 3,
+   "move": "seesaw_flap",
+   "mirror": false,
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 108,
@@ -2240,6 +2340,406 @@
    "hand": "both",
    "gx": 0,
    "gy": -2
+  },
+  {
+   "bar": 7,
+   "beat": 3.7248,
+   "hand": "right",
+   "gx": 3,
+   "gy": 0,
+   "why": "Right shoulder steps into the drums before the full pair."
+  },
+  {
+   "bar": 9,
+   "beat": 3.4752,
+   "hand": "left",
+   "gx": -1,
+   "gy": -2,
+   "why": "Left separates first from the low joined hit."
+  },
+  {
+   "bar": 11,
+   "beat": 3.4736,
+   "hand": "right",
+   "gx": 4,
+   "gy": 2,
+   "why": "Right shoulder leads from the high join into the side step."
+  },
+  {
+   "bar": 15,
+   "beat": 3.4768,
+   "hand": "left",
+   "gx": -1,
+   "gy": -2,
+   "why": "Left keeps the bass low before the right-hand vocal pickup."
+  },
+  {
+   "bar": 21,
+   "beat": 2.472,
+   "hand": "left",
+   "gx": -3,
+   "gy": 2,
+   "why": "Left replies beneath the held higher right rail."
+  },
+  {
+   "bar": 26,
+   "beat": 1.9968,
+   "hand": "left",
+   "gx": -4.25,
+   "gy": 0.6,
+   "why": "The low hand answers while the right carries the chorus rail."
+  },
+  {
+   "bar": 26,
+   "beat": 2.4752,
+   "hand": "left",
+   "gx": -3,
+   "gy": 2.5,
+   "why": "Lift the answering hand on the second drum."
+  },
+  {
+   "bar": 34,
+   "beat": 2.4752,
+   "hand": "left",
+   "gx": -3,
+   "gy": -3,
+   "why": "Left marks the low drum before the right-hand synth crest."
+  },
+  {
+   "bar": 34,
+   "beat": 3.472,
+   "hand": "left",
+   "gx": -4,
+   "gy": -0.4,
+   "why": "Free left hand rises as the right follows the synth."
+  },
+  {
+   "bar": 35,
+   "beat": 2.0032,
+   "hand": "left",
+   "gx": -1.5,
+   "gy": -3.2,
+   "why": "Keep a low kick below the rising right-hand lead."
+  },
+  {
+   "bar": 37,
+   "beat": 3.4768,
+   "hand": "right",
+   "gx": 2,
+   "gy": -2,
+   "why": "Right breaks first from the joined landing."
+  },
+  {
+   "bar": 43,
+   "beat": 4.4768,
+   "hand": "right",
+   "gx": 3,
+   "gy": 0,
+   "why": "Right hand dips on the backbeat before the paired step."
+  },
+  {
+   "bar": 45,
+   "beat": 1.4736,
+   "hand": "both",
+   "gx": 3,
+   "gy": -0.8,
+   "why": "The swing catches the kick on its way from the floor."
+  },
+  {
+   "bar": 47,
+   "beat": 2.7232,
+   "hand": "right",
+   "gx": 2,
+   "gy": -0.8,
+   "why": "Drop the right hand first under the held left voice."
+  },
+  {
+   "bar": 48,
+   "beat": 2.4752,
+   "hand": "left",
+   "gx": -1.45,
+   "gy": -1.1,
+   "why": "The left hand takes a low answer after the title stack."
+  },
+  {
+   "bar": 49,
+   "beat": 1.4768,
+   "hand": "left",
+   "gx": 2.15,
+   "gy": 3.2,
+   "why": "Raise the left hand on the kick before the cross opens."
+  },
+  {
+   "bar": 50,
+   "beat": 1.4752,
+   "hand": "right",
+   "gx": 3.5,
+   "gy": -1.75,
+   "why": "Make the low guide audible below the returning upper hand."
+  },
+  {
+   "bar": 51,
+   "beat": 4.2288,
+   "hand": "left",
+   "gx": 2.3,
+   "gy": 2.55,
+   "why": "The left shoulder starts the step back toward center."
+  },
+  {
+   "bar": 51,
+   "beat": 4.7232,
+   "hand": "right",
+   "gx": 2.75,
+   "gy": 2.15,
+   "why": "Right hand replies just before the paired turn."
+  },
+  {
+   "bar": 55,
+   "beat": 3.4736,
+   "hand": "both",
+   "gx": -2.7,
+   "gy": -1.15,
+   "why": "Follow the kick into the high left step."
+  },
+  {
+   "bar": 55,
+   "beat": 4.4784,
+   "hand": "right",
+   "gx": 0,
+   "gy": 3,
+   "why": "Right hand leads the reversal from left to right."
+  },
+  {
+   "bar": 57,
+   "beat": 1.4752,
+   "hand": "both",
+   "gx": -2.65,
+   "gy": -1.6,
+   "why": "The joined scoop catches the bass on the way left."
+  },
+  {
+   "bar": 57,
+   "beat": 2.4736,
+   "hand": "both",
+   "gx": -2.9,
+   "gy": -0.1,
+   "why": "Give the return toward the floor its own contact."
+  },
+  {
+   "bar": 57,
+   "beat": 3.472,
+   "hand": "both",
+   "gx": 2.6,
+   "gy": -1,
+   "why": "Repeat the scoop on the other side."
+  },
+  {
+   "bar": 64,
+   "beat": 1.4768,
+   "hand": "right",
+   "gx": -1,
+   "gy": 2,
+   "why": "Right flicks up on the drum against the left rail."
+  },
+  {
+   "bar": 64,
+   "beat": 2.0032,
+   "hand": "right",
+   "gx": 0.75,
+   "gy": 0.9,
+   "why": "Right dips back inside between the higher instrumental replies."
+  },
+  {
+   "bar": 64,
+   "beat": 3.5168,
+   "hand": "left",
+   "gx": -0.3,
+   "gy": -1.55,
+   "why": "Left catches the drum at the end of its low rail."
+  },
+  {
+   "bar": 64,
+   "beat": 3.9984,
+   "hand": "left",
+   "gx": 1,
+   "gy": -0.65,
+   "why": "Lift the free hand just before returning to the low step."
+  },
+  {
+   "bar": 64,
+   "beat": 4.4768,
+   "hand": "right",
+   "gx": 3,
+   "gy": 2.2,
+   "why": "Right rejoins on the next exposed drum."
+  },
+  {
+   "bar": 71,
+   "beat": 4.8128,
+   "hand": "left",
+   "gx": 1.4,
+   "gy": -1.6,
+   "why": "Lead the rightward drop from the split stack."
+  },
+  {
+   "bar": 72,
+   "beat": 4.4768,
+   "hand": "left",
+   "gx": -4.8,
+   "gy": 0.65,
+   "why": "The left wrist cuts down around the outside."
+  },
+  {
+   "bar": 73,
+   "beat": 1.4736,
+   "hand": "left",
+   "gx": -2.2,
+   "gy": -1.8,
+   "why": "Left leads the low return while the right carries the arc."
+  },
+  {
+   "bar": 73,
+   "beat": 3.9968,
+   "hand": "right",
+   "gx": 3.4,
+   "gy": 0.8,
+   "why": "The free right opens on the backbeat against the left rail."
+  },
+  {
+   "bar": 74,
+   "beat": 3.4768,
+   "hand": "left",
+   "gx": -1.45,
+   "gy": -0.25,
+   "why": "Left catches the low drum between the sustained figures."
+  },
+  {
+   "bar": 74,
+   "beat": 4.0032,
+   "hand": "left",
+   "gx": 1.75,
+   "gy": -0.85,
+   "why": "Left answers higher before it comes back to the hip."
+  },
+  {
+   "bar": 75,
+   "beat": 3.4752,
+   "hand": "left",
+   "gx": -2.2,
+   "gy": -3.05,
+   "why": "The left shoulder leads out of the joined low accent."
+  },
+  {
+   "bar": 81,
+   "beat": 1.4736,
+   "hand": "both",
+   "gx": -2.6,
+   "gy": -1,
+   "why": "Mark the upward turn on the kick beneath the riff."
+  },
+  {
+   "bar": 81,
+   "beat": 4.4752,
+   "hand": "left",
+   "gx": 2,
+   "gy": 0.5,
+   "why": "The left reaches inward before the next synth response."
+  },
+  {
+   "bar": 84,
+   "beat": 1.4784,
+   "hand": "both",
+   "gx": -2.85,
+   "gy": -1.55,
+   "why": "The joined step moves out on the delayed kick."
+  },
+  {
+   "bar": 84,
+   "beat": 3.4736,
+   "hand": "both",
+   "gx": 2.5,
+   "gy": -1.05,
+   "why": "Answer the next bass drum on the opposite side."
+  },
+  {
+   "bar": 85,
+   "beat": 1.4768,
+   "hand": "right",
+   "gx": 2.65,
+   "gy": -0.5,
+   "why": "Let the right hand open on the offbeat between joins."
+  },
+  {
+   "bar": 85,
+   "beat": 2.4752,
+   "hand": "left",
+   "gx": 1.7,
+   "gy": -0.75,
+   "why": "The left hand pulls inward on the answer."
+  },
+  {
+   "bar": 86,
+   "beat": 2.4736,
+   "hand": "right",
+   "gx": 2.85,
+   "gy": 2.35,
+   "why": "Mark the drum in the release before the next upper join."
+  },
+  {
+   "bar": 87,
+   "beat": 1.4752,
+   "hand": "both",
+   "gx": 2.65,
+   "gy": -0.75,
+   "why": "Climb to the right on the drum as the vocal approaches."
+  },
+  {
+   "bar": 87,
+   "beat": 2.728,
+   "hand": "right",
+   "gx": 1.6,
+   "gy": -2.1,
+   "why": "Right moves down first from the outer swing."
+  },
+  {
+   "bar": 87,
+   "beat": 3.2624,
+   "hand": "left",
+   "gx": -1.9,
+   "gy": -1.6,
+   "why": "Left takes the pickup on the other side."
+  },
+  {
+   "bar": 97,
+   "beat": 1.472,
+   "hand": "right",
+   "gx": 1.75,
+   "gy": 1.25,
+   "why": "Lift the right on the drum into the final high cross."
+  },
+  {
+   "bar": 98,
+   "beat": 4.472,
+   "hand": "right",
+   "gx": 3.2,
+   "gy": -0.65,
+   "why": "Keep the right-hand drum low on the approach to the duck."
+  },
+  {
+   "bar": 100,
+   "beat": 2.4752,
+   "hand": "right",
+   "gx": 2.1,
+   "gy": 1.2,
+   "why": "The free right hand answers the held left rail."
+  },
+  {
+   "bar": 106,
+   "beat": 1.4784,
+   "hand": "left",
+   "gx": 1,
+   "gy": 1.4,
+   "why": "Left gives the low figure a higher offbeat reply."
   }
  ],
  "lights": [
@@ -2416,11 +2916,35 @@
    "minY": 0.52
   },
   {
+   "name": "Low left drum reply beneath the first chorus rail",
+   "time": 66.105,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Left answers higher before the chorus step",
+   "time": 66.404,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "The left hand marks the kick before the synth crest",
+   "time": 86.404,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "Lead synth enters high",
    "time": 86.72,
    "hand": "right",
    "kind": "hit",
    "minY": 0.54
+  },
+  {
+   "name": "The left opens on the drum against the held synth",
+   "time": 87.027,
+   "hand": "left",
+   "kind": "hit"
   },
   {
    "name": "Lead synth climbs before the answer",
@@ -2433,6 +2957,18 @@
    "name": "Low drum reply under the synth tail",
    "time": 89.527,
    "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Right hand answers the low instrumental step",
+   "time": 162.655,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Free right hand opens over the left rail",
+   "time": 184.855,
+   "hand": "right",
    "kind": "hit"
   },
   {

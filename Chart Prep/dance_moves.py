@@ -866,6 +866,55 @@ MOVES = {
                   bend=-.35, lead=.125, reach=.70, then=(2, 1, -3)),
         ),
     },
+    'power_slam_rebound': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'peak': 0,
+        'technique': 'Slam both fists down, land compact to the left on the bass, then snap the right hand up '
+                     'on the delayed snare while the left curls back to guard.',
+        'events': flat(
+            ('note', 0, 'B', 0, -4),
+            pair(1, (-4, -1), (-2, -1), [(1.26, -4, 1.5), (1.55, -2.5, 2), (1.72, -2, 1)]),
+            ('note', 1.267, 'R', -1, 3),
+        ),
+    },
+    'power_cross_return': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'figure': True,
+        'technique': 'Punch across with the left high, hold the return to guard until the offbeat, then '
+                     'punch across with the right high and step out to the left.',
+        'events': flat(
+            pair(0, (-2, 0), (2, 0), [(.235, .10, 1.8)], [(.235, -.10, -1.2)]),
+            pair(.5, (1.5, 3), (-1.5, -2), [(.79, -.6, 1.5)], [(.79, .6, -1)]),
+            pair(1.265, (-1.3, -1), (1.3, 1)),
+            pair(1.5, (1.5, -2), (-1.5, 3), [(1.74, -.6, -.9)], [(1.74, .6, 1.3)]),
+        ),
+    },
+    'power_final_rebound': {
+        'beats': 4, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True,
+        'technique': 'Scoop from the left hip into a short raised snare contact as the right hand rides '
+                     'the other side of the phrase. Fold down before the sample slash.',
+        'events': flat(
+            pair(0, (-4, -2), (-2, -1), [(.6, -4, -3.6), (1.25, -2.5, -2.4),
+                                       (1.85, -1, 1.4), (2.05, -.6, 1.5)]),
+            ('note', .75, 'R', 0, 0), ('note', 1.5, 'R', 2, 2),
+            ('note', 2, 'R', 3, 1, [(2.5, 4, 0), (3.25, 4, -1)]),
+            ('note', 2.305, 'L', -.2, 1), ('note', 3.25, 'L', 2, -2),
+        ),
+    },
+    'power_drop_crash': {
+        'beats': 2, 'feel': 'straight', 'energy': 3, 'follow': 'same', 'shaped': True, 'peak': 0,
+        'technique': 'Open in a high V on the beat return. The left arm cuts down first on the quick kick '
+                     'while the right keeps its longer arc. Catch the next beat low together.',
+        'events': flat(
+            pair(0, (-4, 5), (4, 5), [(.32, -5.3, 3), (.65, -4.4, .1)],
+                 [(.5, 5.5, 2.5), (1, 2.5, -1)]),
+            ('note', .80, 'L', -3.8, -1.6),
+            pair(1.5, (-2, -2), (2, -2)),
+        ),
+    },
+    'power_finish_land': {
+        'beats': 1, 'feel': 'straight', 'energy': 2, 'follow': 'same',
+        'technique': 'Finish to the right with the left hand high and the right hand low as the music decays.',
+        'events': pair(0, (4, 2), (5.5, -2.5)),
+    },
     'sample_snap': {
         'beats': 4, 'feel': 'straight', 'energy': 2, 'follow': 'same', 'shaped': True,
         'technique': 'Snap through syncopated high replies, land in a split, and finish with alternating jabs.',

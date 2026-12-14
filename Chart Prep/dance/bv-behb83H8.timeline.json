@@ -9,7 +9,7 @@
  "bounce": 1.72,
  "useMoveWalls": false,
  "useCrouchWalls": false,
- "status": "A held vocal rise gives way to four clipped catches. The two main drops share a low step and trade the moving rail. Release the free hand at the cut before the drop.",
+ "status": "Four clipped vocal catches lead into the first drop. The breakbeat trades short outward curls between hands. The final buildup alternates four drum replies into the same low drop step on the opposite side.",
  "sections": [
   {
    "bar": 0,
@@ -102,6 +102,11 @@
    "name": "Kick drives lows while the higher line stays mobile"
   },
   {
+   "bar": 79,
+   "beat": 1.061,
+   "name": "Breakbeat: alternate curling rails and drum replies"
+  },
+  {
    "bar": 80,
    "beat": 1.0,
    "name": "Drop variation trades the high support hand"
@@ -180,6 +185,11 @@
    "bar": 156,
    "beat": 1.0,
    "name": "Final snare run and opening step"
+  },
+  {
+   "bar": 159,
+   "beat": 1,
+   "name": "Four staggered drum replies lead into the mirrored drop"
   },
   {
    "bar": 160,
@@ -297,7 +307,10 @@
   {
    "bar": 8,
    "beat": 1.061,
-   "move": "sweep_exchange"
+   "move": "sweep_exchange",
+   "skip": [
+    1.75
+   ]
   },
   {
    "bar": 9,
@@ -532,7 +545,11 @@
   {
    "bar": 67,
    "beat": 1.061,
-   "move": "rail_rebound"
+   "move": "rail_rebound",
+   "skip": [
+    0.750001,
+    2.75
+   ]
   },
   {
    "bar": 71,
@@ -545,7 +562,10 @@
   {
    "bar": 72,
    "beat": 1.061,
-   "move": "sweep_exchange"
+   "move": "sweep_exchange",
+   "skip": [
+    1.749999
+   ]
   },
   {
    "bar": 75,
@@ -590,7 +610,9 @@
    "beat": 1.061,
    "move": "rail_rebound",
    "skip": [
-    1.5
+    1.5,
+    0.749999,
+    2.750001
    ]
   },
   {
@@ -682,7 +704,8 @@
    "beat": 1.061,
    "move": "diagonal_turn",
    "skip": [
-    1e-06
+    1e-06,
+    2.750001
    ]
   },
   {
@@ -820,7 +843,10 @@
   {
    "bar": 131,
    "beat": 1.061,
-   "move": "upper_answer"
+   "move": "upper_answer",
+   "skip": [
+    2.5
+   ]
   },
   {
    "bar": 132,
@@ -1022,7 +1048,10 @@
    "move": "rail_rebound",
    "mirror": true,
    "skip": [
-    1.500001
+    1.500001,
+    0.75,
+    2.749999,
+    3.250001
    ]
   },
   {
@@ -1031,7 +1060,8 @@
    "move": "sweep_exchange",
    "skip": [
     0.0,
-    1.0
+    1.0,
+    1.750001
    ]
   },
   {
@@ -1124,7 +1154,8 @@
    "beat": 1.061,
    "move": "diagonal_turn",
    "skip": [
-    2.000001
+    2.000001,
+    2.750001
    ]
   },
   {
@@ -3610,156 +3641,6 @@
      "beat": 4.781,
      "gx": -1.4,
      "gy": 2.84
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 1.061,
-   "hand": "left",
-   "gx": 0,
-   "gy": 3.45,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 1.301,
-     "gx": -2.65,
-     "gy": 2.95
-    },
-    {
-     "bar": 79,
-     "beat": 1.571,
-     "gx": -3.13,
-     "gy": 0.77
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 1.061,
-   "hand": "right",
-   "gx": 0,
-   "gy": -2.55,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 1.301,
-     "gx": 2.25,
-     "gy": -1.45
-    },
-    {
-     "bar": 79,
-     "beat": 1.541,
-     "gx": 2.5,
-     "gy": 1.4
-    },
-    {
-     "bar": 79,
-     "beat": 1.781,
-     "gx": 1.4,
-     "gy": 2.6900000000000004
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 2.061,
-   "hand": "right",
-   "gx": 0,
-   "gy": 3.45,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 2.301,
-     "gx": 2.75,
-     "gy": 3.15
-    },
-    {
-     "bar": 79,
-     "beat": 2.541,
-     "gx": 2.84,
-     "gy": 0.93
-    },
-    {
-     "bar": 79,
-     "beat": 2.781,
-     "gx": 1.65,
-     "gy": -1.5699999999999998
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 2.061,
-   "hand": "left",
-   "gx": 0,
-   "gy": -2.55,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 2.301,
-     "gx": -2.25,
-     "gy": -1.45
-    },
-    {
-     "bar": 79,
-     "beat": 2.541,
-     "gx": -2.5,
-     "gy": 1.4
-    },
-    {
-     "bar": 79,
-     "beat": 2.781,
-     "gx": -1.4,
-     "gy": 2.6900000000000004
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 3.061,
-   "hand": "left",
-   "gx": 0,
-   "gy": 3.45,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 3.301,
-     "gx": -2.65,
-     "gy": 2.95
-    },
-    {
-     "bar": 79,
-     "beat": 3.571,
-     "gx": -3.13,
-     "gy": 0.77
-    }
-   ]
-  },
-  {
-   "bar": 79,
-   "beat": 3.061,
-   "hand": "right",
-   "gx": 0,
-   "gy": -2.55,
-   "rail": [
-    {
-     "bar": 79,
-     "beat": 3.301,
-     "gx": 2.25,
-     "gy": -1.45
-    },
-    {
-     "bar": 79,
-     "beat": 3.541,
-     "gx": 2.5,
-     "gy": 1.4
-    },
-    {
-     "bar": 79,
-     "beat": 3.781,
-     "gx": 1.4,
-     "gy": 2.6900000000000004
     }
    ]
   },
@@ -8215,6 +8096,514 @@
      "gy": -0.8
     }
    ]
+  },
+  {
+   "bar": 79,
+   "beat": 1.06116667,
+   "hand": "left",
+   "gx": 0,
+   "gy": 3.45,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat."
+  },
+  {
+   "bar": 79,
+   "beat": 1.06116667,
+   "hand": "right",
+   "gx": 0,
+   "gy": -2.55,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 1.39833333,
+     "gx": 1.8,
+     "gy": -1.5
+    },
+    {
+     "bar": 79,
+     "beat": 1.71283333,
+     "gx": 2.05,
+     "gy": 0.75
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 1.50033333,
+   "hand": "left",
+   "gx": -2.35,
+   "gy": 1.4,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 1.85166667,
+     "gx": -3.1,
+     "gy": -0.4
+    },
+    {
+     "bar": 79,
+     "beat": 2.20583333,
+     "gx": -1.7,
+     "gy": -2.15
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 1.99616667,
+   "hand": "right",
+   "gx": 1.2,
+   "gy": 3.45,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 2.31916667,
+     "gx": 2.85,
+     "gy": 2.6
+    },
+    {
+     "bar": 79,
+     "beat": 2.7045,
+     "gx": 2.35,
+     "gy": -0.75
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 2.50333333,
+   "hand": "left",
+   "gx": 0,
+   "gy": -2.55,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 2.84333333,
+     "gx": -1.9,
+     "gy": -1.2
+    },
+    {
+     "bar": 79,
+     "beat": 3.155,
+     "gx": -2.05,
+     "gy": 0.9
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 2.99916667,
+   "hand": "right",
+   "gx": 0.65,
+   "gy": -2.75,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 3.55166667,
+     "gx": 3.35,
+     "gy": -1.4
+    },
+    {
+     "bar": 79,
+     "beat": 4.03333333,
+     "gx": 3.15,
+     "gy": 0.12
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 3.50633333,
+   "hand": "left",
+   "gx": -0.9,
+   "gy": 3.2,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat.",
+   "rail": [
+    {
+     "bar": 79,
+     "beat": 3.94833333,
+     "gx": -2.9,
+     "gy": 2.9
+    },
+    {
+     "bar": 79,
+     "beat": 4.5065,
+     "gx": -2.8,
+     "gy": -0.05
+    }
+   ]
+  },
+  {
+   "bar": 79,
+   "beat": 4.498,
+   "hand": "right",
+   "gx": 1.75,
+   "gy": -1.95,
+   "why": "Alternate a curling rail and a free-hand drum reply through the breakbeat."
+  },
+  {
+   "bar": 8,
+   "beat": 2.91216667,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": -1.0,
+   "why": "Let the compact shoulder turn meet the kick before the low handoff."
+  },
+  {
+   "bar": 8,
+   "beat": 2.91216667,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 1.0,
+   "why": "Let the compact shoulder turn meet the kick before the low handoff."
+  },
+  {
+   "bar": 67,
+   "beat": 1.95416667,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.0,
+   "why": "Delay the free right hand onto the first kick under the left rail."
+  },
+  {
+   "bar": 67,
+   "beat": 3.9375,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -3.0,
+   "why": "The low left-hand contact holds back for the drum."
+  },
+  {
+   "bar": 72,
+   "beat": 2.91516667,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": -1.0,
+   "why": "Return the shoulder turn on the kick before the low handoff."
+  },
+  {
+   "bar": 72,
+   "beat": 2.91516667,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 1.0,
+   "why": "Return the shoulder turn on the kick before the low handoff."
+  },
+  {
+   "bar": 85,
+   "beat": 1.94633333,
+   "hand": "right",
+   "gx": 0.0,
+   "gy": 0.0,
+   "why": "The free right hand joins the kick as the left stays on its rail."
+  },
+  {
+   "bar": 85,
+   "beat": 3.91266667,
+   "hand": "left",
+   "gx": 1.0,
+   "gy": -3.0,
+   "why": "Repeat the delayed low left-hand drum contact."
+  },
+  {
+   "bar": 105,
+   "beat": 3.92883333,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 1.0,
+   "why": "Carry the lead-hand reset onto the late kick."
+  },
+  {
+   "bar": 131,
+   "beat": 3.6515,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": 0.0,
+   "why": "Move the left-hand turn onto the pickup."
+  },
+  {
+   "bar": 175,
+   "beat": 1.91283333,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 0.0,
+   "why": "Left hand leads onto the early kick under the right rail."
+  },
+  {
+   "bar": 175,
+   "beat": 3.9245,
+   "hand": "right",
+   "gx": -1.0,
+   "gy": -3.0,
+   "why": "Right hand takes the low kick on the rail handoff."
+  },
+  {
+   "bar": 175,
+   "beat": 4.41466667,
+   "hand": "right",
+   "gx": -2.0,
+   "gy": -3.0,
+   "why": "Carry the right-hand rebound onto the next kick."
+  },
+  {
+   "bar": 176,
+   "beat": 2.92216667,
+   "hand": "left",
+   "gx": 3.0,
+   "gy": -1.0,
+   "why": "Turn the shoulders on the returning kick before the low handoff."
+  },
+  {
+   "bar": 176,
+   "beat": 2.92216667,
+   "hand": "right",
+   "gx": 5.0,
+   "gy": 1.0,
+   "why": "Turn the shoulders on the returning kick before the low handoff."
+  },
+  {
+   "bar": 201,
+   "beat": 3.91633333,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": 1.0,
+   "why": "Delay the last left-hand reset onto the kick."
+  },
+  {
+   "bar": 5,
+   "beat": 2.99233333,
+   "hand": "right",
+   "gx": 2.45,
+   "gy": 1.45,
+   "why": "Free right-hand pickup under the high left rail."
+  },
+  {
+   "bar": 10,
+   "beat": 1.001,
+   "hand": "right",
+   "gx": 2.15,
+   "gy": 0.85,
+   "why": "Lead the step toward the first joined side sweep."
+  },
+  {
+   "bar": 11,
+   "beat": 3.0785,
+   "hand": "left",
+   "gx": -1.2,
+   "gy": -1.85,
+   "why": "Left breaks out from the low return of the joined sweep."
+  },
+  {
+   "bar": 11,
+   "beat": 3.5035,
+   "hand": "right",
+   "gx": 1.5,
+   "gy": -1.1,
+   "why": "Right answers low before the joined landing."
+  },
+  {
+   "bar": 16,
+   "beat": 1.08433333,
+   "hand": "left",
+   "gx": -2,
+   "gy": 1.5,
+   "why": "Flick outward under the vocal entrance before the stacked reply."
+  },
+  {
+   "bar": 32,
+   "beat": 4.57716667,
+   "hand": "right",
+   "gx": 3.65,
+   "gy": 1.45,
+   "why": "Catch the backbeat below the refrain lift."
+  },
+  {
+   "bar": 33,
+   "beat": 1.4555,
+   "hand": "left",
+   "gx": 1.3,
+   "gy": 0.15,
+   "why": "Left-hand reply to the backbeat as the refrain turns back."
+  },
+  {
+   "bar": 56,
+   "beat": 1.07416667,
+   "hand": "left",
+   "gx": 1.15,
+   "gy": -0.4,
+   "why": "Short pickup leads into the first chopped call."
+  },
+  {
+   "bar": 61,
+   "beat": 3.01266667,
+   "hand": "right",
+   "gx": 0.65,
+   "gy": 1.2,
+   "why": "Right starts the four drum replies after the third chopped call."
+  },
+  {
+   "bar": 61,
+   "beat": 3.50566667,
+   "hand": "left",
+   "gx": -2.9,
+   "gy": 0.8,
+   "why": "Left answers the right in the drum fill."
+  },
+  {
+   "bar": 61,
+   "beat": 4.0015,
+   "hand": "right",
+   "gx": 2.1,
+   "gy": -0.6,
+   "why": "Right brings the fill down toward the hip."
+  },
+  {
+   "bar": 61,
+   "beat": 4.50866667,
+   "hand": "left",
+   "gx": -1.65,
+   "gy": -1.95,
+   "why": "Left closes the fill low and leaves space before the last call."
+  },
+  {
+   "bar": 63,
+   "beat": 4.51,
+   "hand": "right",
+   "gx": -2.9,
+   "gy": 0.45,
+   "why": "Pull the right shoulder left before both hands slam."
+  },
+  {
+   "bar": 68,
+   "beat": 1.00566667,
+   "hand": "right",
+   "gx": 1.75,
+   "gy": -1.95,
+   "why": "Drop the released right hand after its rail."
+  },
+  {
+   "bar": 77,
+   "beat": 1.006,
+   "hand": "right",
+   "gx": 2.35,
+   "gy": 1.4,
+   "why": "Give the kick a higher right-hand entry into the breakbeat."
+  },
+  {
+   "bar": 81,
+   "beat": 4.0035,
+   "hand": "left",
+   "gx": -1.7,
+   "gy": 1.6,
+   "why": "Left catches the kick in the handoff from the right."
+  },
+  {
+   "bar": 82,
+   "beat": 1.0065,
+   "hand": "right",
+   "gx": 3.35,
+   "gy": -1.85,
+   "why": "Right leads the low pickup into the wide sweep."
+  },
+  {
+   "bar": 94,
+   "beat": 4.49666667,
+   "hand": "left",
+   "gx": -2.25,
+   "gy": -1.6,
+   "why": "Close the small bass pickup before the upper hand opens."
+  },
+  {
+   "bar": 107,
+   "beat": 1.009,
+   "hand": "right",
+   "gx": -0.25,
+   "gy": 1.85,
+   "why": "An upper pickup sets up the low vocal side swing."
+  },
+  {
+   "bar": 159,
+   "beat": 1.5055,
+   "hand": "right",
+   "gx": 2.4,
+   "gy": 2.0,
+   "why": "Right starts the staggered climb into the mirrored drop."
+  },
+  {
+   "bar": 159,
+   "beat": 2.49716667,
+   "hand": "left",
+   "gx": -1.7,
+   "gy": -0.5,
+   "why": "Left answers lower while the right stays out."
+  },
+  {
+   "bar": 159,
+   "beat": 3.50016667,
+   "hand": "right",
+   "gx": 3.35,
+   "gy": -2,
+   "why": "Right cuts down toward the landing."
+  },
+  {
+   "bar": 159,
+   "beat": 4.50316667,
+   "hand": "left",
+   "gx": 2.65,
+   "gy": -2.7,
+   "why": "Left gathers across the body just before the joined low landing."
+  },
+  {
+   "bar": 163,
+   "beat": 1.01233333,
+   "hand": "left",
+   "gx": -2.7,
+   "gy": -2.9,
+   "why": "Start moving toward the open side from the low landing."
+  },
+  {
+   "bar": 175,
+   "beat": 1.50766667,
+   "hand": "left",
+   "gx": 1.1,
+   "gy": -1.6,
+   "why": "Left catches the first drum while the right stays on the rail."
+  },
+  {
+   "bar": 177,
+   "beat": 1.01316667,
+   "hand": "right",
+   "gx": 2.3,
+   "gy": -1.1,
+   "why": "Right flicks outward after the shared rail release."
+  },
+  {
+   "bar": 193,
+   "beat": 1.00116667,
+   "hand": "left",
+   "gx": -1.9,
+   "gy": -1.75,
+   "why": "Push off the center toward the last left-side sweep."
+  },
+  {
+   "bar": 207,
+   "beat": 2.005,
+   "hand": "left",
+   "gx": -2.25,
+   "gy": 1.25,
+   "why": "Left starts the closing lift against the low right hand."
+  },
+  {
+   "bar": 207,
+   "beat": 3.008,
+   "hand": "right",
+   "gx": 3.4,
+   "gy": -0.95,
+   "why": "Right gives the closing turn a separate drum reply."
   }
  ],
  "walls": [],
@@ -8269,11 +8658,29 @@
    "minY": 0.32
   },
   {
+   "name": "Right hand begins the four drum replies after the third chopped call",
+   "time": 86.878,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Left hand lands low on the last drum before the final call",
+   "time": 87.406,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "Chopped call 4 catches then cuts",
    "time": 88.82,
    "kind": "hit",
    "hand": "left",
    "minY": 0.32
+  },
+  {
+   "name": "Right shoulder dips across into the first drop",
+   "time": 90.23,
+   "hand": "right",
+   "kind": "hit"
   },
   {
    "name": "Biggest first drop lands low outside",
@@ -8290,6 +8697,24 @@
    "minY": 0.24
   },
   {
+   "name": "Left hand starts the breakbeat exchange",
+   "time": 111.756,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Left hand cuts down through the breakbeat",
+   "time": 112.11,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Right hand releases the breakbeat into the low landing",
+   "time": 112.814,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
    "name": "Middle lift opens high before the step",
    "time": 135.587,
    "kind": "hit",
@@ -8302,6 +8727,24 @@
    "kind": "hit",
    "hand": "right",
    "shape": "joined"
+  },
+  {
+   "name": "Right hand starts the staggered buildup to the mirrored drop",
+   "time": 224.699,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Left hand answers below the right during the build",
+   "time": 225.049,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Left hand gathers into the mirrored low landing",
+   "time": 225.757,
+   "hand": "left",
+   "kind": "hit"
   },
   {
    "name": "Final drop recalls the outside step with opposite lead",

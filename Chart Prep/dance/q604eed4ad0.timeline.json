@@ -1167,10 +1167,10 @@
   },
   {
    "bar": -7,
-   "beat": 4.0,
+   "beat": 3.982892,
    "hand": "both",
    "gx": 1,
-   "gy": 4,
+   "gy": 5,
    "peak": true
   },
   {
@@ -4837,6 +4837,78 @@
    "gx": -5.0,
    "gy": -1.0,
    "tap": true
+  },
+  {
+   "bar": -21,
+   "beat": 3.7328952,
+   "hand": "right",
+   "gx": 4.35,
+   "gy": 1.55,
+   "why": "Right catches the snare on the way up to the shoulder."
+  },
+  {
+   "bar": -17,
+   "beat": 2.3267504,
+   "hand": "both",
+   "gx": 3.6,
+   "gy": 0.15,
+   "why": "Both hands catch the low detour on the descending swing."
+  },
+  {
+   "bar": -16,
+   "beat": 2.3303552,
+   "hand": "both",
+   "gx": 3.6,
+   "gy": 0.15,
+   "why": "Repeat the low detour when the hook comes around."
+  },
+  {
+   "bar": -15,
+   "beat": 1.3276368,
+   "hand": "both",
+   "gx": 1.7,
+   "gy": -1.55,
+   "why": "Climb from the floor on the next drum."
+  },
+  {
+   "bar": -6,
+   "beat": 1.3340544,
+   "hand": "both",
+   "gx": -1.75,
+   "gy": -1.45,
+   "why": "The opposite-side swing starts on the drum."
+  },
+  {
+   "bar": 11,
+   "beat": 3.7354712,
+   "hand": "right",
+   "gx": -2.65,
+   "gy": -2.1,
+   "why": "Right hand takes the low drum inside the leaning stomp."
+  },
+  {
+   "bar": 14,
+   "beat": 2.3278904,
+   "hand": "both",
+   "gx": 3.6,
+   "gy": 0.15,
+   "why": "Return the same descent as the first hook."
+  },
+  {
+   "bar": 14,
+   "beat": 4.3296928,
+   "hand": "left",
+   "gx": -4.9,
+   "gy": 1.2,
+   "why": "Left hand breaks from the high join first to start the lower sweep."
+  },
+  {
+   "bar": 39,
+   "beat": 1.337948,
+   "hand": "both",
+   "gx": 1.8,
+   "gy": -1.4,
+   "why": "Catch the kick as the later swing lifts to the outside."
   }
  ],
  "lights": [
@@ -4869,6 +4941,27 @@
  ],
  "musicalCues": [
   {
+   "time": 24.544,
+   "hand": "right",
+   "name": "Joined drum on the descending chorus swing",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 26.39,
+   "hand": "right",
+   "name": "The joined drum repeats on the next descent",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 43.751,
+   "hand": "right",
+   "name": "Exposed high joined hit before the floor return",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
    "name": "Chorus A: rising sustain",
    "time": 55.577,
    "hand": "left",
@@ -4879,6 +4972,13 @@
    "time": 62.852,
    "hand": "right",
    "kind": "hit"
+  },
+  {
+   "time": 81.719,
+   "hand": "right",
+   "name": "Descending drum contact returns with the hook",
+   "kind": "hit",
+   "shape": "joined"
   },
   {
    "name": "Low offbeat pickup after the final wall",

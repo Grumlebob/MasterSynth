@@ -9,7 +9,7 @@
  "bounce": 1.72,
  "useMoveWalls": false,
  "useCrouchWalls": false,
- "status": "The heartbeat, switch and two high title curls keep their timing. Low kick steps and higher backbeat replies add movement across the alternating chapters.",
+ "status": "Heartbeat, scream, switch and title rails retain their timing. The title pickups trade hands, joined targets mark the bass scoop turns and the exposed middle hit gets an overhead reply.",
  "sections": [
   {
    "bar": -21,
@@ -62,6 +62,11 @@
    "name": "Pre-refrain opens up toward the title gesture"
   },
   {
+   "bar": 14,
+   "beat": 4.52705367,
+   "name": "Alternating drum pickups into the first title"
+  },
+  {
    "bar": 15,
    "beat": 4.8312675,
    "name": "Title travels from high to low"
@@ -97,6 +102,11 @@
    "name": "The voice gains reach into the refrain"
   },
   {
+   "bar": 46,
+   "beat": 4.535227,
+   "name": "Mirror the title pickup and upper curl"
+  },
+  {
    "bar": 47,
    "beat": 1.0,
    "name": "Refrain expands during the stronger kick return"
@@ -115,6 +125,11 @@
    "bar": 53,
    "beat": 1.0,
    "name": "Pivot releases into outward steps"
+  },
+  {
+   "bar": 54,
+   "beat": 4.34615267,
+   "name": "The right reaches overhead while the left curls down"
   },
   {
    "bar": 58,
@@ -439,7 +454,8 @@
    "move": "bow_exchange",
    "mirror": true,
    "skip": [
-    -1e-06
+    -1e-06,
+    1
    ]
   },
   {
@@ -2142,21 +2158,33 @@
    "rail": [
     {
      "bar": 4,
-     "beat": 3.232,
-     "gx": -1.6,
-     "gy": -3.73
+     "beat": 3.0931034,
+     "gx": -0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 4,
-     "beat": 3.472,
-     "gx": -3.92,
-     "gy": -2.93
+     "beat": 3.15560498,
+     "gx": -0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 4,
-     "beat": 3.772,
-     "gx": -4.55,
-     "gy": 0.62
+     "beat": 3.21810452,
+     "gx": -1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 4,
+     "beat": 3.28060407,
+     "gx": -2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 4,
+     "beat": 3.33713017,
+     "gx": -2.65624,
+     "gy": -3.61417
     }
    ]
   },
@@ -2196,21 +2224,33 @@
    "rail": [
     {
      "bar": 5,
-     "beat": 1.232,
-     "gx": -1.6,
-     "gy": -3.73
+     "beat": 1.09310506,
+     "gx": -0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 5,
-     "beat": 1.472,
-     "gx": -3.92,
-     "gy": -2.93
+     "beat": 1.1556046,
+     "gx": -0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 5,
-     "beat": 1.772,
-     "gx": -4.55,
-     "gy": 0.62
+     "beat": 1.21810414,
+     "gx": -1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 5,
+     "beat": 1.28060369,
+     "gx": -2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 5,
+     "beat": 1.30320233,
+     "gx": -2.30758,
+     "gy": -3.67056
     }
    ]
   },
@@ -6856,21 +6896,33 @@
    "rail": [
     {
      "bar": 53,
-     "beat": 1.232,
-     "gx": -1.6,
-     "gy": -3.73
+     "beat": 1.09310506,
+     "gx": -0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 53,
-     "beat": 1.472,
-     "gx": -3.92,
-     "gy": -2.93
+     "beat": 1.1556046,
+     "gx": -0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 53,
-     "beat": 1.772,
-     "gx": -4.55,
-     "gy": 0.62
+     "beat": 1.21810415,
+     "gx": -1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 53,
+     "beat": 1.28060369,
+     "gx": -2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 53,
+     "beat": 1.29716383,
+     "gx": -2.24552,
+     "gy": -3.6806
     }
    ]
   },
@@ -6910,21 +6962,33 @@
    "rail": [
     {
      "bar": 53,
-     "beat": 3.232,
-     "gx": 1.6,
-     "gy": -3.73
+     "beat": 3.09310468,
+     "gx": 0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 53,
-     "beat": 3.472,
-     "gx": 3.92,
-     "gy": -2.93
+     "beat": 3.15560422,
+     "gx": 0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 53,
-     "beat": 3.772,
-     "gx": 4.55,
-     "gy": 0.62
+     "beat": 3.21810377,
+     "gx": 1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 53,
+     "beat": 3.28060534,
+     "gx": 2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 53,
+     "beat": 3.3059325,
+     "gx": 2.33562,
+     "gy": -3.66603
     }
    ]
   },
@@ -7845,21 +7909,33 @@
    "rail": [
     {
      "bar": 61,
-     "beat": 1.232,
-     "gx": -1.6,
-     "gy": -3.73
+     "beat": 1.09310506,
+     "gx": -0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 61,
-     "beat": 1.472,
-     "gx": -3.92,
-     "gy": -2.93
+     "beat": 1.15560461,
+     "gx": -0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 61,
-     "beat": 1.772,
-     "gx": -4.55,
-     "gy": 0.62
+     "beat": 1.21810415,
+     "gx": -1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 61,
+     "beat": 1.28060369,
+     "gx": -2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 61,
+     "beat": 1.28700817,
+     "gx": -2.14116,
+     "gy": -3.69748
     }
    ]
   },
@@ -7923,21 +7999,33 @@
    "rail": [
     {
      "bar": 61,
-     "beat": 3.232,
-     "gx": 1.6,
-     "gy": -3.73
+     "beat": 3.09310468,
+     "gx": 0.35625,
+     "gy": -3.07974
     },
     {
      "bar": 61,
-     "beat": 3.472,
-     "gx": 3.92,
-     "gy": -2.93
+     "beat": 3.15560422,
+     "gx": 0.87125,
+     "gy": -3.45428
     },
     {
      "bar": 61,
-     "beat": 3.772,
-     "gx": 4.55,
-     "gy": 0.62
+     "beat": 3.21810377,
+     "gx": 1.46525,
+     "gy": -3.68471
+    },
+    {
+     "bar": 61,
+     "beat": 3.28060534,
+     "gx": 2.07535,
+     "gy": -3.70812
+    },
+    {
+     "bar": 61,
+     "beat": 3.30594267,
+     "gx": 2.33573,
+     "gy": -3.66601
     }
    ]
   },
@@ -11117,6 +11205,364 @@
    "hand": "left",
    "gx": -2.05,
    "gy": -3.55
+  },
+  {
+   "bar": 4,
+   "beat": 3.55874533,
+   "hand": "both",
+   "gx": -4.2232,
+   "gy": -1.9556,
+   "why": "Catch both hands just as the first low scoop starts to rise on the kick.",
+   "rail": [
+    {
+     "bar": 4,
+     "beat": 3.65560336,
+     "gx": -4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 4,
+     "beat": 3.71810494,
+     "gx": -4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 4,
+     "beat": 3.76497959,
+     "gx": -4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": 5,
+   "beat": 1.5248175,
+   "hand": "both",
+   "gx": -4.12366,
+   "gy": -2.38059,
+   "why": "Repeat the joined break inside the return scoop.",
+   "rail": [
+    {
+     "bar": 5,
+     "beat": 1.59310344,
+     "gx": -4.31529,
+     "gy": -1.50841
+    },
+    {
+     "bar": 5,
+     "beat": 1.65560501,
+     "gx": -4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 5,
+     "beat": 1.71810456,
+     "gx": -4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 5,
+     "beat": 1.76497921,
+     "gx": -4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": 53,
+   "beat": 1.518779,
+   "hand": "both",
+   "gx": -4.0985,
+   "gy": -2.44187,
+   "why": "Mark the scoop turning point at the first kick after the switch.",
+   "rail": [
+    {
+     "bar": 53,
+     "beat": 1.59310344,
+     "gx": -4.31529,
+     "gy": -1.50841
+    },
+    {
+     "bar": 53,
+     "beat": 1.65560502,
+     "gx": -4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 53,
+     "beat": 1.71810456,
+     "gx": -4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 53,
+     "beat": 1.76497922,
+     "gx": -4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": 53,
+   "beat": 3.52754767,
+   "hand": "both",
+   "gx": 4.13504,
+   "gy": -2.35288,
+   "why": "Repeat the squat and lift to the opposite side.",
+   "rail": [
+    {
+     "bar": 53,
+     "beat": 3.59310509,
+     "gx": 4.31529,
+     "gy": -1.50841
+    },
+    {
+     "bar": 53,
+     "beat": 3.65560464,
+     "gx": 4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 53,
+     "beat": 3.71810418,
+     "gx": 4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 53,
+     "beat": 3.76497884,
+     "gx": 4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": 61,
+   "beat": 1.50862333,
+   "hand": "both",
+   "gx": -4.05618,
+   "gy": -2.54493,
+   "why": "Join on the bass at the bend of the left scoop.",
+   "rail": [
+    {
+     "bar": 61,
+     "beat": 1.59310344,
+     "gx": -4.31529,
+     "gy": -1.50841
+    },
+    {
+     "bar": 61,
+     "beat": 1.65560502,
+     "gx": -4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 61,
+     "beat": 1.71810456,
+     "gx": -4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 61,
+     "beat": 1.76497922,
+     "gx": -4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": 61,
+   "beat": 3.52755783,
+   "hand": "both",
+   "gx": 4.13508,
+   "gy": -2.35278,
+   "why": "Join on the matching bass attack on the right.",
+   "rail": [
+    {
+     "bar": 61,
+     "beat": 3.59310509,
+     "gx": 4.31529,
+     "gy": -1.50841
+    },
+    {
+     "bar": 61,
+     "beat": 3.65560464,
+     "gx": 4.42356,
+     "gy": -0.64667
+    },
+    {
+     "bar": 61,
+     "beat": 3.71810418,
+     "gx": 4.49671,
+     "gy": 0.11558
+    },
+    {
+     "bar": 61,
+     "beat": 3.76497884,
+     "gx": 4.55011,
+     "gy": 0.62034
+    }
+   ]
+  },
+  {
+   "bar": -5,
+   "beat": 1.005839,
+   "hand": "left",
+   "gx": -3,
+   "gy": 2,
+   "why": "Left winds out on the first drum before the first switch."
+  },
+  {
+   "bar": -5,
+   "beat": 2.02038917,
+   "hand": "right",
+   "gx": 3,
+   "gy": 0,
+   "why": "Right answers low ahead of the first joined catch."
+  },
+  {
+   "bar": -1,
+   "beat": 1.53751717,
+   "hand": "left",
+   "gx": -2,
+   "gy": 1,
+   "why": "Lead the fall from the high join into the left-side landing."
+  },
+  {
+   "bar": 15,
+   "beat": 1.01094733,
+   "hand": "left",
+   "gx": -1,
+   "gy": 2,
+   "why": "Left rises off the low step into the first title pickup."
+  },
+  {
+   "bar": 15,
+   "beat": 1.53957067,
+   "hand": "right",
+   "gx": 2,
+   "gy": 3,
+   "why": "Right takes the second pickup before it drops back to the hip."
+  },
+  {
+   "bar": 15,
+   "beat": 3.53614033,
+   "hand": "left",
+   "gx": -2,
+   "gy": -3,
+   "why": "Left drops before the title carries it high again."
+  },
+  {
+   "bar": 16,
+   "beat": 1.056949,
+   "hand": "right",
+   "gx": 0,
+   "gy": -1,
+   "why": "Catch the backbeat below the title rail without interrupting the vocal arc."
+  },
+  {
+   "bar": 17,
+   "beat": 3.69117183,
+   "hand": "right",
+   "gx": 2,
+   "gy": 3,
+   "why": "Let the right hand open before the low switch setup."
+  },
+  {
+   "bar": 19,
+   "beat": 1.01603533,
+   "hand": "right",
+   "gx": 1,
+   "gy": -1,
+   "why": "The right drops from the high setup on the first drum."
+  },
+  {
+   "bar": 19,
+   "beat": 2.780824,
+   "hand": "left",
+   "gx": -1,
+   "gy": 2,
+   "why": "The left hand lifts on the answer before the side pivot."
+  },
+  {
+   "bar": 36,
+   "beat": 3.52015583,
+   "hand": "right",
+   "gx": 3,
+   "gy": 2,
+   "why": "Right hand carries the drum out of the low joined hit."
+  },
+  {
+   "bar": 37,
+   "beat": 1.50655967,
+   "hand": "right",
+   "gx": 0,
+   "gy": 3,
+   "why": "A high drum contact counters the long low left rail."
+  },
+  {
+   "bar": 45,
+   "beat": 1.508603,
+   "hand": "left",
+   "gx": -3,
+   "gy": 0,
+   "why": "Give the open left hand the drum before the high join."
+  },
+  {
+   "bar": 47,
+   "beat": 1.00285533,
+   "hand": "right",
+   "gx": 1,
+   "gy": 3,
+   "why": "Right rises inward ahead of the title return, reversing the first pickup."
+  },
+  {
+   "bar": 47,
+   "beat": 1.53147867,
+   "hand": "left",
+   "gx": -2,
+   "gy": 3,
+   "why": "Left takes the second pickup before the returning title turn."
+  },
+  {
+   "bar": 49,
+   "beat": 1.52385683,
+   "hand": "left",
+   "gx": -3,
+   "gy": -2,
+   "why": "Drop the free hand after the upper title line releases."
+  },
+  {
+   "bar": 51,
+   "beat": 2.772732,
+   "hand": "right",
+   "gx": 1,
+   "gy": 2,
+   "why": "Set up the inward shoulder turn ahead of the switch call."
+  },
+  {
+   "bar": 75,
+   "beat": 2.77479567,
+   "hand": "right",
+   "gx": 3,
+   "gy": -1,
+   "why": "A low right reply foreshadows the final full switch."
+  },
+  {
+   "bar": 76,
+   "beat": 3.5425715,
+   "hand": "right",
+   "gx": 2,
+   "gy": 1,
+   "why": "The right hand opens across into the first synth handoff after the switch."
+  },
+  {
+   "bar": 55,
+   "beat": 1.98691817,
+   "hand": "right",
+   "gx": 1,
+   "gy": 5,
+   "why": "Reach overhead for the exposed hit while the left curls down, then drop into the next rail."
   }
  ],
  "walls": [],
@@ -11142,11 +11588,23 @@
    "minY": 0.26
   },
   {
+   "time": 71.592,
+   "hand": "left",
+   "name": "Left hand rises on the first title pickup",
+   "kind": "hit"
+  },
+  {
    "name": "Title sends its first hand high across the body",
    "time": 73.471,
    "kind": "hit",
    "hand": "left",
    "minY": 0.4
+  },
+  {
+   "time": 73.563,
+   "hand": "right",
+   "name": "Right hand catches the drum below the first title rail",
+   "kind": "hit"
   },
   {
    "name": "Title figure turns into the low traveling contact",
@@ -11161,6 +11619,12 @@
    "kind": "hit",
    "hand": "left",
    "minY": 0.26
+  },
+  {
+   "time": 134.544,
+   "hand": "right",
+   "name": "Right hand takes the mirrored title pickup",
+   "kind": "hit"
   },
   {
    "name": "Title sends its first hand high across the body",
@@ -11182,6 +11646,26 @@
    "kind": "hit",
    "hand": "right",
    "minY": 0.26
+  },
+  {
+   "time": 146.602,
+   "hand": "left",
+   "name": "Joined bass contact inside the left scoop",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 147.59,
+   "hand": "right",
+   "name": "Joined bass contact inside the right scoop",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 150.767,
+   "hand": "right",
+   "name": "Overhead reply above the left falling rail",
+   "kind": "hit"
   },
   {
    "name": "Bridge carries the held line up",

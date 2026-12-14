@@ -1,6 +1,14 @@
-# Cue-First Master Choreography for 15 Songs
+# Cue-First Master Choreography and Full Catalog Review
 
 Build 15 original Master charts around the sounds the player will remember. Give each recording a recognizable movement for its main hook, a distinct response to its sharpest sound or transition, and a return the player can recognize by feel. Use the [Synth Riders mapping guide](../AGENTS.md) for movement and packaging checks.
+
+## Full catalog goal
+
+Finish and verify all **34 installed Master exports** in `Songs/`, including Too Easy V2. The 15-song Cue-First work below is part of this goal. Use the [catalog pass](Master%20Catalog%20Choreography%20Pass.md) as the prior review and [current Cue-First progress](Cue-First%20progress.md) for the latest versions of the 15 charts.
+
+Review the six editable beat-led charts identified below 90%: Under Control, I Dare You, Dead Wrong Intro, Yale Yale, Beggin’, and BLKKK SKKKN HEAD. Aim for 90% on exported ticks where the added drum replies serve the music and leave room for the next move. Keep the 80% floor for beat-led releases, the acoustic and protected-chart exceptions, and the final-song guard. Publish one current package per chart directly in `Songs/`. Use temporary files for any offline drafts. Finish and verify the whole catalog before requesting any play feedback.
+
+The full catalog passed offline verification on December 11. All 34 current packages are in [Songs](../Songs/). The 29 beat-led charts cover 90.00–95.00% of detected strong hits, and all five acoustic and protected charts pass their applicable 75% floor. The [release record](Master%20Catalog%20Choreography%20Pass.md#full-catalog-follow-up) lists the revisions and verified checks.
 
 ## Prep ready for authoring
 
@@ -28,7 +36,7 @@ Use the first echo run at **57.285, 57.835, 58.380 s** and its return at **127.1
 | 4. Remaining short songs | Move Me, Your Lips Are My Cigarette, Outside, BoJack guitar ending, I Don’t Sleep | The first playable phrase already requires a full-size figure, fast hand exchange, or strong side step. |
 | 5. Remaining full-length songs | Be Alright, Просто рядом иди, Grease, Son of Man, Sweet Dreams, Shooting Superstars | Each track receives its own signature movement, sustained dance passages, and a distinct finish. |
 
-Complete one track's cue design and review before decorating the next. Continue preparing independent tracks while a headset playtest is pending.
+Complete one track's cue design and review before decorating the next. Complete the offline catalog review before asking for headset feedback.
 
 ## 1. Stage the exact recording and timing
 
@@ -100,8 +108,8 @@ raise SystemExit(bool(review_package(Path(package), timeline.get('musicalCues', 
 
 4. Read the gate report. Check early travel and side changes, both full-size crossover routes, the two outside-opening dance passages, heights, reaches, figures, yellow targets, rail shape and speed, wall clearance, accidental overlaps, and the reported match rate to strong kick and snare attacks. The published hard minimum is 15% figures and 4% yellow targets. The short-song figure goal is 25%. Correct issues on the source timeline and retest the changed ranges and final ticks.
 5. Confirm the archive has matching Ogg bytes and song-named art, a single populated Master difficulty, integer target and timeline keys, and playable start and end bounds. `pack_synth.verify(..., compatible=True)` and the publish command enforce the archive form. Note the final timeline path and draft path in the progress log.
-6. Import the verified draft when the headset is available. Start it, check the track-list cover, and play the marked phrases at song speed. A useful note has `timestamp → what it felt like → one concrete change`. Replay a changed phrase with its approach and exit.
-7. Use `build_dance.py <id> --publish` to make the one current Master package for the song. Record the final hash and keep its editable timeline. Keep needed older drafts in the project history. Record game import, playback, and headset feedback separately from the offline checks.
+6. Use `build_dance.py <id> --publish` to make the one current Master package for the song. Record the final hash and keep its editable timeline. Keep needed older drafts in the project history.
+7. Finish and verify every catalog release. If game import or headset play happens after the catalog release, record Start, track-list cover, playback, and feedback separately from the offline checks. A useful note has `timestamp → what it felt like → one concrete change`.
 
 ## Song briefs
 
@@ -215,8 +223,8 @@ Times are elapsed in the exact prepared Ogg. A list of times names a place to li
 - **Low break and late lift.** Give the thinner texture around **111–116 s** a short voice-led recovery. Make **150.204 s** a broad push and compare the later repeat around **173.64 s** before choosing the final synth response.
 - **Finish.** Keep the recognizable synth hand pattern until the thinner last phrase and make the final physical release clear. [Requested version](https://www.youtube.com/watch?v=ho7wc9PGGE0) · [The White Panda’s upload identifies the mashup layers](https://www.youtube.com/watch?v=jGskWuz7Rwg)
 
-## Progress and required hands-on checks
+## Progress and release checks
 
-For each song, record `grid checked`, `signature timings checked`, `source complete`, `draft audit passed`, `headset Start and play checked`, and `published`. Keep a short record of the exact cue times, chosen gesture, variation on the return, and build version the feedback applies to.
+For each song, record `grid checked`, `signature timings checked`, `source complete`, `draft audit passed`, and `published`. Keep a short record of the exact cue times, chosen gesture, variation on the return, and build hash.
 
-The remaining hands-on task is the actual **headset import and playtest** once drafts exist. A player should confirm Start and cover display, whether each landmark feels matched to its sound, and whether the fast openings, crossings, and leans feel good at speed. Record the timestamp and one change to try for each issue. The workspace agent can prepare exports, audit ticks, investigate audio timing and apply the revisions while headset feedback is pending.
+The release is the completed catalog in `Songs/`, verified offline against the exact recordings and source timelines. Any hands-on feedback is a follow-up to the completed release.

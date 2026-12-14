@@ -301,7 +301,10 @@
   {
    "bar": 33,
    "beat": 1.048,
-   "move": "seesaw_flap"
+   "move": "seesaw_flap",
+   "skip": [
+    0.0
+   ]
   },
   {
    "bar": 33,
@@ -857,14 +860,6 @@
    "peak": true
   },
   {
-   "bar": 30,
-   "beat": 4.05425,
-   "hand": "both",
-   "gx": -2,
-   "gy": 4,
-   "peak": true
-  },
-  {
    "bar": 35,
    "beat": 1.05425,
    "hand": "both",
@@ -947,14 +942,6 @@
    "hand": "right",
    "gx": 3,
    "gy": 5,
-   "peak": true
-  },
-  {
-   "bar": 66,
-   "beat": 4.05425,
-   "hand": "both",
-   "gx": 0,
-   "gy": -4,
    "peak": true
   },
   {
@@ -3847,6 +3834,66 @@
      "gy": -0.95
     }
    ]
+  },
+  {
+   "bar": 30,
+   "beat": 3.998,
+   "hand": "both",
+   "gx": -2,
+   "gy": 5,
+   "why": "Lift the joined accent before the windmill."
+  },
+  {
+   "bar": 33,
+   "beat": 1.012,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": -2.0,
+   "why": "Accent the flap with a higher right-hand attack.",
+   "rail": [
+    {
+     "bar": 33,
+     "beat": 1.173,
+     "gx": -2.91807,
+     "gy": -0.63277
+    },
+    {
+     "bar": 33,
+     "beat": 1.298,
+     "gx": -2.89978,
+     "gy": 1.19678
+    }
+   ]
+  },
+  {
+   "bar": 33,
+   "beat": 1.012,
+   "hand": "right",
+   "gx": 3.5,
+   "gy": 5,
+   "why": "Accent the flap with a higher right-hand attack.",
+   "rail": [
+    {
+     "bar": 33,
+     "beat": 1.173,
+     "gx": 2.5823,
+     "gy": 1.96342
+    },
+    {
+     "bar": 33,
+     "beat": 1.298,
+     "gx": 2.59985,
+     "gy": 0.13314
+    }
+   ]
+  },
+  {
+   "bar": 66,
+   "beat": 4.0,
+   "hand": "both",
+   "gx": 0,
+   "gy": 5,
+   "why": "Rebound from the low joined beat into a high accent."
   }
  ],
  "walls": [

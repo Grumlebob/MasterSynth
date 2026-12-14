@@ -1836,6 +1836,190 @@
    "hand": "right",
    "gx": 3,
    "gy": 1
+  },
+  {
+   "bar": 2,
+   "beat": 3.5189,
+   "hand": "left",
+   "gx": -0.8,
+   "gy": -1.5,
+   "why": "Let the left lead across on the first backbeat before the low join."
+  },
+  {
+   "bar": 2,
+   "beat": 4.5122,
+   "hand": "right",
+   "gx": -2,
+   "gy": -0.85,
+   "why": "The right rises first on the other side of the opening step."
+  },
+  {
+   "bar": 6,
+   "beat": 3.0232,
+   "hand": "left",
+   "gx": 1.5,
+   "gy": -1,
+   "why": "Catch the drum with the compact left reply before the right rail."
+  },
+  {
+   "bar": 7,
+   "beat": 1.4739,
+   "hand": "left",
+   "gx": -3,
+   "gy": 0.5,
+   "why": "Raise the free hand after the low rail release."
+  },
+  {
+   "bar": 10,
+   "beat": 1.9836,
+   "hand": "left",
+   "gx": -1,
+   "gy": 2,
+   "why": "The left opens out on the backbeat before the next low reply."
+  },
+  {
+   "bar": 15,
+   "beat": 2.0134,
+   "hand": "left",
+   "gx": -2.3,
+   "gy": -0.4,
+   "why": "Leave the upper rail in place while the left takes the drum."
+  },
+  {
+   "bar": 28,
+   "beat": 3.7146,
+   "hand": "both",
+   "gx": 2.45,
+   "gy": -1.25,
+   "why": "Step down across the drum toward the joined low landing."
+  },
+  {
+   "bar": 30,
+   "beat": 2.5228,
+   "hand": "both",
+   "gx": 2.15,
+   "gy": -1,
+   "why": "Catch the kick on the climb as the swing heads right."
+  },
+  {
+   "bar": 30,
+   "beat": 4.5241,
+   "hand": "both",
+   "gx": -2.15,
+   "gy": -1,
+   "why": "Answer the same kick on the left."
+  },
+  {
+   "bar": 38,
+   "beat": 1.019,
+   "hand": "left",
+   "gx": -3,
+   "gy": -2,
+   "why": "Left hand stays low on the kick beneath the right rail."
+  },
+  {
+   "bar": 45,
+   "beat": 1.5265,
+   "hand": "both",
+   "gx": -2.7,
+   "gy": 0.3,
+   "why": "Catch the backbeat on the return to center."
+  },
+  {
+   "bar": 45,
+   "beat": 3.9877,
+   "hand": "both",
+   "gx": 0,
+   "gy": -0.25,
+   "why": "Dip toward the center before the opposite-side lift."
+  },
+  {
+   "bar": 52,
+   "beat": 4.0227,
+   "hand": "right",
+   "gx": 2,
+   "gy": 1.5,
+   "why": "Right opens on the backbeat against the left rail."
+  },
+  {
+   "bar": 56,
+   "beat": 3.0125,
+   "hand": "right",
+   "gx": 4.5,
+   "gy": 1,
+   "why": "Right rises on the first drum as the texture thins."
+  },
+  {
+   "bar": 56,
+   "beat": 4.9928,
+   "hand": "left",
+   "gx": -3.5,
+   "gy": -0.2,
+   "why": "Left answers higher before it gathers inward."
+  },
+  {
+   "bar": 57,
+   "beat": 1.5178,
+   "hand": "right",
+   "gx": 2.75,
+   "gy": -2.3,
+   "why": "Right brings the reply low into the paired handoff."
+  },
+  {
+   "bar": 92,
+   "beat": 1.5206,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": -1.6,
+   "why": "Free left catches the backbeat under the bow rail."
+  },
+  {
+   "bar": 94,
+   "beat": 2.5191,
+   "hand": "left",
+   "gx": -2.0,
+   "gy": -1.6,
+   "why": "Left raises the low response under the right arc."
+  },
+  {
+   "bar": 96,
+   "beat": 2.0203,
+   "hand": "right",
+   "gx": 0.4,
+   "gy": 3.8,
+   "why": "Give the right drum a higher curl before the answering lead."
+  },
+  {
+   "bar": 106,
+   "beat": 2.5209,
+   "hand": "left",
+   "gx": -2,
+   "gy": -1.5,
+   "why": "Left drops first into the low join."
+  },
+  {
+   "bar": 106,
+   "beat": 3.5163,
+   "hand": "right",
+   "gx": 2.4,
+   "gy": -1.5,
+   "why": "Right leads the next rise in the opposite direction."
+  },
+  {
+   "bar": 106,
+   "beat": 4.5222,
+   "hand": "both",
+   "gx": 2.85,
+   "gy": 2,
+   "why": "Catch the drum as the joined hands turn inward."
+  },
+  {
+   "bar": 110,
+   "beat": 3.0017,
+   "hand": "left",
+   "gx": -2.65,
+   "gy": 0.4,
+   "why": "Left sets the side change before the wider landing."
   }
  ],
  "walls": [
@@ -1892,6 +2076,12 @@
    "minY": 0.65
   },
   {
+   "name": "The left hand leads on the first opening backbeat",
+   "time": 5.054,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "First vocal arc rises through the right rail",
    "time": 39.091,
    "hand": "right",
@@ -1904,6 +2094,38 @@
    "kind": "hit",
    "minY": 0.57,
    "shape": "joined"
+  },
+  {
+   "name": "Joined drum on the rightward swing",
+   "time": 57.913,
+   "hand": "right",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Joined drum repeats on the leftward swing",
+   "time": 58.866,
+   "hand": "left",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "name": "Right hand answers the first drum as the texture thins",
+   "time": 107.67,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Left hand answers before the paired handoff",
+   "time": 108.613,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Right hand drops into the paired handoff",
+   "time": 108.863,
+   "hand": "right",
+   "kind": "hit"
   },
   {
    "name": "The same vocal arc crosses back with the left lead",
@@ -1940,6 +2162,12 @@
    "shape": "joined"
   },
   {
+   "name": "Left drum reply under the bow rail",
+   "time": 175.531,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
    "name": "Late snare releases the high right hand",
    "time": 186.237,
    "hand": "right",
@@ -1947,5 +2175,5 @@
    "minY": 0.55
   }
  ],
- "status": "Agent 1 rework. The opening leaves staggered replies under the drum sweep. The shared vocal arc crosses to opposite sides on its two passes. The bridge hands off between long rails, then the full return opens overhead. The late backbeat has a low rail and a separate high snare reply. Make the bridge arrive with a deeper left dip before its measured lift."
+ "status": "The vocal arcs, wall leans and bridge handoff keep their paths. Short drum replies trade hands in the quieter transitions, and two joined contacts mark the returning swing."
 }

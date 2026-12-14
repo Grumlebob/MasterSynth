@@ -52,6 +52,11 @@
    "name": "Title return: right point and left backing answer"
   },
   {
+   "bar": 43,
+   "beat": 2.70686667,
+   "name": "The returned title step drops through two joined drum contacts"
+  },
+  {
    "bar": 45,
    "beat": 1.7223,
    "name": "Instrumental stretch: curved weight changes and held replies"
@@ -65,6 +70,11 @@
    "bar": 62,
    "beat": 1.8423667,
    "name": "Bass lift travels through a wide left-right turn"
+  },
+  {
+   "bar": 71,
+   "beat": 3.47703333,
+   "name": "Trade drum replies before the final point"
   },
   {
    "bar": 72,
@@ -8652,81 +8662,129 @@
    "rail": [
     {
      "bar": 54,
-     "beat": 1.79845,
-     "gx": -2.664,
-     "gy": 0.533
+     "beat": 1.74032417,
+     "gx": -2.85589,
+     "gy": 0.81712
     },
     {
      "bar": 54,
-     "beat": 1.9234833,
-     "gx": -2.053,
-     "gy": -0.612
+     "beat": 1.80282433,
+     "gx": -2.64448,
+     "gy": 0.49744
     },
     {
      "bar": 54,
-     "beat": 2.0485167,
-     "gx": -1.298,
-     "gy": -1.964
+     "beat": 1.8653245,
+     "gx": -2.36138,
+     "gy": -0.0278
     },
     {
      "bar": 54,
-     "beat": 2.17355,
-     "gx": -0.554,
-     "gy": -2.699
+     "beat": 1.92782467,
+     "gx": -2.02707,
+     "gy": -0.6613
     },
     {
      "bar": 54,
-     "beat": 2.2979875,
-     "gx": 0.082,
-     "gy": -2.314
+     "beat": 1.99032483,
+     "gx": -1.65691,
+     "gy": -1.35918
     },
     {
      "bar": 54,
-     "beat": 2.422425,
-     "gx": 0.641,
-     "gy": -1.063
+     "beat": 2.052825,
+     "gx": -1.2714,
+     "gy": -1.99707
     },
     {
      "bar": 54,
-     "beat": 2.5468625,
-     "gx": 1.249,
-     "gy": 0.351
+     "beat": 2.11532517,
+     "gx": -0.8932,
+     "gy": -2.45794
     },
     {
      "bar": 54,
-     "beat": 2.6713,
-     "gx": 1.952,
-     "gy": 1.125
+     "beat": 2.17782533,
+     "gx": -0.53109,
+     "gy": -2.69495
     },
     {
      "bar": 54,
-     "beat": 2.790276,
-     "gx": 2.67,
-     "gy": 1.025
+     "beat": 2.2403255,
+     "gx": -0.2019,
+     "gy": -2.60717
     },
     {
      "bar": 54,
-     "beat": 2.909252,
-     "gx": 3.509,
-     "gy": 0.551
+     "beat": 2.30282567,
+     "gx": 0.10388,
+     "gy": -2.26993
     },
     {
      "bar": 54,
-     "beat": 3.028228,
-     "gx": 4.285,
-     "gy": 0.307
+     "beat": 2.36532583,
+     "gx": 0.38552,
+     "gy": -1.69568
     },
     {
      "bar": 54,
-     "beat": 3.147204,
-     "gx": 4.827,
-     "gy": 0.738
+     "beat": 2.42782417,
+     "gx": 0.66642,
+     "gy": -0.99927
     },
     {
      "bar": 54,
-     "beat": 3.26596,
-     "gx": 5.0,
-     "gy": 2.32
+     "beat": 2.49032433,
+     "gx": 0.96416,
+     "gy": -0.26408
+    },
+    {
+     "bar": 54,
+     "beat": 2.5528245,
+     "gx": 1.28164,
+     "gy": 0.39722
+    },
+    {
+     "bar": 54,
+     "beat": 2.61532467,
+     "gx": 1.62911,
+     "gy": 0.86174
+    },
+    {
+     "bar": 54,
+     "beat": 2.67782483,
+     "gx": 1.99049,
+     "gy": 1.12802
+    },
+    {
+     "bar": 54,
+     "beat": 2.740325,
+     "gx": 2.36138,
+     "gy": 1.13241
+    },
+    {
+     "bar": 54,
+     "beat": 2.80282517,
+     "gx": 2.75786,
+     "gy": 0.97659
+    },
+    {
+     "bar": 54,
+     "beat": 2.86532533,
+     "gx": 3.19678,
+     "gy": 0.73226
+    },
+    {
+     "bar": 54,
+     "beat": 2.9278255,
+     "gx": 3.63643,
+     "gy": 0.49525
+    },
+    {
+     "bar": 54,
+     "beat": 2.95436667,
+     "gx": 3.81195,
+     "gy": 0.43312
     }
    ]
   },
@@ -14404,6 +14462,110 @@
    "gx": 3,
    "gy": -1,
    "tap": true
+  },
+  {
+   "bar": 54,
+   "beat": 3.16703333,
+   "hand": "right",
+   "gx": 4.85721,
+   "gy": 1.05689,
+   "why": "Right marks the end of the scoop before the higher side landing."
+  },
+  {
+   "bar": 12,
+   "beat": 4.38136667,
+   "hand": "right",
+   "gx": 3,
+   "gy": 0.25,
+   "why": "Drop the right hand onto the drum below the previous high join.",
+   "rail": [
+    {
+     "bar": 12,
+     "beat": 4.5922,
+     "gx": 4.2,
+     "gy": -1.8
+    },
+    {
+     "bar": 12,
+     "beat": 4.84886667,
+     "gx": 4.8,
+     "gy": 0
+    },
+    {
+     "bar": 13,
+     "beat": 1.13303333,
+     "gx": 4.05,
+     "gy": 1.9
+    }
+   ]
+  },
+  {
+   "bar": 43,
+   "beat": 3.1927,
+   "hand": "both",
+   "gx": 2,
+   "gy": 0,
+   "why": "Bring the high yellow step through a waist-level drum contact."
+  },
+  {
+   "bar": 44,
+   "beat": 4.2142,
+   "hand": "both",
+   "gx": -2.75,
+   "gy": -3.8,
+   "why": "Dip into the opposite side rise on the live pickup."
+  },
+  {
+   "bar": 62,
+   "beat": 1.34736667,
+   "hand": "both",
+   "gx": -4,
+   "gy": 0,
+   "why": "Step lower on the drum before the late groove lands at the floor."
+  },
+  {
+   "bar": 71,
+   "beat": 3.9702,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": 1.6,
+   "why": "The free left hand takes the backbeat while the right curls down."
+  },
+  {
+   "bar": 72,
+   "beat": 2.4397,
+   "hand": "right",
+   "gx": 1,
+   "gy": -1.5,
+   "why": "Take one compact right-hand reply below the left rail."
+  },
+  {
+   "bar": 73,
+   "beat": 3.3512,
+   "hand": "left",
+   "gx": -1,
+   "gy": 2,
+   "why": "The left hand lifts on the answer as the right resets for the next point.",
+   "rail": [
+    {
+     "bar": 73,
+     "beat": 3.60053333,
+     "gx": -3,
+     "gy": 3.55
+    },
+    {
+     "bar": 73,
+     "beat": 3.89386667,
+     "gx": -4,
+     "gy": -0.2
+    },
+    {
+     "bar": 73,
+     "beat": 4.09553333,
+     "gx": -2.8,
+     "gy": -1
+    }
+   ]
   }
  ],
  "musicalCues": [
@@ -14420,6 +14582,12 @@
    "hand": "right",
    "kind": "hit",
    "minY": 0.65
+  },
+  {
+   "time": 28.415,
+   "hand": "right",
+   "name": "Right hand catches the drum before curling up into the instrumental reply",
+   "kind": "hit"
   },
   {
    "time": 53.104,
@@ -14450,11 +14618,37 @@
    "minY": 0.35
   },
   {
+   "time": 95.403,
+   "hand": "right",
+   "name": "Joined drum contact on the way down from the right point",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 98.142,
+   "hand": "left",
+   "name": "Joined low pickup before the opposite-side lift",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 119.389,
+   "hand": "right",
+   "name": "Right hand catches the drum near the end of the traveling scoop",
+   "kind": "hit"
+  },
+  {
    "time": 136.121,
    "name": "Wide entry into the later groove",
    "hand": "left",
    "kind": "hit",
    "shape": "joined"
+  },
+  {
+   "time": 160.944,
+   "hand": "left",
+   "name": "Left curls up on the backbeat before the last title",
+   "kind": "hit"
   },
   {
    "time": 167.973,
@@ -14479,5 +14673,5 @@
   }
  ],
  "meterNote": "Editor grid encodes the measured variable disco pulse. Heads and rail turns follow printed subdivisions.",
- "status": "The disco point and backing reply stay recognizable as the live pulse moves. Measured accents give the kick a lower step beneath the upper snare and title shapes."
+ "status": "Disco points and backing answers follow the live pulse. Joined drum contacts deepen the swing after the second title, and the hands trade the last pickups before the final point."
 }

@@ -43,3 +43,26 @@ All 33 canonical packages passed the applicable coverage floor, production and c
 The chart commits run from `9bfec54d36451b67a80d9dd312d8d46354ff915e` to `28b3986c17f6de8df2908723fba8ad6979556b12`. The 16 prior packages, previews and timelines are recorded in the local `Chart Prep/history.zip` at `revisions/master-catalog-choreography-2026-12-10/primary-before/`.
 
 The installed catalog was verified on local `main` at `117615a7f8c6f7ec3d7a33b3ec2f800dba5fed65`. The 54-test suite passed again in the primary checkout. All 16 installed revisions match the verified bytes, and the other 18 files, including Too Easy V2, match their prior hashes. The local `Headset test/Catalog choreography/verified-installed.json` records all 33 canonical packages. The completed `charts/catalog-choreography` worktree and branch at `117615a7f8c6f7ec3d7a33b3ec2f800dba5fed65` were removed after verification.
+
+## Full catalog follow-up
+
+The [expanded goal](Cue-First%20Master%20Choreography.md#full-catalog-goal) covers all 34 installed Master exports, including Too Easy V2. The current packages are in [Songs](../Songs/). The [Cue-First progress record](Cue-First%20progress.md) covers the 15 charts from the original authoring plan.
+
+**Under Control, 2026-12-11.** Coverage rose from 322/402 (80.10%) to 372/402 (92.54%), with every previously covered drum retained. The free left hand answers under the chorus and synth rails at 66.105–66.404 and 86.404–87.027 s. Later, the right hand answers the instrumental at 162.655 and 184.855 s. Fewer contacts land on the weaker subdivisions, leaving room before the next beat. All 27 side wall segments and nine crouch walls match the previous export. The 14 cues, exported peaks, and movement checks pass.
+
+The current package is `Songs/Sebastian Gampl - Under Control (Master).synth`, SHA-256 `1bf49b4b51689fe1a30e0ee86c1777d4645b31f241c490e66d0927cc9a3b0c87`. The previous timeline, preview, and package are in `Chart Prep/history.zip` under `revisions/full-catalog-2026-12-11/under-control/before/`. Six browser excerpts ran at 1× with hand paths visible and audio muted for automation.
+
+**I Dare You, 2026-12-11.** Coverage rose from 287/338 (84.91%) to 310/338 (91.72%). Joined drum contacts at 57.913 and 58.866 s answer on opposite sides. A right-left-right reply at 107.670–108.863 s leads into the paired handoff. The vocal arcs, wall leans, and bridge retain their movement. The previous walls, crouches, and all 364 rails match the current export. All 16 cues, 20 exported peaks and the movement checks pass.
+
+The current package is `Songs/The xx - I Dare You (Master).synth`, SHA-256 `c5399553d9c00aeca4c85d933bb74057f2ef54ae74a8935aaeb2e91e991c1dfa`. The previous timeline, preview, and package are in `Chart Prep/history.zip` under `revisions/full-catalog-2026-12-11/i-dare-you/before/`. Eight browser excerpts ran at 1× with hand paths visible and audio muted for automation.
+
+| Chart | Previous coverage | Current coverage | Choreography change | Current package SHA-256 |
+|---|---:|---:|---|---|
+| Dead Wrong Intro | 268/311 (86.17%) | 281/311 (90.35%) | Free-hand drum replies between guitar gestures, with clearer lifts on the two guitar returns. | `a3903e415328325e2b1d4f6ee08cb58ae4245018d9f9dd816167f9fb51019b40` |
+| Yale Yale | 162/187 (86.63%) | 173/187 (92.51%) | Alternating replies lead into the rail stack, with a joined landing on the descent. | `e82f1ef31bdc38a8893d4cb57df39d8f607bdcc7819bd509e881174ddb66880d` |
+| Beggin’ | 326/371 (87.87%) | 336/371 (90.57%) | Drum answers move between the 40 joined “beg” targets. | `3a6ec0283e1ac3f46ac9afcef086022aa2fd4876852edbbf2fa60e3b45ff0ec7` |
+| BLKKK SKKKN HEAD | 218/248 (87.90%) | 227/248 (91.53%) | Low joined contacts land on the descending swing. The stomp walls keep their timing. | `2b67ae79404fe4663be03b2e3abdbe82d39ccfa125c0b7a0f877e53955744d49` |
+
+The exported peak check also led to six local corrections. Sarà perché ti amo lifts the chorus wave at 37.525 s and separates the joined pickup at 105.979 s. Girls Like has a clearer lift at 61.675, 66.175 and 133.676 s. I Wanted to Leave raises the right hand on the guitar attack at 91.971 s. Each keeps its previously covered strong hits. The prior versions are in `Chart Prep/history.zip` under `revisions/full-catalog-2026-12-11/`.
+
+All 34 files in [Songs](../Songs/) reproduce their editable timelines and pass production and compatibility verification with the exact prepared Ogg and matching cover. The exported movement and challenge checks, 534 musical cues and 530 standout peak checks pass. All 29 beat-led charts reach 90.00–95.00% strong-hit coverage. The five acoustic and protected legacy charts clear their 75% floor. The browser preview played one changed passage from each of the last seven revisions at 1×, with hand travel displayed and the audio muted for automation. All 54 workflow tests pass. Game import, in-game cover display and headset play remain unverified.

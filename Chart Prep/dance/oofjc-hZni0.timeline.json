@@ -10,7 +10,7 @@
  "stretch": 1.33,
  "bounce": 2.5,
  "figureGoal": 25,
- "status": "The guitar and bass exchange stays in front. Deeper kick landings and higher snare replies shape the rap passages, and the exposed guitar carries the outro.",
+ "status": "The picked guitar trades rail leads. Two higher guitar replies open the returns, and the free hand answers the drums beneath the lead.",
  "sections": [
   {
    "bar": -1,
@@ -115,14 +115,19 @@
    "move": "skate_turn",
    "skip": [
     0.75,
-    1.25
+    1.25,
+    2.749999
    ]
   },
   {
    "bar": 7,
    "beat": 1.208267,
    "move": "dead_wrong_pick_roll",
-   "mirror": false
+   "mirror": false,
+   "skip": [
+    1.5,
+    3.500001
+   ]
   },
   {
    "bar": 8,
@@ -155,7 +160,10 @@
    "bar": 12,
    "beat": 1.208267,
    "move": "dead_wrong_pick_roll",
-   "mirror": false
+   "mirror": false,
+   "skip": [
+    3.5
+   ]
   },
   {
    "bar": 13,
@@ -421,7 +429,10 @@
    "bar": 38,
    "beat": 1.208267,
    "move": "chop_rotation",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 38,
@@ -464,7 +475,8 @@
    "mirror": true,
    "skip": [
     0.333333,
-    0.666667
+    0.666667,
+    0.0
    ]
   },
   {
@@ -507,7 +519,8 @@
    "beat": 4.208267,
    "move": "double_windmill",
    "skip": [
-    1.5
+    1.5,
+    0.5
    ],
    "stretch": 1.15
   },
@@ -668,7 +681,10 @@
    "bar": 63,
    "beat": 1.208267,
    "move": "b_boy_cross",
-   "mirror": true
+   "mirror": true,
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 63,
@@ -690,7 +706,10 @@
   {
    "bar": 66,
    "beat": 1.208267,
-   "move": "chop_rotation"
+   "move": "chop_rotation",
+   "skip": [
+    1.0
+   ]
   },
   {
    "bar": 66,
@@ -3397,20 +3416,6 @@
    "gy": 0.55
   },
   {
-   "bar": 9,
-   "beat": 4.710267,
-   "hand": "left",
-   "gx": -0.5,
-   "gy": -2.85
-  },
-  {
-   "bar": 9,
-   "beat": 4.710267,
-   "hand": "right",
-   "gx": 2.7,
-   "gy": -2.35
-  },
-  {
    "bar": 15,
    "beat": 1.207867,
    "hand": "left",
@@ -3552,13 +3557,6 @@
      "gy": 0.8
     }
    ]
-  },
-  {
-   "bar": 15,
-   "beat": 4.2454,
-   "hand": "left",
-   "gx": -3.9,
-   "gy": -2.6
   },
   {
    "bar": 15,
@@ -4059,6 +4057,170 @@
    "hand": "left",
    "gx": -2.5,
    "gy": -2
+  },
+  {
+   "bar": 38,
+   "beat": 2.24593333,
+   "hand": "left",
+   "gx": 0,
+   "gy": 5,
+   "why": "Raise the lead hand on the exposed reprise before its descending rail.",
+   "rail": [
+    {
+     "bar": 38,
+     "beat": 2.558267,
+     "gx": -3.49963,
+     "gy": 1.32992
+    },
+    {
+     "bar": 38,
+     "beat": 2.958267,
+     "gx": -3.0,
+     "gy": -3.98976
+    }
+   ]
+  },
+  {
+   "bar": 38,
+   "beat": 2.24593333,
+   "hand": "right",
+   "gx": -0.0,
+   "gy": -4.0,
+   "why": "Raise the lead hand on the exposed reprise before its descending rail."
+  },
+  {
+   "bar": 66,
+   "beat": 2.23906667,
+   "hand": "left",
+   "gx": 0.0,
+   "gy": -4.0,
+   "why": "Raise the lead hand on the exposed reprise before its descending rail."
+  },
+  {
+   "bar": 66,
+   "beat": 2.23906667,
+   "hand": "right",
+   "gx": 0,
+   "gy": 5,
+   "why": "Raise the lead hand on the exposed reprise before its descending rail.",
+   "rail": [
+    {
+     "bar": 66,
+     "beat": 2.558267,
+     "gx": 3.49963,
+     "gy": 1.32992
+    },
+    {
+     "bar": 66,
+     "beat": 2.958267,
+     "gx": 3.0,
+     "gy": -3.98976
+    }
+   ]
+  },
+  {
+   "bar": 23,
+   "beat": 4.95293333,
+   "hand": "right",
+   "gx": 4.5,
+   "gy": 2,
+   "why": "Right shoulder answers on the way out of the yellow swing."
+  },
+  {
+   "bar": 24,
+   "beat": 2.2762,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": 1,
+   "why": "Left brings the drum down between the two opposed stacks."
+  },
+  {
+   "bar": 40,
+   "beat": 3.7388,
+   "hand": "both",
+   "gx": -2.7,
+   "gy": -1,
+   "why": "Pick up the drum on the way to the high left step."
+  },
+  {
+   "bar": 41,
+   "beat": 1.01606667,
+   "hand": "left",
+   "gx": -4.1,
+   "gy": 1.35,
+   "why": "Left breaks downward on the drum before the guitar changes hands."
+  },
+  {
+   "bar": 56,
+   "beat": 2.02586667,
+   "hand": "right",
+   "gx": 2.4,
+   "gy": 0.1,
+   "why": "Right hand flicks a higher reply before going back below the rap."
+  },
+  {
+   "bar": 61,
+   "beat": 1.52373333,
+   "hand": "both",
+   "gx": -2.35,
+   "gy": -1.7,
+   "why": "Join on the bass at the midpoint of the left swing."
+  },
+  {
+   "bar": 62,
+   "beat": 1.71586667,
+   "hand": "right",
+   "gx": -1.05,
+   "gy": -2.35,
+   "why": "Right answers low ahead of the joined step."
+  },
+  {
+   "bar": 75,
+   "beat": 1.79246667,
+   "hand": "left",
+   "gx": -2.55,
+   "gy": -2.05,
+   "why": "Left moves low out of the joined accent."
+  },
+  {
+   "bar": 75,
+   "beat": 2.28926667,
+   "hand": "right",
+   "gx": 2.7,
+   "gy": -0.85,
+   "why": "The right hand answers before the alternating guitar rails."
+  },
+  {
+   "bar": 77,
+   "beat": 2.29786667,
+   "hand": "left",
+   "gx": -1.85,
+   "gy": 1.55,
+   "why": "Left dips below the rising right hand on the drum."
+  },
+  {
+   "bar": 80,
+   "beat": 3.04906667,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": -0.75,
+   "why": "Left answers higher before settling at the hip."
+  },
+  {
+   "bar": 81,
+   "beat": 1.55913333,
+   "hand": "both",
+   "gx": 1.3,
+   "gy": -1.55,
+   "why": "Catch the start of the rightward swing on the low drum."
+  },
+  {
+   "bar": 81,
+   "beat": 1.98693333,
+   "hand": "both",
+   "gx": 3.65,
+   "gy": 2.1,
+   "why": "Continue that rise on the next exposed drum."
   }
  ],
  "walls": [
@@ -4143,6 +4305,25 @@
    "kind": "hit"
   },
   {
+   "time": 100.053,
+   "hand": "left",
+   "name": "Exposed guitar return sends the left hand high",
+   "kind": "hit"
+  },
+  {
+   "time": 106.244,
+   "hand": "left",
+   "name": "Joined bass pickup before the quiet guitar break",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 107.077,
+   "hand": "left",
+   "name": "The left hand drops on the drum before the right guitar arc",
+   "kind": "hit"
+  },
+  {
    "name": "Thin break yields to the right-hand guitar arc",
    "time": 107.202,
    "hand": "right",
@@ -4173,6 +4354,24 @@
    "hand": "right",
    "kind": "hit",
    "minY": 0.54
+  },
+  {
+   "time": 173.092,
+   "hand": "right",
+   "name": "The later guitar return raises the opposite hand",
+   "kind": "hit"
+  },
+  {
+   "time": 196.279,
+   "hand": "left",
+   "name": "Left hand releases the low joined accent on the drum",
+   "kind": "hit"
+  },
+  {
+   "time": 196.603,
+   "hand": "right",
+   "name": "Right hand answers before the guitar rails",
+   "kind": "hit"
   },
   {
    "name": "Closing guitar hands off to the left",

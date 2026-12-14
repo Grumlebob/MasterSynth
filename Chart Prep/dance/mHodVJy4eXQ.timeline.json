@@ -3016,6 +3016,94 @@
    "gx": 3.0,
    "gy": 0.0,
    "tap": true
+  },
+  {
+   "bar": -13,
+   "beat": 2.26998833,
+   "hand": "left",
+   "gx": -1.6,
+   "gy": 2.4,
+   "why": "Prepare the upper turn on the exposed kick."
+  },
+  {
+   "bar": -3,
+   "beat": 4.55706333,
+   "hand": "right",
+   "gx": 4.45,
+   "gy": 1.8,
+   "why": "Give the right shoulder the upper reply while the left keeps the step."
+  },
+  {
+   "bar": 3,
+   "beat": 1.56926167,
+   "hand": "left",
+   "gx": -3.65,
+   "gy": 2.55,
+   "why": "Answer on the opposite side and lower into the next landing."
+  },
+  {
+   "bar": 5,
+   "beat": 2.26039833,
+   "hand": "right",
+   "gx": 1.8,
+   "gy": -1,
+   "why": "Right hand takes a low outside pickup below the left rail."
+  },
+  {
+   "bar": 5,
+   "beat": 3.52828667,
+   "hand": "left",
+   "gx": -1.65,
+   "gy": -0.25,
+   "why": "Left hand leads from the low stack into the next lift."
+  },
+  {
+   "bar": 10,
+   "beat": 4.52600667,
+   "hand": "right",
+   "gx": 2.1,
+   "gy": -0.25,
+   "why": "Right hand follows out of the stack on the next drum."
+  },
+  {
+   "bar": 27,
+   "beat": 2.57823167,
+   "hand": "left",
+   "gx": 1.15,
+   "gy": 0.85,
+   "why": "Left answers higher before taking the inside route."
+  },
+  {
+   "bar": 38,
+   "beat": 3.98435333,
+   "hand": "left",
+   "gx": 2.35,
+   "gy": 1.35,
+   "why": "The free left hand takes the drum under the held right rail."
+  },
+  {
+   "bar": 40,
+   "beat": 4.22873,
+   "hand": "right",
+   "gx": -1.4,
+   "gy": 0.15,
+   "why": "Right hand starts the travel into the low side landing."
+  },
+  {
+   "bar": 41,
+   "beat": 2.25983333,
+   "hand": "both",
+   "gx": 1.4,
+   "gy": -2,
+   "why": "Both hands travel together out of the yellow landing."
+  },
+  {
+   "bar": 32,
+   "beat": 1.56966833,
+   "hand": "both",
+   "gx": 1,
+   "gy": -1,
+   "why": "Both hands descend into the backbeat before the low join."
   }
  ],
  "walls": [
@@ -3102,20 +3190,6 @@
  "status": "Master revision with wide footwork, paired rail sweeps, double crosses and duck steps. Let the changing beat pull sideways between the established wide figures. Keep the overhead call and the established clean stacked flips. Keep the beat in the lead hand and give the other arm one count to recover through the stop.",
  "musicalCues": [
   {
-   "name": "High chant: hands up",
-   "time": 13.469,
-   "hand": "left",
-   "kind": "hit",
-   "minY": 0.4
-  },
-  {
-   "name": "High chant: hands up",
-   "time": 13.469,
-   "hand": "right",
-   "kind": "hit",
-   "minY": 0.4
-  },
-  {
    "name": "Opening chant sway",
    "time": 3.816,
    "hand": "right",
@@ -3134,12 +3208,51 @@
    "kind": "dodge"
   },
   {
+   "name": "High chant: hands up",
+   "time": 13.469,
+   "hand": "left",
+   "kind": "hit",
+   "minY": 0.4
+  },
+  {
+   "name": "High chant: hands up",
+   "time": 13.469,
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.4
+  },
+  {
+   "time": 54.691,
+   "hand": "right",
+   "name": "Right catches the low drum under the left rail",
+   "kind": "hit"
+  },
+  {
+   "time": 55.304,
+   "hand": "left",
+   "name": "Left leads out of the low stack",
+   "kind": "hit"
+  },
+  {
    "name": "Pre-break kick: joined left landing of the yellow swing",
    "time": 82.862,
    "hand": "left",
    "kind": "hit",
    "shape": "joined",
    "minY": 0.31
+  },
+  {
+   "time": 106.573,
+   "hand": "left",
+   "name": "Joined backbeat as the hands descend",
+   "kind": "hit",
+   "shape": "joined"
+  },
+  {
+   "time": 119.344,
+   "hand": "left",
+   "name": "Left answers beneath the held right rail",
+   "kind": "hit"
   },
   {
    "name": "Finale: right hand leads into the windmill stack",

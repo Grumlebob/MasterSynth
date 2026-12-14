@@ -144,7 +144,10 @@
   {
    "bar": 8,
    "beat": 1.038,
-   "move": "echo_step"
+   "move": "echo_step",
+   "skip": [
+    3.05
+   ]
   },
   {
    "bar": 9,
@@ -8599,6 +8602,22 @@
      "gy": 0.08
     }
    ]
+  },
+  {
+   "bar": 8,
+   "beat": 4.00894475,
+   "hand": "left",
+   "gx": 2.0,
+   "gy": 3.0,
+   "why": "Both hands land the synth echo on its measured attack."
+  },
+  {
+   "bar": 8,
+   "beat": 4.00894475,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 4.0,
+   "why": "Both hands land the synth echo on its measured attack."
   }
  ],
  "walls": [],
@@ -8630,6 +8649,12 @@
    "time": 5.587,
    "kind": "hit",
    "hand": "right"
+  },
+  {
+   "name": "The first synth echo steps high to the right",
+   "time": 17.221,
+   "hand": "right",
+   "kind": "hit"
   },
   {
    "name": "First full mix sweeps left into the long rise",

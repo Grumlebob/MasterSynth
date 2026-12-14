@@ -8,12 +8,12 @@
  "stretch": 1.2,
  "widen": 0.9,
  "bounce": 2.75,
- "status": "Agent 1 rework. The pickup shifts from side to centre with separated arms, then drops low into the first chant accent. The angular samples trade short slashes and make space before the restart. The returning title step trades the upper hand. Add a low kick and higher answering snare through the rap passages. Keep the angular stops, separate exclamations and returning title step.",
+ "status": "Wide chant and alternating windmill leans, reversed title hook, opposite vocal dodges and two angular sample stops. The late slam rebounds left before an offbeat guard and a final snare scoop.",
  "sections": [
   {
    "bar": 0,
    "beat": 1,
-   "name": "Chant: side scoop, alternating stacks and low join"
+   "name": "Chant side scoop and low join into two windmill leans"
   },
   {
    "bar": 2,
@@ -83,7 +83,7 @@
   {
    "bar": 25,
    "beat": 1,
-   "name": "Low slam, cross-punch, and rail rebound"
+   "name": "Low slam, left-side rebound and delayed over-under punches"
   },
   {
    "bar": 26,
@@ -93,7 +93,7 @@
   {
    "bar": 28,
    "beat": 1,
-   "name": "Closing side landing; let the recording ring"
+   "name": "Final right-side split, then let the recording ring"
   }
  ],
  "moves": [
@@ -208,15 +208,17 @@
   {
    "bar": 12,
    "beat": 1,
-   "move": "sky_burst",
-   "bounce": 2.75
+   "move": "power_drop_crash"
   },
   {
    "bar": 12,
    "beat": 3,
    "move": "cross_punch",
    "mirror": true,
-   "bounce": 2.75
+   "bounce": 2.75,
+   "skip": [
+    1.5
+   ]
   },
   {
    "bar": 13,
@@ -255,7 +257,10 @@
    "bar": 15,
    "beat": 1,
    "move": "arm_circles",
-   "bounce": 2.75
+   "bounce": 2.75,
+   "skip": [
+    3
+   ]
   },
   {
    "bar": 16,
@@ -334,25 +339,25 @@
   {
    "bar": 25,
    "beat": 1,
-   "move": "floor_slam",
-   "bounce": 2.75
+   "move": "power_slam_rebound",
+   "skip": [
+    0
+   ]
   },
   {
    "bar": 25,
    "beat": 3,
-   "move": "cross_punch",
-   "bounce": 2.75
+   "move": "power_cross_return"
   },
   {
    "bar": 26,
    "beat": 1,
-   "move": "rail_rebound"
+   "move": "power_final_rebound"
   },
   {
    "bar": 28,
    "beat": 1,
-   "move": "side_land",
-   "mirror": true
+   "move": "power_finish_land"
   }
  ],
  "accents": [
@@ -802,10 +807,11 @@
   },
   {
    "bar": 18,
-   "beat": 2.603017,
+   "beat": 2.53756667,
    "hand": "right",
    "gx": 4,
-   "gy": 1
+   "gy": 1,
+   "why": "Cue the weight shift on the drum just before the vocal wall."
   },
   {
    "bar": 18,
@@ -1059,13 +1065,6 @@
    "gy": 1.7
   },
   {
-   "bar": 27,
-   "beat": 4.6705333,
-   "hand": "right",
-   "gx": 1.0,
-   "gy": -1.5
-  },
-  {
    "bar": 18,
    "beat": 3.111467,
    "hand": "right",
@@ -1262,6 +1261,116 @@
    "gx": -3.5,
    "gy": -0.36,
    "tap": true
+  },
+  {
+   "bar": 25,
+   "beat": 1.0307,
+   "hand": "both",
+   "gx": 0,
+   "gy": -4,
+   "why": "Center the joined floor slam on the late drop."
+  },
+  {
+   "bar": 12,
+   "beat": 4.5,
+   "hand": "left",
+   "gx": 1.49963,
+   "gy": 4.0,
+   "rail": [
+    {
+     "bar": 12,
+     "beat": 4.625,
+     "gx": 0.64521,
+     "gy": 2.24653
+    },
+    {
+     "bar": 12,
+     "beat": 4.75,
+     "gx": -0.59985,
+     "gy": 1.43965
+    }
+   ]
+  },
+  {
+   "bar": 12,
+   "beat": 4.5,
+   "hand": "right",
+   "gx": -1.49963,
+   "gy": -2.0,
+   "rail": [
+    {
+     "bar": 12,
+     "beat": 4.57588333,
+     "gx": -0.84,
+     "gy": -2.1
+    },
+    {
+     "bar": 12,
+     "beat": 4.66571667,
+     "gx": 0,
+     "gy": -1.7
+    }
+   ],
+   "why": "Release the low hand early for the clipped drum reply."
+  },
+  {
+   "bar": 12,
+   "beat": 4.81715,
+   "hand": "right",
+   "gx": 2,
+   "gy": -1.4,
+   "why": "Right catches the offbeat under the high left chop."
+  },
+  {
+   "bar": 15,
+   "beat": 4,
+   "hand": "left",
+   "gx": -4.0,
+   "gy": 0.0,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 4.08738333,
+     "gx": -4.35,
+     "gy": 0.95
+    },
+    {
+     "bar": 15,
+     "beat": 4.14385,
+     "gx": -4.4,
+     "gy": 1.5
+    }
+   ],
+   "why": "The left arm breaks sooner to tag the last drum in the circle."
+  },
+  {
+   "bar": 15,
+   "beat": 4,
+   "hand": "right",
+   "gx": 4.0,
+   "gy": 0.0,
+   "rail": [
+    {
+     "bar": 15,
+     "beat": 4.125,
+     "gx": 4.49963,
+     "gy": 1.38113
+    },
+    {
+     "bar": 15,
+     "beat": 4.25,
+     "gx": 3.49963,
+     "gy": 1.80029
+    }
+   ]
+  },
+  {
+   "bar": 15,
+   "beat": 4.29015,
+   "hand": "left",
+   "gx": -3.6,
+   "gy": 1.65,
+   "why": "Left hand marks the drum inside the rising arm circle."
   }
  ],
  "musicalCues": [
@@ -1307,10 +1416,28 @@
    "minY": 0.6
   },
   {
+   "name": "Low drum reply under the high left chop",
+   "time": 40.558,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
    "name": "First vocal exclamation",
    "time": 44.958,
    "hand": "left",
    "kind": "dodge"
+  },
+  {
+   "name": "Left hand catches the last drum inside the arm circle",
+   "time": 49.498,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Open-side drum pickup before the returning vocal dodge",
+   "time": 57.464,
+   "hand": "right",
+   "kind": "hit"
   },
   {
    "name": "Second vocal exclamation",
@@ -1353,6 +1480,16 @@
   }
  ],
  "walls": [
+  {
+   "bar": 1,
+   "beat": 1,
+   "side": "right"
+  },
+  {
+   "bar": 1,
+   "beat": 2,
+   "side": "left"
+  },
   {
    "bar": 14,
    "beat": 2.463817,

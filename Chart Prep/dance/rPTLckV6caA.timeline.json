@@ -9,7 +9,7 @@
  "stretch": 1.33,
  "widen": 1.25,
  "bounce": 2.5,
- "status": "Agent 1 rework. Each title climb keeps its three lead contacts and trades the lead on the second chorus. The free hand answers just after the middle call. The earlier vocal, quieter chorus release and outro give the hands separate paths. Give the drum fills short low-to-high replies between the three title climbs. Keep the title rhythm and lead changes.",
+ "status": "Three title climbs share the same lead rhythm. Two lower drum replies trade hands on the second chorus. The final pass answers once beneath the rising rail and keeps the widest finish.",
  "sections": [
   {
    "bar": 0,
@@ -1803,11 +1803,11 @@
    "tap": true
   },
   {
-   "bar": 32,
-   "beat": 1.0,
+   "bar": 31,
+   "beat": 4.99639125,
    "hand": "both",
    "gx": -2,
-   "gy": 4,
+   "gy": 5,
    "peak": true
   },
   {
@@ -3335,9 +3335,137 @@
    "gx": -1.368,
    "gy": 1.985,
    "tap": true
+  },
+  {
+   "bar": 21,
+   "beat": 3.01076575,
+   "hand": "left",
+   "gx": -2,
+   "gy": 2.7,
+   "why": "Free left hand drops on the drum beneath the held second title note."
+  },
+  {
+   "bar": 21,
+   "beat": 3.51813625,
+   "hand": "left",
+   "gx": 1.6,
+   "gy": 2,
+   "why": "Free left hand steps across low before both rise on the third call."
+  },
+  {
+   "bar": 37,
+   "beat": 3.003945,
+   "hand": "right",
+   "gx": 2,
+   "gy": 2.7,
+   "why": "Free right hand drops on the corresponding drum in the mirrored title."
+  },
+  {
+   "bar": 37,
+   "beat": 3.496983,
+   "hand": "right",
+   "gx": -1.6,
+   "gy": 2,
+   "why": "Free right hand steps across low before the mirrored third call."
+  },
+  {
+   "bar": 49,
+   "beat": 3.23710725,
+   "hand": "left",
+   "gx": 0.2,
+   "gy": 2.6,
+   "why": "The final chorus uses one broad low reply against the rising right rail."
+  },
+  {
+   "bar": 14,
+   "beat": 2.754242,
+   "hand": "both",
+   "gx": 2,
+   "gy": -1.55,
+   "why": "Bring the descending side swing through the drum before the low join."
+  },
+  {
+   "bar": 14,
+   "beat": 3.505265,
+   "hand": "both",
+   "gx": -2.5,
+   "gy": -1,
+   "why": "Catch the kick on the other side of the low swing."
+  },
+  {
+   "bar": 31,
+   "beat": 2.7504885,
+   "hand": "both",
+   "gx": 2,
+   "gy": -1.55,
+   "why": "Recall the descending contact just before the second chorus."
+  },
+  {
+   "bar": 31,
+   "beat": 3.5015115,
+   "hand": "both",
+   "gx": -2.5,
+   "gy": -1,
+   "why": "Catch the returning kick before lifting into the chorus."
+  },
+  {
+   "bar": 38,
+   "beat": 3.53731475,
+   "hand": "both",
+   "gx": -2.6,
+   "gy": -2,
+   "why": "Mark the low midpoint before the wide pendulum reaches up."
   }
  ],
  "musicalCues": [
+  {
+   "name": "First exposed attack",
+   "time": 0.589,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "High answer",
+   "time": 1.641,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Left sway landing",
+   "time": 2.694,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Opening pitched attack: change weight",
+   "time": 2.694,
+   "hand": "left",
+   "kind": "dodge"
+  },
+  {
+   "name": "Opposite sway landing",
+   "time": 3.382,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Opening pitched attack: change weight",
+   "time": 3.382,
+   "hand": "right",
+   "kind": "dodge"
+  },
+  {
+   "name": "Opening left return",
+   "time": 4.43,
+   "hand": "right",
+   "kind": "hit"
+  },
+  {
+   "name": "Bass pickup rises",
+   "time": 5.298,
+   "hand": "right",
+   "kind": "hit"
+  },
   {
    "name": "First chorus title call 1",
    "time": 59.19,
@@ -3353,11 +3481,43 @@
    "minY": 0.26
   },
   {
+   "time": 60.597,
+   "hand": "left",
+   "name": "First chorus: free left hand takes the lower drum reply",
+   "kind": "hit"
+  },
+  {
+   "time": 60.951,
+   "hand": "left",
+   "name": "First chorus: left hand steps across before the third call",
+   "kind": "hit"
+  },
+  {
    "name": "First chorus title call 3",
    "time": 61.286,
    "hand": "right",
    "kind": "hit",
    "minY": 0.4
+  },
+  {
+   "name": "Percussion return: syncopated kick",
+   "time": 74.376,
+   "hand": "left",
+   "kind": "hit"
+  },
+  {
+   "name": "Second bass entry",
+   "time": 83.8,
+   "hand": "right",
+   "kind": "hit",
+   "minY": 0.12
+  },
+  {
+   "time": 89.891,
+   "hand": "left",
+   "name": "High joined accent between the two low swings",
+   "kind": "hit",
+   "shape": "joined"
   },
   {
    "name": "Second chorus title call 1",
@@ -3372,6 +3532,18 @@
    "hand": "left",
    "kind": "hit",
    "minY": 0.26
+  },
+  {
+   "time": 105.246,
+   "hand": "right",
+   "name": "Second chorus: free right hand takes the lower drum reply",
+   "kind": "hit"
+  },
+  {
+   "time": 105.59,
+   "hand": "right",
+   "name": "Second chorus: right hand steps across before the third call",
+   "kind": "hit"
   },
   {
    "name": "Second chorus title call 3",
@@ -3395,72 +3567,17 @@
    "minY": 0.26
   },
   {
+   "time": 138.899,
+   "hand": "left",
+   "name": "Final chorus: one broad reply under the rising right rail",
+   "kind": "hit"
+  },
+  {
    "name": "Final chorus title call 3",
    "time": 139.428,
    "hand": "right",
    "kind": "hit",
    "minY": 0.4
-  },
-  {
-   "name": "Second bass entry",
-   "time": 83.8,
-   "hand": "right",
-   "kind": "hit",
-   "minY": 0.12
-  },
-  {
-   "name": "First exposed attack",
-   "time": 0.589,
-   "hand": "left",
-   "kind": "hit"
-  },
-  {
-   "name": "High answer",
-   "time": 1.641,
-   "hand": "left",
-   "kind": "hit"
-  },
-  {
-   "name": "Left sway landing",
-   "time": 2.694,
-   "hand": "left",
-   "kind": "hit"
-  },
-  {
-   "name": "Opposite sway landing",
-   "time": 3.382,
-   "hand": "right",
-   "kind": "hit"
-  },
-  {
-   "name": "Opening left return",
-   "time": 4.43,
-   "hand": "right",
-   "kind": "hit"
-  },
-  {
-   "name": "Bass pickup rises",
-   "time": 5.298,
-   "hand": "right",
-   "kind": "hit"
-  },
-  {
-   "name": "Percussion return: syncopated kick",
-   "time": 74.376,
-   "hand": "left",
-   "kind": "hit"
-  },
-  {
-   "name": "Opening pitched attack: change weight",
-   "time": 2.694,
-   "hand": "left",
-   "kind": "dodge"
-  },
-  {
-   "name": "Opening pitched attack: change weight",
-   "time": 3.382,
-   "hand": "right",
-   "kind": "dodge"
   }
  ],
  "walls": [

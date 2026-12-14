@@ -3911,14 +3911,6 @@
   },
   {
    "bar": 64,
-   "beat": 2.98413333,
-   "hand": "right",
-   "gx": -3.0,
-   "gy": 4,
-   "peak": true
-  },
-  {
-   "bar": 64,
    "beat": 3.52493333,
    "hand": "left",
    "gx": -4.0,
@@ -9263,6 +9255,14 @@
    "hand": "left",
    "gx": 0.8,
    "gy": -2.85
+  },
+  {
+   "bar": 64,
+   "beat": 2.99821667,
+   "hand": "right",
+   "gx": -2.5,
+   "gy": 5,
+   "why": "Give the high guitar note a clearer lift over the joined reset."
   }
  ],
  "walls": [],
