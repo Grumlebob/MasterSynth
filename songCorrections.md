@@ -62,7 +62,7 @@ The rounds are in the order the user played them. All dates are 2026.
 - **Opening and first hook.** The sampled pickup at 0:03.183–0:04.380 opens high on the right, scoops low on the left, and travels across the body. The thinner beat at 0:41.585 gets staggered low and high replies before the joined landing at 0:43.661.
 - **Echoes and return.** The three rising dodges at 0:57.285–0:58.380 and 2:07.105–2:08.195 retain their checked contacts and opposite leads. The first approach sweeps together with the left hand lower. The return lets the left hand curl high over the right-hand scoop. The final hook at 1:53.477 starts with a left lead, then switches to crossing punches around 2:00–2:02.
 - **Checks.** Strong-hit coverage rose from 128/166 (77.1%) to 153/166 (92.2%) and retained every covered strong hit from the original. Figures cover 39.2% of the chart, up from 15.1%. The 21 cues and every export gate pass without waivers. Browser comparison ran at 1× with hand paths and hit clicks. Direct listening confirmation, game import, and headset play are pending.
-- **Dec 11 release.** The catalog audit measured 151/164 (92.07%) on the exact packaged ticks. [V2 timeline](Chart%20Prep/dance/zOVkU-P3SyA-v2.timeline.json) · [V2 package in Songs](Songs/Connor%20Price%20%26%20Nic%20D%20-%20Too%20Easy%20%28V2%20Master%29.synth)
+- **Dec 11 release.** The catalog audit measured 151/164 (92.07%) on the exact packaged ticks. [V2 timeline](data/dance/zOVkU-P3SyA-v2.timeline.json) · [V2 package in Songs](Songs/Connor%20Price%20%26%20Nic%20D%20-%20Too%20Easy%20%28V2%20Master%29.synth)
 
 ## Beggin' (`zrFI2gJSuwA`), reopened
 
@@ -152,7 +152,7 @@ The rounds are in the order the user played them. All dates are 2026.
 - **Dec 8:** the user's own copy was the only package that started in the game. It became the reference for the package format.
 - **Round 3:** "With 4 min 12 secs left there is a sequence of nodes in a row with some rails going out, remove that move, it is too simple, there should at least be some kind of alternation." → Done: `hip_lift` was removed.
 - **Round 4:** "Cool, but kinda repetitive and sometimes lacks some of the more significant changes in voice, beats and feeling. I like its difficulty." → See the correction pass above.
-- **What we learned (first pass of `Chart Prep/music_changes.py`):**
+- **What we learned (first pass of `music_changes`):**
   - After the drums enter at 0:18, the mix stays at about the same loudness until 4:38 (bar loudness 0.50–0.59). The changes are in the voice and the texture, not the volume.
   - The 4-bar novelty check found 7 section changes. All of them count as "answered", because the chart starts a move it hasn't used in the last four bars at almost every bar. No four-bar block repeats another move for move.
   - So the repetition is not copied bars. It comes from the formula:

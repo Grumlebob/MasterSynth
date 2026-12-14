@@ -302,5 +302,31 @@ class BuildTests(unittest.TestCase):
         self.assertIn('double_windmill', [name for _, name, _ in options])
 
 
+    def test_unchanged_finds_a_changed_preview_chart(self):
+        bojack = 'DhjtT3ojvFU'  # the shortest song, so the two builds stay quick
+        track = build_dance.manifest_track(bojack)
+        with TemporaryDirectory() as scratch:
+            isolated = Path(scratch)
+            inputs = ['timing.json', f'dance/{bojack}.timeline.json', f'dance/{bojack}.json', track['audio'],
+                      f'covers/{bojack}.png', *(f'analysis/{path.name}' for path in (DATA / 'analysis').glob(f'{bojack}-*'))]
+            for name in inputs:
+                target = isolated / 'data' / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(DATA / name, target)
+            (isolated / 'Songs').mkdir()
+            shutil.copyfile(REPOSITORY / track['output'], isolated / track['output'])
+            cmd = [sys.executable, '-B', '-X', 'utf8', '-m', 'mastersynth', 'unchanged', bojack]
+            run = dict(cwd=REPOSITORY, env={**os.environ, 'MASTERSYNTH_ROOT': str(isolated)},
+                       capture_output=True, text=True, encoding='utf-8')
+            result = subprocess.run(cmd, **run)
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn('1 of 1 unchanged', result.stdout)
+            preview = isolated / 'data' / 'dance' / f'{bojack}.json'
+            preview.write_bytes(preview.read_bytes().replace(b'"notes"', b'"notes" ', 1))
+            result = subprocess.run(cmd, **run)
+            self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+            self.assertIn('(preview chart)', result.stdout)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -35,9 +35,9 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
   plan when its work is done; Git keeps it.
 - **Other agents work here too.** Check file modification times, running recraft or publish jobs and other worktrees
   before editing. Change shared files with exact edits, never by rewriting a whole file from an older copy.
-- **Prove a code change leaves the charts alone.** Run `python -m unittest`, then rebuild every timeline and package
-  as [architecture](docs/architecture.md#checking-a-change) describes. A change that is meant to alter charts gets
-  republished, song by song, through `--publish`.
+- **Prove a code change leaves the charts alone.** Run `python -m unittest` and `python -m mastersynth unchanged`
+  ([architecture](docs/architecture.md#checking-a-change)). A change that is meant to alter charts needs the owner to
+  reopen the songs, which are then republished one by one through `--publish`.
 - **Keep the docs current.** `docs/moves.md` and `docs/metrics.md` are generated (`moves --markdown`,
   `metrics --markdown`), and the tests fail when they, or a command named in the docs, drift from the code.
 

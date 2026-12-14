@@ -27,6 +27,7 @@ Run every command from the repository root:
 python -m mastersynth --help                 # all commands
 python -m mastersynth build <id> --help      # one command's options
 python -m unittest                           # the tests (they use the local recordings and data/known-good/)
+python -m mastersynth unchanged              # after a code change: every chart still builds the same
 ```
 
 ## Make a song

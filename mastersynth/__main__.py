@@ -30,6 +30,8 @@ COMMANDS = {
     'diff': ('mastersynth.package.synth_diff', 'Compare the structure of two .synth packages'),
     'pack': ('mastersynth.package.pack_synth', 'Pack or verify a .synth file from a chart JSON directly'),
     'mark-final': ('mastersynth.review.mark_final', 'Freeze a published chart the player has approved'),
+    'unchanged': ('mastersynth.build.unchanged',
+                  'Rebuild every song and report any preview chart or package that differs from the published one'),
 }
 
 

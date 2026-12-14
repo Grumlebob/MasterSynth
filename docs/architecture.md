@@ -66,14 +66,13 @@ song: a new gate applies to the whole catalog.
 ```sh
 python -m unittest                 # every slice's tests, the generated docs and the command list
 python -m pyflakes mastersynth     # optional: unused imports and undefined names
+python -m mastersynth unchanged    # rebuild every song and compare it with what is published
 ```
 
 The tests read the real catalog, the local recordings and `data/known-good/`. Before committing a change to shared
-code, also confirm that it changes no chart it did not mean to:
+code, also run `unchanged` to confirm it changes no chart it did not mean to. It rebuilds every timeline, Too Easy
+V2 included, into a temporary folder and compares the preview chart with `data/dance/<id>.json` and the package with
+the one in `Songs/`, entry by entry; only `ModifiedTime` in `beatmap.meta.bin` may differ. It exits with 1 on any
+difference, and `unchanged <id>` checks one song.
 
-- rebuild every timeline with `build <id>` (and `build zOVkU-P3SyA --variant v2`); `git status data/dance` must stay
-  clean;
-- rebuild every package with `build <id> --output <temp file>` and compare its decrypted members with the one in
-  `Songs/`. Only `ModifiedTime` in `beatmap.meta.bin` may differ.
-
-The 2026-12-14 restructure passed both: every timeline and all 34 packages came out identical.
+The 2026-12-14 restructure passed this check: every preview chart and all 34 packages came out identical.
