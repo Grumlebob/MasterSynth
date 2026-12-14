@@ -1,0 +1,6 @@
+# Pinned to the versions that reproduce every published package exactly. Install with:
+#   python -m venv .venv && .venv/Scripts/python -m pip install -r requirements.txt
+imageio-ffmpeg==0.8.2   # an FFmpeg binary, used when ffmpeg is not on PATH
+numpy==2.5.5
+pyzipper==0.4.0         # the editor's AES-encrypted .synth packages
+scipy==1.18.1

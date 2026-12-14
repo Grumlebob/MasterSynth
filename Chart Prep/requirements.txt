@@ -1,4 +1,0 @@
-pyzipper
-numpy
-scipy
-imageio-ffmpeg

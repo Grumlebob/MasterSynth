@@ -17,12 +17,12 @@
 *.jpg
 *.jpeg
 *.webp
-Chart Prep/audio/
-Chart Prep/covers/
+data/audio/
+data/covers/
 Headset test/
 
-# The Synth Riders editor's custom-song zip password: kept local, imported from zip_key.py
-Chart Prep/zip_key.py
+# The Synth Riders editor's custom-song zip password: kept local, read by mastersynth/shared/zip_password.py
+mastersynth/shared/zip_key.py
 
 # Environments, caches and local settings
 .venv/
