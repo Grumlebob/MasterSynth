@@ -1,9 +1,5 @@
 {
  "videoId": "oofjc-hZni0",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 92,
  "anchor": 0.11,
  "feel": "any",
@@ -302,11 +298,8 @@
   {
    "bar": 25,
    "beat": 3.208267,
-   "move": "double_windmill",
-   "stretch": 1.15,
-   "skip": [
-    0.999999
-   ]
+   "move": "windmill_sway",
+   "why": "Sway between walls instead of a third double windmill pair."
   },
   {
    "bar": 26,
@@ -450,9 +443,9 @@
   {
    "bar": 39,
    "beat": 1.208267,
-   "move": "chop_rotation",
+   "move": "pendulum",
    "mirror": true,
-   "stretch": 1.15
+   "why": "The thin break swings instead of chopping."
   },
   {
    "bar": 39,
@@ -631,17 +624,15 @@
   {
    "bar": 58,
    "beat": 1.208267,
-   "move": "double_windmill",
-   "skip": [
-    1.5
-   ],
-   "stretch": 1.15
+   "move": "swoop_rotation",
+   "mirror": true,
+   "why": "A different rotation ends the four double windmills."
   },
   {
    "bar": 58,
    "beat": 3.208267,
-   "move": "double_windmill",
-   "stretch": 1.15
+   "move": "swoop_rotation",
+   "why": "A different rotation ends the four double windmills."
   },
   {
    "bar": 59,
@@ -1100,22 +1091,6 @@
    "gx": -2,
    "gy": 4,
    "peak": true
-  },
-  {
-   "bar": 25,
-   "beat": 4.018833,
-   "hand": "left",
-   "gx": 3.0,
-   "gy": 0.0,
-   "tap": true
-  },
-  {
-   "bar": 25,
-   "beat": 4.208266,
-   "hand": "right",
-   "gx": 5.0,
-   "gy": 0.0,
-   "tap": true
   },
   {
    "bar": 30,
@@ -2768,22 +2743,6 @@
    "tap": true
   },
   {
-   "bar": 58,
-   "beat": 2.859375,
-   "hand": "left",
-   "gx": 0.0,
-   "gy": 5.0,
-   "tap": true
-  },
-  {
-   "bar": 58,
-   "beat": 2.859375,
-   "hand": "right",
-   "gx": 0.0,
-   "gy": -4.0,
-   "tap": true
-  },
-  {
    "bar": 79,
    "beat": 4.046875,
    "hand": "left",
@@ -4225,6 +4184,22 @@
    "gx": 3.65,
    "gy": 2.1,
    "why": "Continue that rise on the next exposed drum."
+  },
+  {
+   "bar": 58,
+   "beat": 2.846958,
+   "hand": "left",
+   "gx": -2.832,
+   "gy": -1.084,
+   "tap": true
+  },
+  {
+   "bar": 58,
+   "beat": 4.753208,
+   "hand": "right",
+   "gx": 2.27,
+   "gy": -1.365,
+   "tap": true
   }
  ],
  "walls": [

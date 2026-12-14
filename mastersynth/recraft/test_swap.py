@@ -25,6 +25,11 @@ class SwapTests(unittest.TestCase):
         self.assertTrue(swap.kept_accent(job, {'bar': 1, 'beat': 1, 'hand': 'both'}))  # beat 4 = 2.0 s
         self.assertFalse(swap.kept_accent(job, {'bar': 1, 'beat': 1, 'hand': 'left', 'tap': True}))
 
+    def test_a_whole_beat_finds_a_move_on_a_pickup_offset(self):
+        moves = {'moves': [{'bar': 1, 'beat': 1.20827, 'move': 'pendulum'}, {'bar': 1, 'beat': 3.20827, 'move': 'pendulum'}]}
+        self.assertEqual(swap.find(moves, 1, 3.0), 1)
+        self.assertEqual(swap.find(moves, 1, None), 0)
+
     def test_a_missing_move_is_refused(self):
         with self.assertRaises(SystemExit):
             swap.find({'moves': [{'bar': 1, 'beat': 1, 'move': 'pendulum'}]}, 2, None)

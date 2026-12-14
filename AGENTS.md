@@ -44,8 +44,8 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
 
 ## Current state (2026-12-14)
 
-- 34 packages in `Songs/`: 33 songs plus Too Easy V2, all final except Under Control, I Dare You, POWER, Be Alright, Save Me and Only Be
-  Me, which the owner reopened on 2026-12-14 and which wait for headset play before `mark-final`. All pass their publish checks and
+- 34 packages in `Songs/`: 33 songs plus Too Easy V2, all final except Under Control, I Dare You, POWER, Be Alright, Save Me, Only Be Me
+  and Dead Wrong Intro, which the owner reopened on 2026-12-14 and which wait for headset play before `mark-final`. All pass their publish checks and
   `check-packages`; the beat-led charts cover at least 90% of their strong hits. Unplayed checks for a song that is
   reopened are in the [status table](songCorrections.md#status).
 - The Last Ride and Money For Nothing were dropped on 2026-12-09; their data was removed on 2026-12-14.

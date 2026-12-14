@@ -25,10 +25,14 @@ from mastersynth.shared.paths import DATA
 
 
 def find(timeline, bar, beat):
-    """Index of the move that starts at bar (and beat, if given); the first in that bar otherwise."""
+    """Index of the move that starts at bar (and beat, if given); the first in that bar otherwise.
+
+    A whole beat also finds a move on a pickup offset within it: 3 finds a move at beat 3.20827."""
     moves = timeline['moves']
     found = [i for i, entry in enumerate(moves) if entry['bar'] == bar
              and (beat is None or abs(entry.get('beat', 1) - beat) < 1e-3)]
+    if not found and beat is not None and beat == int(beat):
+        found = [i for i, entry in enumerate(moves) if entry['bar'] == bar and int(entry.get('beat', 1)) == beat]
     if not found:
         raise SystemExit(f'no move starts at bar {bar}' + (f' beat {beat}' if beat is not None else ''))
     return found[0]
