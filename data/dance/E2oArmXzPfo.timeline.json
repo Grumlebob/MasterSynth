@@ -1,9 +1,5 @@
 {
  "videoId": "E2oArmXzPfo",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 96,
  "anchor": 0.482,
  "feel": "straight: use only moves whose feel is straight or any",
@@ -729,8 +725,9 @@
   {
    "bar": 64,
    "beat": 1,
-   "move": "rail_rebound",
-   "why": "Let a continuous arc carry the instrumental entrance."
+   "move": "twin_loop",
+   "repeat": 1,
+   "why": "The beat returns without the voice: both hands share one looping rail across the body, a shape the sung parts never use."
   },
   {
    "bar": 65,
@@ -902,11 +899,11 @@
   {
    "bar": 84,
    "beat": 1,
-   "move": "yellow_swing",
-   "mirror": true,
+   "move": "disco_point",
    "skip": [
-    0.0
-   ]
+    0
+   ],
+   "why": "Break the lead riff's yellow swings with a pointing figure on the riff's beats."
   },
   {
    "bar": 85,
@@ -916,7 +913,9 @@
   {
    "bar": 87,
    "beat": 1,
-   "move": "yellow_swing"
+   "move": "butterfly",
+   "repeat": 2,
+   "why": "End the lead riff with wide bow ties so the vocal return arrives after a new shape."
   },
   {
    "bar": 89,
@@ -2539,22 +2538,6 @@
   },
   {
    "bar": 64,
-   "beat": 1.4768,
-   "hand": "right",
-   "gx": -1,
-   "gy": 2,
-   "why": "Right flicks up on the drum against the left rail."
-  },
-  {
-   "bar": 64,
-   "beat": 2.0032,
-   "hand": "right",
-   "gx": 0.75,
-   "gy": 0.9,
-   "why": "Right dips back inside between the higher instrumental replies."
-  },
-  {
-   "bar": 64,
    "beat": 3.5168,
    "hand": "left",
    "gx": -0.3,
@@ -2650,22 +2633,6 @@
    "why": "The left reaches inward before the next synth response."
   },
   {
-   "bar": 84,
-   "beat": 1.4784,
-   "hand": "both",
-   "gx": -2.85,
-   "gy": -1.55,
-   "why": "The joined step moves out on the delayed kick."
-  },
-  {
-   "bar": 84,
-   "beat": 3.4736,
-   "hand": "both",
-   "gx": 2.5,
-   "gy": -1.05,
-   "why": "Answer the next bass drum on the opposite side."
-  },
-  {
    "bar": 85,
    "beat": 1.4768,
    "hand": "right",
@@ -2688,30 +2655,6 @@
    "gx": 2.85,
    "gy": 2.35,
    "why": "Mark the drum in the release before the next upper join."
-  },
-  {
-   "bar": 87,
-   "beat": 1.4752,
-   "hand": "both",
-   "gx": 2.65,
-   "gy": -0.75,
-   "why": "Climb to the right on the drum as the vocal approaches."
-  },
-  {
-   "bar": 87,
-   "beat": 2.728,
-   "hand": "right",
-   "gx": 1.6,
-   "gy": -2.1,
-   "why": "Right moves down first from the outer swing."
-  },
-  {
-   "bar": 87,
-   "beat": 3.2624,
-   "hand": "left",
-   "gx": -1.9,
-   "gy": -1.6,
-   "why": "Left takes the pickup on the other side."
   },
   {
    "bar": 97,

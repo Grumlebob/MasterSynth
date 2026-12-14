@@ -23,7 +23,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | GOOBA | `pPw_izFr5PA` | **Final** (2026-12-14) | The late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | **Final** (2026-12-14) | The opening leans, title return and late drop |
 | I Dare You | `tK1k3IYmlUE` | **Final** (2026-12-14) | A full review for musical fit and variety, including the two previously varied passages |
-| Under Control | `E2oArmXzPfo` | **Final** (2026-12-14) | Vocal and instrumental contrast |
+| Under Control | `E2oArmXzPfo` | **Reopened** (2026-12-14), published | The instrumental's twin loop at 2:40 and the lead riff's disco point and butterflies at 3:30–3:40 |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
 | Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
 | Water | `6IePXKswTmU` | **Final** (2026-12-14) | The two mirrored pickups and straight windmills |
@@ -143,6 +143,7 @@ The rounds are in the order the user played them. All dates are 2026.
 
 ## Under Control (`E2oArmXzPfo`), reworked
 
+- **Dec 14, reopened by the owner — Done offline, published.** For round 4's "repetitive, misses changes": the instrumental's beat-in at 2:40.48 now opens with a `twin_loop` (both hands on one looping rail, a shape no sung part uses) before the three free-hand step accents. The lead riff no longer runs four `yellow_swing`s: bar 84 (3:30.5) is a `disco_point` and bar 87 (3:38) two `butterfly`s; 10 tap accents on the old paths went. Strong hits 365/402 (90.8%), all 14 cues, peaks and the movement audit pass. `changes` still flags 0:37.5, 0:52.1 and the vocal return at 3:40.5. Not marked final; headset play pending.
 - **Dec 11, catalog follow-up — Done offline.** The left replies at 1:06.105 and 1:06.404 under the chorus rail, then at 1:26.404 and 1:27.027 under the synth. Lower-priority subdivisions leave space between these drum phrases. All three cross-and-duck returns keep their wall timing. The current export covers 372/402 strong drum hits (92.54%) while retaining all 322 previously covered attacks. All 14 cues, exported peaks, and movement checks pass. Headset play remains pending.
 - **Dec 10, Agent 1 pass — Done.** Raised strong-hit coverage from 305/402 (75.9%) to 322/402 (80.1%). The midrange entrance climbs at 0:52.110, the low drum answers at 1:29.527 and the solo pickup lifts at 3:35.156. The vocal return opens into separate parts at 3:41.098. The three cross-and-duck returns and their wall placements carry over. All three original upper synth cues pass. The exported movement audit is clear. Game import and headset play are pending.
 
