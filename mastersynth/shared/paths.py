@@ -7,5 +7,5 @@ import os
 from pathlib import Path
 
 ROOT = Path(os.environ.get('MASTERSYNTH_ROOT') or Path(__file__).resolve().parents[2])
-DATA = ROOT / 'data'    # timing.json, dance/, analysis/, and the local audio/, covers/ and history.zip
+DATA = ROOT / 'data'    # timing.json, dance/, analysis/, and the local audio/, covers/ and known-good/
 SONGS = ROOT / 'Songs'  # one current Master export per song (local)

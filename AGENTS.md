@@ -17,20 +17,22 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
 ## Rules
 
 - **This repository is public** (`Grumlebob/MasterSynth`). Commit only code, timelines, analysis data and docs. The
-  recordings, covers, `.synth` packages, `data/history.zip` and `mastersynth/shared/zip_key.py`, which holds the
+  recordings, covers, `.synth` packages, `data/known-good/` and `mastersynth/shared/zip_key.py`, which holds the
   editor's zip password, stay local; `.gitignore` enforces this. Never write the password into tracked code.
 - **Commit locally; push only when the owner asks.**
 - **Only headset play confirms a change.** Offline checks passed on every package that once failed to start.
   Record feedback as **timestamp → what it felt like → one change to try**, and report exactly what was played.
 - **Fix the system, not one song.** Feedback that would apply to every chart becomes a gate, a move or a recraft
   pass, so the next chart gets it too. Keep the difficulty: the owner likes the charts hard.
-- **Final charts stay as played.** A timeline with `final` is skipped by recraft and guarded by `--publish`. Too Easy
-  is never changed again. Remove `final` only when the owner reopens a song.
+- **Every song is final.** On 2026-12-14 the owner settled the catalog: each package in `Songs/` is that song's
+  version. Every timeline carries `final`, so recraft skips it and `--publish` refuses any change the player would
+  meet. Too Easy is never changed again. Remove `final` only when the owner reopens a song.
 - **Removed moves stay out** of the library: `shoulder_roll`, `shoulder_roll_trip`, `center_propeller`,
   `compact_roll` and `hip_lift` (see [publish checks](docs/gates.md#removed-moves)).
-- **One current export per song.** Keep one Master package per song in `Songs/` and one editable timeline in
-  `data/dance/`. Earlier versions go into `data/history.zip` (recraft does this itself), finished plans into
-  `Plans/historical/`, and headset test copies into the local `Headset test/` folder.
+- **One version per song, no A/B copies.** `Songs/` holds one Master package per song, plus Too Easy V2, and
+  `data/dance/` one editable timeline for each. Git keeps earlier timelines, and packages rebuild from them, so there
+  are no archives or test copies. A reopened song is published straight to `Songs/` and played from there. Delete a
+  plan when its work is done; Git keeps it.
 - **Other agents work here too.** Check file modification times, running recraft or publish jobs and other worktrees
   before editing. Change shared files with exact edits, never by rewriting a whole file from an older copy.
 - **Prove a code change leaves the charts alone.** Run `python -m unittest`, then rebuild every timeline and package
@@ -41,12 +43,10 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
 
 ## Current state (2026-12-14)
 
-- 34 packages in `Songs/`: 33 songs plus the separate Too Easy V2. All pass their publish checks and
-  `check-packages`; the beat-led charts cover at least 90% of their strong hits.
-- Too Easy and Hustlin' Pirates are final. Beggin', BLKKK SKKKN HEAD, Yale Yale, GOOBA, Water and I Dare You were
-  reopened and rebuilt and await headset checks, as do the songs reworked since; see the
-  [status table](songCorrections.md#status).
-- The song list's cached mapper ("Codex" instead of Grumbo) has an open headset test; see
+- 34 packages in `Songs/`: 33 songs plus Too Easy V2, all final. All pass their publish checks and
+  `check-packages`; the beat-led charts cover at least 90% of their strong hits. Unplayed checks for a song that is
+  reopened are in the [status table](songCorrections.md#status).
+- The Last Ride and Money For Nothing were dropped on 2026-12-09; their data was removed on 2026-12-14.
+- The headset's song list may still show an old cached mapper ("Codex" instead of Grumbo); see
   [packages](songCorrections.md#packages-cover-and-mapper).
-- The code was reorganised into feature slices on 2026-12-14 without changing any chart
-  ([plan](Plans/historical/Vertical%20Slice%20Restructure.md)).
+- The code was reorganised into feature slices on 2026-12-14 without changing any chart.

@@ -1,8 +1,8 @@
 # Publish checks
 
 `build <id> --publish` replaces a package in `Songs/` only when every check below passes on the **exported** chart,
-after times are rounded to the game's 1/64-beat ticks. `build <id> --output FILE` runs the same checks for a test
-package, and `build <id> --check-only` shows most of them while you edit. Each rule came from headset feedback or
+after times are rounded to the game's 1/64-beat ticks. `build <id> --output FILE` runs the same checks for a
+package written elsewhere, and `build <id> --check-only` shows most of them while you edit. Each rule came from headset feedback or
 from measuring 26 community charts in December 2026 ([references](references.md)); the
 [song corrections](../songCorrections.md#what-we-learned-for-every-song) table traces each one to the round that
 asked for it.

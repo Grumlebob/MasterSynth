@@ -89,7 +89,7 @@ Answer a standout peak with `sky_burst`, `floor_slam`, `punch_rise` or `side_lan
 
 ```sh
 python -m mastersynth recraft <id> --dry-run     # the plan and the gates; writes nothing
-python -m mastersynth recraft <id>               # rewrite the timeline; the previous one goes into history.zip
+python -m mastersynth recraft <id>               # rewrite the timeline; commit first, Git keeps the previous one
 ```
 
 `recraft` reworks a timeline toward the gates and keeps its musical plan. It sets stretch and bounce, answers each
@@ -98,8 +98,8 @@ swing over loud steps, and swaps plain pair moves for figures, loudest bars firs
 first 16 seconds. A yellow pass and a strong-hit pass follow; a free hand can get a tap accent on a missed hit, on its
 existing path. Each change is rendered and kept only if it adds no flow problem, audit flag or failing gate.
 
-A timeline's `figurePool` replaces the figures it picks from and `figureGoal` sets the figure share: The Last Ride's
-car moves (`window_arm`, `finger_guns`, `b_boy_cross`, `steering_wheel`) at 50%. Final timelines and timelines that
+A timeline's `figurePool` replaces the figures it picks from and `figureGoal` sets the figure share, for example the
+car moves (`window_arm`, `finger_guns`, `b_boy_cross`, `steering_wheel`) at 50% for a song that should feel gangster. Final timelines and timelines that
 waive the figure gates are skipped. On the starter timeline from `new-song`, recraft usually leaves only the
 crossovers for you to choreograph. Treat the result as a starting point: review it at song speed and rework by hand
 wherever a change doesn't fit the music.
@@ -112,7 +112,7 @@ python -m mastersynth build <id> --check-only                   # the review, wr
 python -m mastersynth build <id> --check-only --bars 12 16 --cues   # one phrase: band onsets beside the targets
 python -m mastersynth build <id> --check-only --bars 12 16 --compare old.timeline.json
 python -m mastersynth build <id> --fit 12                       # larger moves that fit bar 12
-python -m mastersynth build <id> --output test.synth            # every gate, packaged outside Songs/
+python -m mastersynth build <id> --output <file>.synth          # every gate, packaged outside Songs/
 ```
 
 The review prints flow problems (`PROBLEM` lines must go), the opening and each half's travel and side changes, the
@@ -180,4 +180,6 @@ python -m mastersynth mark-final <id> "Played on the headset and liked."
 ```
 
 A final timeline is skipped by recraft, and `--publish` refuses any change the player would meet: targets, rails,
-walls or ducks. Remove `final` from the timeline only when the song is reopened on purpose.
+walls or ducks. Every song in `Songs/` is final. To rework one, the owner reopens it: remove `final` from its
+timeline, work through steps 4–9, publish over its package and mark it final again. There are no A/B copies: the
+package in `Songs/` is the one to play.

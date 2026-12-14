@@ -17,14 +17,13 @@ when it adds no flow problem and no audit flag there:
 4. Enlarge: the smallest moves outside quiet bars, cues and accents become larger moves of the same
    kind (rail moves for rail moves, steps for steps), least used first, until travel and reach pass.
 
-The previous timeline is kept in history.zip as dance/<id>.pre-recraft-<date>.timeline.json.
+The timeline is rewritten in place; Git keeps the previous version, so commit before a recraft you may undo.
 Review the result with python -m mastersynth build <id> --check-only and at song speed before --publish.
 """
 
 import argparse
 import contextlib
 import copy
-import datetime
 import functools
 import io
 import json
@@ -32,7 +31,6 @@ import math
 from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from zipfile import ZIP_DEFLATED, ZipFile
 
 import numpy as np
 
@@ -1476,18 +1474,10 @@ def run(video_id, dry_run=False):
         raise SystemExit(f'{video_id}: the reworked timeline does not render; nothing written')
     if path.stat().st_mtime != stamp:
         raise SystemExit(f'{path.name} changed on disk during the recraft; nothing written')
-    with ZipFile(DATA / 'history.zip', 'a', ZIP_DEFLATED) as archive:
-        names, stem, number = set(archive.namelist()), f'dance/{video_id}.pre-recraft-{datetime.date.today()}', 1
-        member = f'{stem}.timeline.json'
-        while member in names and archive.read(member).decode('utf-8') != raw:  # a later pass the same day
-            number += 1
-            member = f'{stem}-{number}.timeline.json'
-        if member not in names:
-            archive.writestr(member, raw)
     result = {key: job.timeline[key] for key in KEY_ORDER if key in job.timeline}
     result.update({key: value for key, value in job.timeline.items() if key not in result})
     path.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
-    print(f'  wrote {path.name}; previous version in history.zip as {member}')
+    print(f'  wrote {path.name}')
     return failed
 
 

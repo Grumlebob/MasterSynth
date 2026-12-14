@@ -26,7 +26,7 @@ Run every command from the repository root:
 ```sh
 python -m mastersynth --help                 # all commands
 python -m mastersynth build <id> --help      # one command's options
-python -m unittest                           # the tests (they use the local recordings and history.zip)
+python -m unittest                           # the tests (they use the local recordings and data/known-good/)
 ```
 
 ## Make a song
@@ -40,7 +40,7 @@ python -m mastersynth build my-song --publish               # every gate, then S
 ```
 
 [Crafting a song](docs/crafting-a-song.md) walks through the whole loop: preparing the recording, listening,
-choreographing the hook, building, previewing, publishing and the headset round.
+choreographing the hook, building, previewing, publishing and playing it on the headset.
 
 ## Documentation
 
@@ -52,7 +52,7 @@ choreographing the hook, building, previewing, publishing and the headset round.
 | [Publish checks](docs/gates.md) | understand a failing gate and the feedback behind it |
 | [Metric gates](docs/metrics.md) | see every metric's range (generated) |
 | [Reference charts](docs/references.md) | study the community charts the moves and gates come from |
-| [Packages and the headset](docs/packaging.md) | install a chart, run a headset round, debug a package that won't start |
+| [Packages and the headset](docs/packaging.md) | install a chart on the headset, debug a package that won't start |
 | [Architecture](docs/architecture.md) | change the code: the slices, the data and how to add a move or a gate |
 | [Song corrections](songCorrections.md) | read every headset round's feedback, song by song |
 
@@ -62,10 +62,9 @@ choreographing the hook, building, previewing, publishing and the headset round.
 mastersynth/   the tools, one folder per step of making a chart (see docs/architecture.md)
 data/          timing.json (the recordings), dance/ (timelines and preview charts), analysis/ (beats, peaks, hits)
 docs/          the guides above
-Plans/         working plans; finished ones are in Plans/historical/
 Songs/         the published .synth packages (local only)
 ```
 
-The recordings (`data/audio/`), covers (`data/covers/`), the packages in `Songs/` and the archive of earlier versions
-(`data/history.zip`) stay on the local machine: the repository is public and they are copyrighted or third-party
-content. `.gitignore` enforces this.
+The recordings (`data/audio/`), covers (`data/covers/`), the packages in `Songs/` and the packages the tests compare
+against (`data/known-good/`) stay on the local machine: the repository is public and they are copyrighted or
+third-party content. `.gitignore` enforces this.

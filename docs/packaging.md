@@ -23,24 +23,20 @@ the grid lines. The packer verifies every package by reading it back before it r
   packages started. The cause was the Ogg entry's zip file attributes: they must be `0x81B60000`, as in a package the game
   is known to open. The JSON key order, blamed first, was not the problem.
 - Compare a new package against one the game is known to open, down to the zip attributes:
-  `python -m mastersynth diff "Songs/<known good>.synth" "<new>.synth"` compares their structure, and exits with 1 on
+  `python -m mastersynth diff "data/known-good/<package>.synth" "<new>.synth"` compares their structure, and exits with 1 on
   a difference.
 - With the old `cover.png` entry the list showed no art until the song was selected; the cover is now named after the
-  song. Whether that fixed the list is still being confirmed on the headset.
+  song. Whether that fixed the list was never confirmed on the headset.
 - The list may keep what it read when it first imported a song: a copy under a new file name still showed the old
-  mapper. See the open test in [song corrections](../songCorrections.md#packages-cover-and-mapper).
+  mapper. See [song corrections](../songCorrections.md#packages-cover-and-mapper).
 
-## A headset round
+## Playing on the headset
 
-1. Copy the packages to the headset over USB, next to the other custom songs.
-2. Test **at most four files per round**, each answering one question, and write down what each result would mean
-   before playing.
-3. Record exactly which files were played, and the timestamp of every issue, as
-   `timestamp → what it felt like → one change to try`.
-4. Add the results to the song's section in [songCorrections.md](../songCorrections.md). Only headset play confirms a
+1. Copy the packages from `Songs/` to the headset over USB, next to the other custom songs. There are no A/B or test
+   copies: the package in `Songs/` is the one to play.
+2. Write down the timestamp of every issue as `timestamp → what it felt like → one change to try`.
+3. Add the notes to the song's section in [songCorrections.md](../songCorrections.md). Only headset play confirms a
    change; offline checks passed on every package that failed to start.
-
-Keep dated test copies in `Headset test/` (local only), never in `Songs/`.
 
 ## Reopening a package in the editor
 

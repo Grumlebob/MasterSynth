@@ -9,7 +9,7 @@ from zipfile import ZipFile
 
 from mastersynth.build import build_dance
 from mastersynth.package import pack_synth
-from mastersynth.shared.fixtures import BLKKK, TOO_EASY, UNDER_CONTROL, WHINE_DAT, dance_timeline, historical_file
+from mastersynth.shared.fixtures import BLKKK, TOO_EASY, UNDER_CONTROL, WHINE_DAT, dance_timeline, known_good
 from mastersynth.shared.paths import DATA
 
 
@@ -28,10 +28,10 @@ class PackageTests(unittest.TestCase):
                     track = build_dance.manifest_track(video_id)
                     name = Path(track['output']).name
                     archived = Path(scratch) / 'archived.synth'
-                    archived.write_bytes(historical_file(f'archived-exports/2026-12-08/{name}'))
+                    archived.write_bytes(known_good(name))
                     old = pack_synth.verify(archived, track['sha256'])
                     source = Path(scratch) / 'legacy.json'
-                    source.write_bytes(historical_file(f'charts/{video_id}.json'))
+                    source.write_bytes(known_good(f'{video_id}.chart.json'))
                     target = Path(scratch) / name
                     pack_synth.pack(source, DATA / track['audio'], target, DATA / 'covers' / f'{video_id}.png')
                     new = pack_synth.verify(target, track['sha256'], compatible=True)
@@ -43,13 +43,13 @@ class PackageTests(unittest.TestCase):
     def test_dance_repack_preserves_crouches(self):
         track = build_dance.manifest_track(UNDER_CONTROL)
         name = Path(track['output']).name
-        timeline = json.loads(historical_file(f'dance/{UNDER_CONTROL}.v1.timeline.json'))
+        timeline = json.loads(known_good(f'{UNDER_CONTROL}.timeline.json'))
         timeline['straightenFlips'] = False  # the headset build predates straight top-bottom flips (2026-12-09)
         source, _, _, problems = build_dance.render_source(UNDER_CONTROL, timeline, track, crouch_walls=True)
         self.assertFalse(problems)
         with TemporaryDirectory() as scratch:
             baseline_path = Path(scratch) / 'baseline.synth'
-            baseline_path.write_bytes(historical_file(f'dance/headset/{name}'))
+            baseline_path.write_bytes(known_good(name))
             baseline = pack_synth.verify(baseline_path, track['sha256'])
             source_path = Path(scratch) / 'source.json'
             target = Path(scratch) / name

@@ -1,10 +1,9 @@
-"""Shared test inputs: the songs the tests lean on, and readers for timelines and the local history archive.
+"""Shared test inputs: the songs the tests lean on, and readers for timelines and known-good packages.
 
-The tests run against the real catalog in data/, so they also need the local audio, covers and history.zip.
+The tests run against the real catalog in data/, so they also need the local audio, covers and data/known-good/.
 """
 import json
 from pathlib import Path
-from zipfile import ZipFile
 
 from mastersynth.moves import dance_moves
 from mastersynth.shared.paths import DATA
@@ -23,9 +22,9 @@ def dance_timeline(video_id):
     return json.loads((DATA / 'dance' / f'{video_id}.timeline.json').read_text(encoding='utf-8-sig'))
 
 
-def historical_file(member):
-    with ZipFile(DATA / 'history.zip') as archive:
-        return archive.read(member)
+def known_good(name):
+    """A local file from data/known-good/: packages the game is known to open, and the charts they were packed from."""
+    return (DATA / 'known-good' / name).read_bytes()
 
 
 def rendered(name, repeat=2, bpm=120):

@@ -10,7 +10,7 @@
 *.mp4
 # Game packages bundle the audio and cover art
 *.synth
-# Archives hold earlier packages
+# Archives
 *.zip
 # Album covers
 *.png
@@ -19,7 +19,7 @@
 *.webp
 data/audio/
 data/covers/
-Headset test/
+data/known-good/
 
 # The Synth Riders editor's custom-song zip password: kept local, read by mastersynth/shared/zip_password.py
 mastersynth/shared/zip_key.py

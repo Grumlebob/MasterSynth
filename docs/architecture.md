@@ -35,7 +35,7 @@ data/analysis/<id>-peaks.json    standout peaks, cached against the Ogg's hash (
 data/analysis/<id>-hits.json     strong kick and snare hits (peaks)
 data/analysis/<id>-changes.json  music changes per bar (changes)
 data/audio/, data/covers/        the recordings and covers (local only)
-data/history.zip                 every earlier timeline, preview and package (local only)
+data/known-good/                 packages the game is known to open and the charts they came from (local only)
 Songs/                           the published packages (local only)
 ```
 
@@ -68,7 +68,7 @@ python -m unittest                 # every slice's tests, the generated docs and
 python -m pyflakes mastersynth     # optional: unused imports and undefined names
 ```
 
-The tests read the real catalog, the local recordings and `data/history.zip`. Before committing a change to shared
+The tests read the real catalog, the local recordings and `data/known-good/`. Before committing a change to shared
 code, also confirm that it changes no chart it did not mean to:
 
 - rebuild every timeline with `build <id>` (and `build zOVkU-P3SyA --variant v2`); `git status data/dance` must stay
@@ -76,4 +76,4 @@ code, also confirm that it changes no chart it did not mean to:
 - rebuild every package with `build <id> --output <temp file>` and compare its decrypted members with the one in
   `Songs/`. Only `ModifiedTime` in `beatmap.meta.bin` may differ.
 
-The 2026-12-14 restructure passed both: all 36 timelines and all 34 packages came out identical.
+The 2026-12-14 restructure passed both: every timeline and all 34 packages came out identical.

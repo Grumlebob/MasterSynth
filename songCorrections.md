@@ -10,22 +10,26 @@ Only headset play confirms a change.
 
 ## Status
 
-| Song | ID | State | Open corrections |
+On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is its final version, with no more A/B or test rounds. Too Easy keeps two versions, the original and V2. Every timeline carries `final`. The checks below were planned but never played; they are notes for whoever reopens a song.
+
+| Song | ID | State | Unplayed checks |
 | --- | --- | --- | --- |
 | Too Easy | `zOVkU-P3SyA` | **Final** (2026-12-09) | None. Never change it again. |
-| Beggin' | `zrFI2gJSuwA` | Reopened and rebuilt (2026-12-10) | Headset check for the late hook rebound and yellow vocal accents |
-| BLKKK SKKKN HEAD | `q604eed4ad0` | Reopened and rebuilt (2026-12-10) | Headset check for the chorus accents and late offbeat swing |
-| Yale Yale | `mHodVJy4eXQ` | Reopened and rebuilt (2026-12-10) | Headset check for the bridge offbeats and opening chant |
-| Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | Headset check for the final brass slash |
-| GOOBA | `pPw_izFr5PA` | Reopened and rebuilt (2026-12-10) | Headset check for the late crossing rail and earlier kick answers |
-| POWER | `L53gjP-TtGE` | Reworked and published (2026-12-11) | Headset check for the opening leans, title return and late drop |
-| I Dare You | `tK1k3IYmlUE` | Reopened (2026-12-10) | Review the full chart for musical fit and variety, including the two previously varied passages |
-| Under Control | `E2oArmXzPfo` | Reworked and published | Headset check for vocal and instrumental contrast |
-| The Last Ride | `6xoB4ZiKKn0` | **Dropped** | None. The user is deleting it because they don't care for the song, not because of its dance |
-| Whine Dat | `vLim2Uxn5DM` | Reworked and published | Headset check for the first build-up and drop |
-| Water | `6IePXKswTmU` | Reopened and rebuilt (2026-12-10) | Headset check for the two mirrored pickups and straight windmills |
-| Money For Nothing | `vHbnvS3Dxk8` | **Dropped** | None. Same reason as The Last Ride |
-| Only Be Me | `DkWqeSZYl1c` | No song-specific feedback | Only system-wide feedback applies |
+| Too Easy (V2) | `zOVkU-P3SyA`, variant `v2` | **Final** (2026-12-14) | None |
+| Beggin' | `zrFI2gJSuwA` | **Final** (2026-12-14) | The late hook rebound and yellow vocal accents |
+| BLKKK SKKKN HEAD | `q604eed4ad0` | **Final** (2026-12-14) | The chorus accents and late offbeat swing |
+| Yale Yale | `mHodVJy4eXQ` | **Final** (2026-12-14) | The bridge offbeats and opening chant |
+| Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | The final brass slash |
+| GOOBA | `pPw_izFr5PA` | **Final** (2026-12-14) | The late crossing rail and earlier kick answers |
+| POWER | `L53gjP-TtGE` | **Final** (2026-12-14) | The opening leans, title return and late drop |
+| I Dare You | `tK1k3IYmlUE` | **Final** (2026-12-14) | A full review for musical fit and variety, including the two previously varied passages |
+| Under Control | `E2oArmXzPfo` | **Final** (2026-12-14) | Vocal and instrumental contrast |
+| The Last Ride | `6xoB4ZiKKn0` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
+| Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
+| Water | `6IePXKswTmU` | **Final** (2026-12-14) | The two mirrored pickups and straight windmills |
+| Money For Nothing | `vHbnvS3Dxk8` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
+| Only Be Me | `DkWqeSZYl1c` | **Final** (2026-12-14) | None song-specific |
+| Every other song in `Songs/` | | **Final** (2026-12-14) | None recorded |
 
 A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, and `build --publish` refuses when the built notes, rails, walls or crouches differ from the published package. Remove `final` only when the user asks to reopen the song.
 
@@ -232,13 +236,13 @@ The rounds are in the order the user played them. All dates are 2026.
 
 - **Dec 8, "none of them worked":** a broken package still shows in the song list with its cover, but does not start. The cause was the Ogg zip entry's `external_attr`, which must be `0x81B60000` like the user's working Under Control. It was not the JSON key order, which was blamed first.
   - Diff new packages against a game-confirmed one, down to the zip attributes.
-- **Testing rounds:** at most 4 files, each testing one thing, with what each result would mean. Report exactly what the user tested. They once tested only 2 of 3 files.
+- **Testing rounds (until 2026-12-14):** at most 4 files, each testing one thing, with what each result would mean. The owner has since dropped A/B and test rounds.
 - **The cover in the list:** the cover was renamed after the song, with the same attributes as the Ogg.
   - In round 4 the list showed the art (our reading of "it says codex on list and the art").
 - **"Mapped by Grumbo":**
   - The song page says Grumbo, but the list still says Codex.
   - A byte-identical copy under a file name the headset had never seen (`Headset test/Sebastian Gampl - Under Control (Grumbo).synth`) still says Codex in the list. So the list's cache is not keyed by file name.
-  - **Dec 9 — Test package ready.** `Headset test/Mapper encoding/Sebastian Gampl - Under Control (UTF-16 mapper test).synth` re-encodes `track.data.json` from the exact tested Grumbo copy. Its decoded metadata and the other members match the control. Reimport the UTF-16 file by itself and check the mapper on the list and the song page. Record both readings and whether the file starts.
+  - **Dec 9 — Test package ready.** `Headset test/Mapper encoding/Sebastian Gampl - Under Control (UTF-16 mapper test).synth` re-encodes `track.data.json` from the exact tested Grumbo copy. Its decoded metadata and the other members match the control. It was never played, and the test copies were removed on 2026-12-14. Every package in `Songs/` already carries Grumbo, so the next install shows whether the list still caches Codex.
 
 ---
 
@@ -284,48 +288,16 @@ Each piece of feedback became a gate, a move or a tool, so new charts get it too
 - Nine changed packages passed all applicable publish gates, cue checks and the packaged movement audit. `review_tools/checkpackages.py` passed on all 14 packages in `Songs/`. Seven timelines were marked final after publishing.
 - The workflow and final-guard suites passed 50 tests, including regressions for detaching a contact, amplifying a peak, dropping stubs at exported tick lengths, and comparing move families. The move library passed its 102-move baseline self-check.
 - The browser preview loaded the chart, audio and bookmarks for all nine songs. Automated playback at 1× confirmed the animation clock followed the audio through the changed excerpts. Cue placement used the prepared Ogg's onset and band analysis. Audition and headset play are pending.
-- The pre-correction packages and timelines are in `history.zip` under `revisions/song-corrections-2026-12-09/before/`. The two dropped songs still have local files. Their removal and any related cleanup belong to the separate deletion noted above.
-- The published corrections and the mapper variant await headset confirmation.
+- The pre-correction packages and timelines were kept in `history.zip`, which was removed on 2026-12-14; the timelines are in Git history. The two dropped songs' files were removed the same day.
 
 **Since then:** the procedure for finishing a song, with the allowed small corrections, is in
 [Crafting a song](docs/crafting-a-song.md#9-finalize). The review tools it uses are commands now (`spikes`,
 `barview`, `reamplify`, `mark-final`, `check-packages`); the one-off scans of this session are in Git history.
 
-## Reopened chart headset rounds (2026-12-10)
-
-The five copies in these two folders match the current packages in `Songs/`. Use these dated rounds for the reopened charts. Game import, direct listening confirmation and headset play are pending.
-
-| Folder | Song | What to check |
-| --- | --- | --- |
-| `Headset test/2026-12-10 Reopened - Round 1` | BLKKK SKKKN HEAD | Contrast the rising sustain at 0:55.577 with the 1:02.852 snare. Replay the offbeat swings and butterfly at 2:59–3:04. |
-| Round 1 | Beggin' | Check the first chorus reach at 0:34–0:35 and the late hook rebound at 3:04.865–3:07.654. |
-| Round 1 | Yale Yale | Check the 0:13.5 chant, then the bridge offbeats at 1:21.410–1:22.862 and the sweep that follows. |
-| `Headset test/2026-12-10 Reopened - Round 2` | GOOBA | Compare the existing 0:11–0:13 kick answers with the new crossing-rail contacts at 2:02.122–2:03.479. |
-| Round 2 | Water | Compare the mirrored steps at 0:59.984 and 2:26.542 and the crossed pickups at 1:07.856 and 2:34.414. |
-
-## Headset rounds ready
-
-Each folder contains the listed copies from `Songs/`. Record the files actually played and the timestamp of any issue.
-
-| Local folder | Song | Purpose |
-| --- | --- | --- |
-| `Headset test/Corrections - Round 1` | Yale Yale | Check whether the spots at 1:42.19 and 2:07.33 flow into the next move |
-| Round 1 | Under Control | Check whether the instrumental and vocal return around 2:40 and 3:40 feel distinct |
-| Round 1 | Whine Dat | Check the first build, call and drop at 0:32–0:40 |
-| Round 1 | Beggin' | Check the reach after the BEGs in the first chorus at 0:34–0:35 |
-| `Headset test/Corrections - Round 2` | BLKKK SKKKN HEAD | Check the contrast between the sustain and snare choruses at 0:55 and 1:03 |
-| Round 2 | Hustlin' Pirates | Check the left-hand brass slash at 2:03.285 |
-| Round 2 | GOOBA | Check the new kick answers around 0:11–0:13 |
-| Round 2 | I Dare You | Check the new arm paths around 0:56 and 2:54 |
-| `Headset test/Corrections - Round 3` | Water | Check the straight windmills around 1:05 and 1:27 |
-| `Headset test/Mapper encoding` | Under Control UTF-16 | Check the list mapper against the earlier UTF-8 result |
-
-Use the mapper file as a separate import. Both Under Control test files carry the same song metadata, and the song list may use that metadata to identify the song.
-
 ## Coverage and phrase-contrast rollout · 2026-12-10
 
-The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](Plans/historical/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
+The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](https://github.com/Grumlebob/MasterSynth/blob/542da0e/Plans/historical/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
 
 ## Remaining catalog choreography · 2026-12-10
 
-The follow-on pass reviewed the 23 catalog charts outside the first rollout. It revised 16 songs, adding 175 covered attacks while keeping their checked cues. It retained the two protected finals, the three acoustic charts, Girls Like and Freestylo. See the [catalog review](Plans/historical/Master%20Catalog%20Choreography%20Pass.md) for the per-song changes and package hashes.
+The follow-on pass reviewed the 23 catalog charts outside the first rollout. It revised 16 songs, adding 175 covered attacks while keeping their checked cues. It retained the two protected finals, the three acoustic charts, Girls Like and Freestylo. See the [catalog review](https://github.com/Grumlebob/MasterSynth/blob/542da0e/Plans/historical/Master%20Catalog%20Choreography%20Pass.md) for the per-song changes and package hashes.

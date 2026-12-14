@@ -3,6 +3,7 @@
 from contextlib import redirect_stdout
 from io import StringIO
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -16,7 +17,7 @@ from mastersynth.gates.audit_charts import movement
 from mastersynth.gates.dance_metrics import load_synth
 from mastersynth.music import music_peaks
 from mastersynth.shared.fixtures import (BEGGIN, BLKKK, GOOBA, REPOSITORY, TOO_EASY, UNDER_CONTROL, WATER,
-                                         dance_timeline, historical_file)
+                                         dance_timeline)
 from mastersynth.shared.paths import DATA
 
 
@@ -31,8 +32,7 @@ class BuildTests(unittest.TestCase):
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(DATA / name, target)
             comparison = isolated / 'baseline.json'
-            comparison.write_bytes(historical_file(
-                f'revisions/full-catalog-2026-12-11/blkkk-skkkn-head/before/{BLKKK}.timeline.json'))
+            shutil.copyfile(DATA / 'dance' / f'{BLKKK}.timeline.json', comparison)
             before = {path: path.read_bytes() for path in isolated.rglob('*') if path.is_file()}
             cmd = [sys.executable, '-B', '-X', 'utf8', '-m', 'mastersynth', 'build', BLKKK, '--check-only']
             run = dict(cwd=REPOSITORY, env={**os.environ, 'MASTERSYNTH_ROOT': str(isolated)},
@@ -42,7 +42,9 @@ class BuildTests(unittest.TestCase):
             self.assertIn('Source flow checks passed', result.stdout)
             cue_result = subprocess.run([*cmd, '--bars', '71', '72', '--cues', '--compare', str(comparison)],
                                         check=True, **run)
-            self.assertIn('baseline: 2 targets', cue_result.stdout)
+            counts = re.findall(r'^  (candidate|baseline): (\d+) targets', cue_result.stdout, re.MULTILINE)
+            self.assertEqual([label for label, _ in counts], ['candidate', 'baseline'])
+            self.assertEqual(counts[0][1], counts[1][1])  # the timeline compared with itself
             self.assertIn('kick   bass  voice  snare    hat', cue_result.stdout)
             cue_rows = [line for line in cue_result.stdout.splitlines() if '71  1.333' in line]
             self.assertEqual(len(cue_rows), 1)
