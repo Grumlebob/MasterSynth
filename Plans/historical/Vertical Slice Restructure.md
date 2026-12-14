@@ -64,10 +64,8 @@ Each slice keeps its tests beside its code.
 - [x] Verified after the change with the new environment: 61 tests pass, all 36 timelines rebuild to their committed
   preview charts, all 34 packages rebuild with identical decrypted members, and `check-packages` passes on 34.
 
-Not done: the three worktrees `synth-choreography-1`, `-2` and `-2-reopened` stay. They are clean and their commits
-are in `main`, but their ignored files hold material found nowhere else: 37 playtest and A/B headset packages
-(`Headset test/Agent 1`, `Dead Wrong A/B`, `Girls A/B` and others), preview screenshots, comparison notes, and six
-2026-12-10 pre-recraft timelines missing from the primary `data/history.zip`. Their `Chart Prep/audio` and `covers`
-junctions now point at the primary's `data/audio` and `data/covers`. Next: the owner says which A/B packages still need a
-headset round; then copy those and the six timelines into the primary checkout and remove the worktrees with
-`git worktree remove`.
+Closeout: the three worktrees `synth-choreography-1`, `-2` and `-2-reopened` were clean and their commits were in
+`main`, but their ignored files held material found nowhere else. Their 546 unique headset files (37 playtest and A/B
+packages, preview screenshots and comparison notes) were copied, hash-checked, to the local
+`Headset test/From old worktrees/`, and six 2026-12-10 pre-recraft timelines were added to `data/history.zip`. The
+worktrees and their merged branches were then removed.
