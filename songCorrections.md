@@ -27,7 +27,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
 | Water | `6IePXKswTmU` | **Final** (2026-12-14) | The two mirrored pickups and straight windmills |
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
-| Only Be Me | `DkWqeSZYl1c` | **Reopened** (2026-12-14), published | The double windmill opening the third verse pass (bar 14, 1:33) |
+| Only Be Me | `DkWqeSZYl1c` | **Reopened** (2026-12-14), published | The swoop opening the second verse pass (bar 7, 1:21) and the double windmill opening the third (bar 14, 1:33) |
 | Be Alright | `bv-behb83H8` | **Reopened** (2026-12-14), published | The yellow swings at 2:46.7 and 3:19.2 in the verse returns |
 | Save Me | `JUwRVQsLnrU` | **Reopened** (2026-12-14), published | The drum-fill cross punches at 1:08, the seesaw flap and pendulum sway at 1:12–1:14, and the slow wave as the beat drops out at 2:54 |
 | Every other song in `Songs/` | | **Final** (2026-12-14) | None recorded |
@@ -54,7 +54,7 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 
 ### Only Be Me
 
-- **Dec 14, reopened by the owner — Done offline, published.** `chop_rotation` made up 17 of 121 moves. The verse returns `side_stride` → two chops → `side_rebound` at bars 3, 7 and 14, and bars 44.3–46.1 chop four times in a row. Bar 14 beat 1 (1:33) is now a `double_windmill`. Every other swap tried (`double_windmill`, `swoop_rotation` and `windmill_sway` at bars 7 and 45) hit the hand-placed accents there. Varying these needs the accents moved with the moves. Strong hits 285/316 (90.2%), the audit is clear. Not marked final; headset play pending.
+- **Dec 14, reopened by the owner — Done offline, published.** `chop_rotation` made up 17 of 121 moves. The verse returns `side_stride` → two chops → `side_rebound` at bars 3, 7 and 14, and bars 44.3–46.1 chop four times in a row. Bar 14 beat 1 (1:33) is now a `double_windmill`. The `swap` command then moved bar 7 beat 1's accents with it and made it a `swoop_rotation` (1:21). The four-chop run at bar 45 takes no other figure without a flow problem, even with its accents cleared. Strong hits 285/316 (90.2%), the audit is clear. Not marked final; headset play pending.
 
 ### I Dare You
 

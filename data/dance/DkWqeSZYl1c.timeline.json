@@ -449,8 +449,8 @@
   {
    "bar": 7,
    "beat": 1,
-   "move": "chop_rotation",
-   "mirror": true
+   "move": "swoop_rotation",
+   "why": "The verse's second pass swoops where the first chops."
   },
   {
    "bar": 7,
@@ -1557,14 +1557,6 @@
    "hand": "left",
    "gx": -2.699,
    "gy": 0.964,
-   "tap": true
-  },
-  {
-   "bar": 7,
-   "beat": 1.494333,
-   "hand": "left",
-   "gx": 0.0,
-   "gy": -0.045,
    "tap": true
   },
   {
@@ -4032,6 +4024,14 @@
      "gy": 0.35
     }
    ]
+  },
+  {
+   "bar": 7,
+   "beat": 1.494333,
+   "hand": "left",
+   "gx": -1.472,
+   "gy": 0.494,
+   "tap": true
   }
  ],
  "walls": [
