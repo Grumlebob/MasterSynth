@@ -27,7 +27,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
 | Water | `6IePXKswTmU` | **Final** (2026-12-14) | The two mirrored pickups and straight windmills |
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
-| Only Be Me | `DkWqeSZYl1c` | **Final** (2026-12-14) | None song-specific |
+| Only Be Me | `DkWqeSZYl1c` | **Reopened** (2026-12-14), published | The double windmill opening the third verse pass (bar 14, 1:33) |
 | Be Alright | `bv-behb83H8` | **Reopened** (2026-12-14), published | The yellow swings at 2:46.7 and 3:19.2 in the verse returns |
 | Save Me | `JUwRVQsLnrU` | **Reopened** (2026-12-14), published | The drum-fill cross punches at 1:08, the seesaw flap and pendulum sway at 1:12–1:14, and the slow wave as the beat drops out at 2:54 |
 | Every other song in `Songs/` | | **Final** (2026-12-14) | None recorded |
@@ -51,6 +51,10 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 ### Save Me
 
 - **Dec 14, reopened by the owner — Done offline, published.** Bars 32–38 played one chain twice (`double_cross`, `hip_sweep`, `offbeat_stride`) straight across the drum fill. Bar 34 (1:08) is now two `cross_punch`es on the fill, bar 36 a `seesaw_flap` pair and bar 37 a `pendulum_sway` with walls. Where the beat drops out (bar 88, 2:54), a `slow_wave` rail replaces the busy `compact_handoff`. A `vocal_ribbon` there straightened the rails below the 0.25 bend gate. Strong hits 296/328 (90.2%), the audit is clear. `changes` still flags 1:07.15 and 2:53.16, because the song's moves start on a pickup (beat 2.56) just after those times. Not marked final; headset play pending.
+
+### Only Be Me
+
+- **Dec 14, reopened by the owner — Done offline, published.** `chop_rotation` made up 17 of 121 moves. The verse returns `side_stride` → two chops → `side_rebound` at bars 3, 7 and 14, and bars 44.3–46.1 chop four times in a row. Bar 14 beat 1 (1:33) is now a `double_windmill`. Every other swap tried (`double_windmill`, `swoop_rotation` and `windmill_sway` at bars 7 and 45) hit the hand-placed accents there. Varying these needs the accents moved with the moves. Strong hits 285/316 (90.2%), the audit is clear. Not marked final; headset play pending.
 
 ### I Dare You
 

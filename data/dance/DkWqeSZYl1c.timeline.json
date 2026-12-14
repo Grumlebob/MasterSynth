@@ -1,9 +1,5 @@
 {
  "videoId": "DkWqeSZYl1c",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 140.0,
  "anchor": 68.681,
  "feel": "straight",
@@ -529,7 +525,8 @@
   {
    "bar": 14,
    "beat": 1,
-   "move": "chop_rotation"
+   "move": "double_windmill",
+   "why": "The third verse pass swoops instead of chopping."
   },
   {
    "bar": 14,
