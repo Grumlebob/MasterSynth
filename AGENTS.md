@@ -21,6 +21,9 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
   recordings, covers, `.synth` packages, `data/known-good/` and `mastersynth/shared/zip_key.py`, which holds the
   editor's zip password, stay local; `.gitignore` enforces this. Never write the password into tracked code.
 - **Commit locally; push only when the owner asks.**
+- **`Songs/` always holds the best version.** The owner runs no commands and plays the songs in a later batch
+  (2026-12-14). Publish each improvement to `Songs/` as soon as it passes, commit it, and keep reworked songs
+  reopened until the owner has played them; do not ask the owner to run `mark-final` or any other command.
 - **Only headset play confirms a change.** Offline checks passed on every package that once failed to start.
   Record feedback as **timestamp → what it felt like → one change to try**, and report exactly what was played.
 - **Fix the system, not one song.** Feedback that would apply to every chart becomes a gate, a move or a recraft
