@@ -104,6 +104,17 @@ waive the figure gates are skipped. On the starter timeline from `new-song`, rec
 crossovers for you to choreograph. Treat the result as a starting point: review it at song speed and rework by hand
 wherever a change doesn't fit the music.
 
+To change one move of a reopened song, let `swap` move its accents with it. Taps and cue answers placed on the
+old move's path collide with a new one, so a plain edit of the timeline usually adds flow problems:
+
+```sh
+python -m mastersynth swap <id> 45:3 windmill_sway double_windmill --why "Break the chop run"   # first that passes
+```
+
+It clears the accents inside the slot (joined cue answers and peak answers stay), taps the strong hits the new move
+misses where a free hand passes, and keeps the first candidate, in either mirror direction, that adds no flow
+problem, audit flag or failing publish gate. `--dry-run` reports without writing.
+
 ## 5. Build and review
 
 ```sh

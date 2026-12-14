@@ -20,6 +20,7 @@ COMMANDS = {
     'moves': ('mastersynth.moves.dance_moves', 'Self-check the move library, or print it with --markdown'),
     'build': ('mastersynth.build.build_dance', 'Build a timeline: preview chart, --check-only review, --publish'),
     'recraft': ('mastersynth.recraft.recraft', 'Rework a timeline toward the gates while keeping its musical plan'),
+    'swap': ('mastersynth.recraft.swap', 'Swap one move of a reopened timeline, moving its accents with it'),
     'preview': ('mastersynth.preview.preview', 'Play the preview charts against the recordings in a browser'),
     'spikes': ('mastersynth.review.spikes', 'Find the seconds that ask the most of the player'),
     'barview': ('mastersynth.review.barview', 'Print the moves, accents, walls and targets of a bar range'),

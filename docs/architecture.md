@@ -10,7 +10,7 @@ step of making a chart and holds that step's code, its command and its tests.
 | `moves/` | `moves` | The move library and its geometry: placing, mirroring, stretching, bouncing rails, the self-check (`dance_moves`) |
 | `build/` | `build` | Timeline to chart: expanding moves, flow checks, cue and peak review, `--fit`, publishing, the final guard (`build_dance`) |
 | `gates/` | `metrics`, `audit` | The reference-calibrated metrics and challenge checks (`dance_metrics`), the packaged movement audit (`audit_charts`) |
-| `recraft/` | `recraft` | The automatic rework toward the gates (`recraft`) |
+| `recraft/` | `recraft`, `swap` | The automatic rework toward the gates (`recraft`), and one move swapped with its accents (`swap`) |
 | `package/` | `pack`, `check-packages`, `diff` | Writing and verifying `.synth` files (`pack_synth`), the headset layout check, structure diffs |
 | `preview/` | `preview` | The browser player (`preview.py`, `preview.html`) |
 | `review/` | `spikes`, `barview`, `reamplify`, `mark-final` | Finalizing helpers for one song |
