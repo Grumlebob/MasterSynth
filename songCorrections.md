@@ -1,6 +1,6 @@
 # Song corrections
 
-Every piece of headset feedback so far, what we learned from it, and what is still open, song by song. [AGENTS.md](AGENTS.md) holds the rules and gates that came out of this feedback. This file keeps the history behind them and the open corrections. Read a song's section before reworking it, and add new feedback at the top of that section as **date, round: timestamp → what it felt like → change to try**.
+Every piece of headset feedback so far, what we learned from it, and what is still open, song by song. [Publish checks](docs/gates.md) explains the rules and gates that came out of this feedback. This file keeps the history behind them and the open corrections. Read a song's section before reworking it, and add new feedback at the top of that section as **date, round: timestamp → what it felt like → change to try**.
 
 - **Done** means built and passing the offline checks.
 - **Played** means confirmed on the headset.
@@ -27,7 +27,7 @@ Only headset play confirms a change.
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** | None. Same reason as The Last Ride |
 | Only Be Me | `DkWqeSZYl1c` | No song-specific feedback | Only system-wide feedback applies |
 
-A **final** timeline carries `"final": {"date", "reason"}`. `recraft.py` skips it, and `build_dance.py --publish` refuses when the built notes, rails, walls or crouches differ from the published package. Remove `final` only when the user asks to reopen the song.
+A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, and `build --publish` refuses when the built notes, rails, walls or crouches differ from the published package. Remove `final` only when the user asks to reopen the song.
 
 ## Feedback rounds
 
@@ -244,7 +244,7 @@ The rounds are in the order the user played them. All dates are 2026.
 
 ## What we learned for every song
 
-Each piece of feedback became a gate, a move or a tool, so new charts get it too. AGENTS.md lists the current values.
+Each piece of feedback became a gate, a move or a tool, so new charts get it too. [Metric gates](docs/metrics.md) lists the current values.
 
 | Feedback | What it showed | System change |
 | --- | --- | --- |
@@ -287,53 +287,9 @@ Each piece of feedback became a gate, a move or a tool, so new charts get it too
 - The pre-correction packages and timelines are in `history.zip` under `revisions/song-corrections-2026-12-09/before/`. The two dropped songs still have local files. Their removal and any related cleanup belong to the separate deletion noted above.
 - The published corrections and the mapper variant await headset confirmation.
 
-**Rules for future batches:**
-
-- Codex is preparing 15 new songs with the same tools (`Plans/Cue-First Master Choreography.md`, `upcoming.json`). Its first new timeline is `rPTLckV6caA`. Before running `recraft.py` or writing `history.zip`, check that no Codex recraft or publish is running.
-- Edit shared files with exact-match edits.
-- Publish only the songs that changed, then run `review_tools/checkpackages.py`. It checks the entries, the song-named cover, the `0x81B60000` attributes, Grumbo, and that only Master is populated.
-
-**Steps to finalize one song** (run from `Chart Prep`, with `.venv/Scripts/python.exe`):
-
-Finalizing means **making the targets truly match the music, with small corrections only**. Keep the moves, their difficulty and the choreography the user played.
-
-- **Allowed:**
-  - moving a target onto the audible attack;
-  - adding a tap accent on a missed kick, snare or sung syllable, on the free hand's existing path;
-  - splitting a rail onto a hit;
-  - answering a peak with the running figure's own targets (`amplify_peak`);
-  - fixing a target that sits on silence.
-- **Not allowed:** swapping whole sections or adding new figure passes.
-- **Inputs:**
-  - the missed strong hits (`music_peaks.hit_coverage(notes, hits, missed)`);
-  - the onset columns of `build_dance.py <id> --check-only --bars A B --cues`, which print kick, bass, voice, snare and hat beside the targets;
-  - `analysis/<id>-bars.txt`.
-- **Check timing:** a cue's target within 25 ms, a strong hit within 50 ms.
-- **How to listen:** play the changed phrase in `dance_preview.py` at song speed, then compare it with the phrases before and after.
-
-1. `review_tools/spikes.py <id>` lists the hardest spots against the reference ranges.
-2. `review_tools/barview.py <id> <first bar> <last bar>` shows the moves, accents, walls and rendered targets of those bars.
-3. `music_changes.py <id>` shows the music changes and repeated four-bar blocks. Look up the onset tabs in `analysis/<id>-bars.txt`.
-4. Edit the timeline, then run `build_dance.py <id> --check-only --bars A B --cues`.
-   - If a peak answer breaks a figure, use `review_tools/reamplify.py <id> <seconds…>` to swap it for amplified figure targets.
-   - Run `drop_stubs` with a small driver like `reamplify.py`.
-5. Run `build_dance.py <id> --publish`, then `review_tools/checkpackages.py`.
-6. Run `review_tools/mark_final.py <id> "<reason>"`. Do this only after publishing.
-7. Add a line to this file.
-
-**Tools in `Chart Prep/review_tools/`:** analysis scripts from this session, copied out of a temporary folder.
-
-| Script | Use |
-| --- | --- |
-| `spikes.py`, `hardscan.py`, `effort.py` | Hard-spot scans |
-| `structscan.py`, `swapscan.py`, `densescan.py` | Structure, swap and density scans |
-| `songstats.py id=path …` | Played-vs-current stats |
-| `barview.py` | Moves and targets bar by bar |
-| `reamplify.py` | Swap a peak answer for amplified figure targets |
-| `mark_final.py` | Mark a song final |
-| `checkpackages.py`, `zipattrs.py` | Package checks |
-
-The rest are one-off calibration and diagnosis scripts from the gate work, kept for reference. They expect to run from `Chart Prep` and import the live modules there.
+**Since then:** the procedure for finishing a song, with the allowed small corrections, is in
+[Crafting a song](docs/crafting-a-song.md#9-finalize). The review tools it uses are commands now (`spikes`,
+`barview`, `reamplify`, `mark-final`, `check-packages`); the one-off scans of this session are in Git history.
 
 ## Reopened chart headset rounds (2026-12-10)
 
@@ -368,8 +324,8 @@ Use the mapper file as a separate import. Both Under Control test files carry th
 
 ## Coverage and phrase-contrast rollout · 2026-12-10
 
-The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](Plans/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
+The owner chose the Shooting Superstars Breakbeat version and approved offline release. Six beat-led charts gained kick and snare coverage. Under Control, I Dare You, Be Alright and Move Me received smaller phrasing changes. The [rollout record](Plans/historical/Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md#installed-rollout--2026-12-10) has the exact packages, timestamps and verification.
 
 ## Remaining catalog choreography · 2026-12-10
 
-The follow-on pass reviewed the 23 catalog charts outside the first rollout. It revised 16 songs, adding 175 covered attacks while keeping their checked cues. It retained the two protected finals, the three acoustic charts, Girls Like and Freestylo. See the [catalog review](Plans/Master%20Catalog%20Choreography%20Pass.md) for the per-song changes and package hashes.
+The follow-on pass reviewed the 23 catalog charts outside the first rollout. It revised 16 songs, adding 175 covered attacks while keeping their checked cues. It retained the two protected finals, the three acoustic charts, Girls Like and Freestylo. See the [catalog review](Plans/historical/Master%20Catalog%20Choreography%20Pass.md) for the per-song changes and package hashes.

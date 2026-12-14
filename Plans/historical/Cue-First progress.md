@@ -2,7 +2,7 @@
 
 ## Current installed exports (2026-12-11)
 
-These 15 Cue-First charts are part of the [34-package catalog release](Master%20Catalog%20Choreography%20Pass.md#full-catalog-follow-up) in [Songs](../Songs/). Their editable timelines reproduce their previews and packages, and all 236 cues and 216 standout peaks pass on exported ticks. All 13 beat-led charts in this group reach 90% strong-hit coverage. Annie's Song and the BoJack guitar ending pass their acoustic 75% floors.
+These 15 Cue-First charts are part of the [34-package catalog release](Master%20Catalog%20Choreography%20Pass.md#full-catalog-follow-up) in [Songs](../../Songs/). Their editable timelines reproduce their previews and packages, and all 236 cues and 216 standout peaks pass on exported ticks. All 13 beat-led charts in this group reach 90% strong-hit coverage. Annie's Song and the BoJack guitar ending pass their acoustic 75% floors.
 
 The per-song authoring and preview records are in [Agent 1 progress](Agent%201%20-%20Choreography%20Progress.md) and [Agent 2 review](Agent%202%20-%20Master%20Choreography%20Review.md). Later drum changes are recorded in the [coverage rollout](Master%20Chart%20Quality%20and%2080%20Percent%20Coverage.md) and [catalog pass](Master%20Catalog%20Choreography%20Pass.md). The offline entries below the table record earlier revisions.
 
@@ -26,7 +26,7 @@ The per-song authoring and preview records are in [Agent 1 progress](Agent%201%2
 
 ## Preview checkpoints
 
-These passages record the intended motion in the first four authoring pilots. The current packages are in [Songs](../Songs/).
+These passages record the intended motion in the first four authoring pilots. The current packages are in [Songs](../../Songs/).
 
 | Song | Passage | What to feel |
 |---|---|---|

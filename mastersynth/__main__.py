@@ -10,6 +10,8 @@ import sys
 
 # Command: (module, one-line summary), in the order a song is made.
 COMMANDS = {
+    'new-song': ('mastersynth.prepare.new_song',
+                 'Add a recording: Ogg, cover, timing.json track, analysis and a starter timeline'),
     'analyse': ('mastersynth.prepare.song_analysis',
                 'Measure a prepared Ogg on its beat grid: analysis/<id>-beats.json and a readable bar tab'),
     'grid': ('mastersynth.prepare.audio_grid', 'Check the beat grid against the landmarks in data/timing.json'),

@@ -1,6 +1,6 @@
 # Cue-first plan for seven new Master charts
 
-Build one original Master chart per linked recording. Give each song a repeatable move for its main hook, a different body action for its strongest transition, and a return the player can recognize by rhythm. Use the existing [mapping guide](../AGENTS.md) and [cue-first workflow](Cue-First%20Master%20Choreography.md) for timing, authoring, review and export.
+Build one original Master chart per linked recording. Give each song a repeatable move for its main hook, a different body action for its strongest transition, and a return the player can recognize by rhythm. Use the existing [mapping guide](../../AGENTS.md) and [cue-first workflow](Cue-First%20Master%20Choreography.md) for timing, authoring, review and export.
 
 ## Recordings and proposed order
 
@@ -126,4 +126,4 @@ The seven recovered exports are comparison builds for the choreography rework. T
 
 1. Put Sarà perché ti amo, Girls Like and Save Me in the first round. Ask about the different title step and rising refrain in Sarà, the bass-to-vocal handoff in Girls Like, and the expanding step in Save Me.
 2. Put Dead Wrong Intro, We Own It, Yes and SYML in the second round. Ask about the riff and rap accents, the title landing, the returning chant and the piano phrasing respectively.
-3. Use these rounds for the revised versions after the choreography review. Record the package name, playtest build, timestamp and feedback as **timestamp → what it felt like → one change to try** in [songCorrections.md](../songCorrections.md).
+3. Use these rounds for the revised versions after the choreography review. Record the package name, playtest build, timestamp and feedback as **timestamp → what it felt like → one change to try** in [songCorrections.md](../../songCorrections.md).

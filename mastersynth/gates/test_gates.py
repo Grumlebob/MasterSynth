@@ -3,9 +3,10 @@
 import unittest
 from unittest.mock import patch
 
+from mastersynth.gates import dance_metrics
 from mastersynth.gates.audit_charts import movement
 from mastersynth.gates.dance_metrics import challenge_report, figure_windows, rail_only_windows, same_spot, swing_runs, turn_runs
-from mastersynth.shared.fixtures import rendered
+from mastersynth.shared.fixtures import REPOSITORY, rendered
 
 
 class GateTests(unittest.TestCase):
@@ -88,6 +89,11 @@ class GateTests(unittest.TestCase):
         self.assertGreaterEqual(swing_runs(rendered('yellow_swing', repeat=2), .5), 1)
         self.assertGreaterEqual(figure_windows(rendered('yellow_swing', repeat=2), .5)[0], 90)
         self.assertGreaterEqual(turn_runs(rendered('windmill_sway', repeat=2), .5)[1], 1)
+
+    def test_the_metric_reference_matches_the_gates(self):
+        reference = (REPOSITORY / 'docs' / 'metrics.md').read_text(encoding='utf-8')
+        self.assertEqual(reference, dance_metrics.markdown(),
+                         'Regenerate it: python -m mastersynth metrics --markdown > docs/metrics.md')
 
 
 if __name__ == '__main__':

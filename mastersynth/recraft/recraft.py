@@ -62,7 +62,6 @@ RAIL_ONLY_GOAL = 9  # rail_only_pct at most (gate 10)
 SPECIAL = (set(TURNS['straight']) | {'swoop_rotation', 'pendulum', 'scoop_pendulum', 'pendulum_roll', 'propeller'}
            | {name for name, move in MOVES.items() if move.get('figure')})
 SIZE_GATES = {'travel_per_s', 'reach_pct', 'big_moves_per_min'}  # what larger moves and wider columns can fix
-HEIGHT_GATES = {'height_span', 'high_pct', 'low_pct'}  # what stretch fixes
 HIGHLIGHT_Y = .54  # units: a target this high or low already marks something in the music
 WINDOW = .5  # beats cleared on each side of a peak accent after a quarter-beat try (.75 last)
 REACH_MARGIN = 4.5  # units/s between targets; the audit allows 4.6 on packaged ticks

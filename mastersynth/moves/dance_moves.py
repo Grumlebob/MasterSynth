@@ -1,7 +1,7 @@
 """Grid-snapped dance move library for Master charts.
 
 Every move is an original arrangement of a technique studied in the reference charts
-(see AGENTS.md for references). Use the moves as
+(see docs/references.md). Use the moves as
 building blocks in a song timeline; do not copy reference charts note-for-note.
 
 Coordinates are in editor grid steps: x = gx * G, y = gy * G with G = 0.1367.
