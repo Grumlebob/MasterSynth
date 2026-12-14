@@ -1,9 +1,5 @@
 {
  "videoId": "JUwRVQsLnrU",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 122,
  "anchor": 0.046,
  "feel": "straight",
@@ -392,7 +388,9 @@
   {
    "bar": 34,
    "beat": 2.5625,
-   "move": "offbeat_stride"
+   "move": "cross_punch",
+   "repeat": 2,
+   "why": "The drum fill gets its own wide figure instead of the stride."
   },
   {
    "bar": 35,
@@ -402,12 +400,16 @@
   {
    "bar": 36,
    "beat": 2.5625,
-   "move": "double_cross"
+   "move": "seesaw_flap",
+   "repeat": 2,
+   "why": "The chain's second pass turns into crossed figures instead of repeating."
   },
   {
    "bar": 37,
    "beat": 2.5625,
-   "move": "hip_sweep"
+   "move": "pendulum_sway",
+   "repeat": 2,
+   "why": "The chain's second pass sways between walls instead of repeating the hip sweep."
   },
   {
    "bar": 38,
@@ -710,7 +712,8 @@
   {
    "bar": 88,
    "beat": 2.5625,
-   "move": "compact_handoff"
+   "move": "slow_wave",
+   "why": "The beat drops out: one long rail carries the hands instead of a hand-off."
   },
   {
    "bar": 89,

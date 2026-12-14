@@ -29,6 +29,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
 | Only Be Me | `DkWqeSZYl1c` | **Final** (2026-12-14) | None song-specific |
 | Be Alright | `bv-behb83H8` | **Reopened** (2026-12-14), published | The yellow swings at 2:46.7 and 3:19.2 in the verse returns |
+| Save Me | `JUwRVQsLnrU` | **Reopened** (2026-12-14), published | The drum-fill cross punches at 1:08, the seesaw flap and pendulum sway at 1:12–1:14, and the slow wave as the beat drops out at 2:54 |
 | Every other song in `Songs/` | | **Final** (2026-12-14) | None recorded |
 
 A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, and `build --publish` refuses when the built notes, rails, walls or crouches differ from the published package. Remove `final` only when the user asks to reopen the song.
@@ -46,6 +47,10 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 ### Be Alright
 
 - **Dec 14, reopened by the owner — Done offline, published.** `changes` found 20 four-bar blocks that copy the first verse chain (`mellow_handoff`, `diagonal_turn`, `brass_sweep`, `stack_and_glide`, `bow_exchange`, `echo_step`) at bars 40–47, 113–119, 128–135 and 136–143. Bars 118 (2:46.7) and 141 (3:19.2) are now `yellow_swing`s; repeats fell to 16, strong hits 372/397 (93.7%). **Lesson for the system:** at 170 BPM, every other figure tried (`fist_pump`, `arm_circles`, `disco_point`, `scoop_pendulum`, `seesaw_flap`, `butterfly`, `double_windmill`, `hands_up_wave`) raised rail-speed or retrigger audit flags or hand jumps. Fast songs need half-time figure variants before their repeats can be broken properly. Not marked final; headset play pending.
+
+### Save Me
+
+- **Dec 14, reopened by the owner — Done offline, published.** Bars 32–38 played one chain twice (`double_cross`, `hip_sweep`, `offbeat_stride`) straight across the drum fill. Bar 34 (1:08) is now two `cross_punch`es on the fill, bar 36 a `seesaw_flap` pair and bar 37 a `pendulum_sway` with walls. Where the beat drops out (bar 88, 2:54), a `slow_wave` rail replaces the busy `compact_handoff`. A `vocal_ribbon` there straightened the rails below the 0.25 bend gate. Strong hits 296/328 (90.2%), the audit is clear. `changes` still flags 1:07.15 and 2:53.16, because the song's moves start on a pickup (beat 2.56) just after those times. Not marked final; headset play pending.
 
 ### I Dare You
 
