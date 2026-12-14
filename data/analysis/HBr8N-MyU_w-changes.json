@@ -1,0 +1,153 @@
+{
+ "version": 2,
+ "audioSha256": "62011f0a51f38bf52943b2f42c4e1f82d485dfa2b03e2513246c6041e9615e69",
+ "bpm": 131.2,
+ "anchor": 36.974,
+ "videoId": "HBr8N-MyU_w",
+ "changes": [
+  {
+   "bar": -17,
+   "time": 7.314,
+   "score": 2.82,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": -1,
+   "time": 36.966,
+   "score": 4.13,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 0,
+   "time": 36.974,
+   "score": 1.49,
+   "kind": "beat in"
+  },
+  {
+   "bar": 7,
+   "time": 51.525,
+   "score": 5.25,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 8,
+   "time": 53.197,
+   "score": 2.53,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 9,
+   "time": 54.962,
+   "score": 3.39,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 11,
+   "time": 58.607,
+   "score": 3.13,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 13,
+   "time": 62.276,
+   "score": 3.55,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 14,
+   "time": 64.18,
+   "score": 2.67,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 16,
+   "time": 66.242,
+   "score": 1.27,
+   "kind": "beat out"
+  },
+  {
+   "bar": 16,
+   "time": 67.291,
+   "score": 2.9,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 31,
+   "time": 95.318,
+   "score": 3.84,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 32,
+   "time": 95.511,
+   "score": 1.85,
+   "kind": "beat in"
+  },
+  {
+   "bar": 39,
+   "time": 110.132,
+   "score": 5.2,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 40,
+   "time": 111.734,
+   "score": 2.63,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 41,
+   "time": 113.476,
+   "score": 3.44,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 42,
+   "time": 115.403,
+   "score": 2.69,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 43,
+   "time": 117.145,
+   "score": 3.23,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 44,
+   "time": 119.072,
+   "score": 2.56,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 45,
+   "time": 120.813,
+   "score": 3.67,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 46,
+   "time": 122.857,
+   "score": 2.67,
+   "kind": "midrange entry",
+   "phrase": true
+  }
+ ]
+}

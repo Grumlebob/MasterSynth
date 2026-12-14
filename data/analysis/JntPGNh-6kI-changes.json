@@ -1,0 +1,28 @@
+{
+ "version": 2,
+ "audioSha256": "c8f650ec78ae76d413272538b8296e974ea7cff5f8df7f21f2ee052924b853d0",
+ "bpm": 88,
+ "anchor": 0.0649,
+ "videoId": "JntPGNh-6kI",
+ "changes": [
+  {
+   "bar": 3,
+   "time": 8.247,
+   "score": 1.71,
+   "kind": "new texture"
+  },
+  {
+   "bar": 32,
+   "time": 87.338,
+   "score": 1.38,
+   "kind": "new texture"
+  },
+  {
+   "bar": 33,
+   "time": 90.326,
+   "score": 2.92,
+   "kind": "drum fill",
+   "phrase": true
+  }
+ ]
+}

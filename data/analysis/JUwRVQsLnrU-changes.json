@@ -1,0 +1,143 @@
+{
+ "version": 2,
+ "audioSha256": "d395c3a290aa43ca11a2dbcf1b68de150d9f0d561057b05552f121c69820ca5f",
+ "bpm": 122,
+ "anchor": 0.046,
+ "videoId": "JUwRVQsLnrU",
+ "changes": [
+  {
+   "bar": 1,
+   "time": 2.013,
+   "score": 1.03,
+   "kind": "beat in"
+  },
+  {
+   "bar": 2,
+   "time": 4.644,
+   "score": 2.81,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 7,
+   "time": 14.512,
+   "score": 3.0,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 8,
+   "time": 15.784,
+   "score": 1.3,
+   "kind": "new texture"
+  },
+  {
+   "bar": 8,
+   "time": 16.277,
+   "score": 2.65,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 9,
+   "time": 19.389,
+   "score": 2.57,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 26,
+   "time": 52.849,
+   "score": 2.61,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 27,
+   "time": 54.915,
+   "score": 3.04,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 34,
+   "time": 67.152,
+   "score": 3.01,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 40,
+   "time": 78.735,
+   "score": 1.0,
+   "kind": "beat in"
+  },
+  {
+   "bar": 47,
+   "time": 94.319,
+   "score": 3.13,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 51,
+   "time": 102.098,
+   "score": 2.54,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 68,
+   "time": 134.072,
+   "score": 2.88,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 157.269,
+   "score": 3.03,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 88,
+   "time": 173.161,
+   "score": 1.81,
+   "kind": "beat out"
+  },
+  {
+   "bar": 95,
+   "time": 188.894,
+   "score": 3.41,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 96,
+   "time": 188.898,
+   "score": 1.32,
+   "kind": "beat in, louder"
+  },
+  {
+   "bar": 98,
+   "time": 194.467,
+   "score": 3.13,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 102,
+   "time": 202.362,
+   "score": 3.27,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 103,
+   "time": 202.669,
+   "score": 1.15,
+   "kind": "beat out, quieter"
+  }
+ ]
+}

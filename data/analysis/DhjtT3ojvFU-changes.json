@@ -1,0 +1,36 @@
+{
+ "version": 2,
+ "audioSha256": "f605ab6a48c05999539149b2d69371e6d8268f43f44224de237823f67a0e0bc4",
+ "bpm": 102.448,
+ "anchor": 0.06,
+ "videoId": "DhjtT3ojvFU",
+ "changes": [
+  {
+   "bar": 0,
+   "time": 1.95,
+   "score": 3.96,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 1,
+   "time": 4.435,
+   "score": 3.14,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 15,
+   "time": 37.314,
+   "score": 3.25,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 16,
+   "time": 37.542,
+   "score": 1.47,
+   "kind": "new texture"
+  }
+ ]
+}

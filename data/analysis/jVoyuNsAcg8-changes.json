@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "audioSha256": "0eb6790c287d6afc6013162be08e36d1a225c74a5c532800b1506e738e6f8bbb",
+ "bpm": 169.0,
+ "anchor": 0.379,
+ "videoId": "jVoyuNsAcg8",
+ "changes": [
+  {
+   "bar": 1,
+   "time": 1.799,
+   "score": 1.5,
+   "kind": "new texture"
+  },
+  {
+   "bar": 1,
+   "time": 2.345,
+   "score": 3.53,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 9,
+   "time": 13.978,
+   "score": 2.73,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 19,
+   "time": 27.632,
+   "score": 2.5,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 26,
+   "time": 38.452,
+   "score": 2.56,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 31,
+   "time": 44.675,
+   "score": 3.39,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 39,
+   "time": 56.262,
+   "score": 3.22,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 49,
+   "time": 70.031,
+   "score": 2.55,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 51,
+   "time": 72.805,
+   "score": 1.38,
+   "kind": "new texture"
+  },
+  {
+   "bar": 55,
+   "time": 79.761,
+   "score": 2.67,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 59,
+   "time": 85.078,
+   "score": 4.6,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 63,
+   "time": 91.069,
+   "score": 2.64,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 67,
+   "time": 95.527,
+   "score": 1.63,
+   "kind": "new texture"
+  },
+  {
+   "bar": 72,
+   "time": 102.725,
+   "score": 2.98,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 78,
+   "time": 112.338,
+   "score": 4.36,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 81,
+   "time": 115.409,
+   "score": 1.45,
+   "kind": "new texture"
+  },
+  {
+   "bar": 89,
+   "time": 126.77,
+   "score": 1.59,
+   "kind": "new texture"
+  },
+  {
+   "bar": 92,
+   "time": 131.704,
+   "score": 2.61,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 95,
+   "time": 135.837,
+   "score": 2.54,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 98,
+   "time": 139.551,
+   "score": 2.07,
+   "kind": "new texture"
+  },
+  {
+   "bar": 101,
+   "time": 144.358,
+   "score": 3.0,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 103,
+   "time": 146.651,
+   "score": 1.79,
+   "kind": "new texture"
+  },
+  {
+   "bar": 107,
+   "time": 152.332,
+   "score": 1.43,
+   "kind": "new texture"
+  },
+  {
+   "bar": 107,
+   "time": 152.834,
+   "score": 3.84,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 111,
+   "time": 158.941,
+   "score": 2.51,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 119,
+   "time": 170.481,
+   "score": 2.77,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 126,
+   "time": 180.117,
+   "score": 3.12,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 138,
+   "time": 196.355,
+   "score": 1.61,
+   "kind": "quieter"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "version": 2,
+ "audioSha256": "3f8ad5fb134fd08d5277f073bfa04556b3a8b6e2732714224999ecabc0109192",
+ "bpm": 130.128,
+ "anchor": 55.286,
+ "videoId": "q604eed4ad0",
+ "changes": [
+  {
+   "bar": -28,
+   "time": 3.645,
+   "score": 1.7,
+   "kind": "beat in"
+  },
+  {
+   "bar": -28,
+   "time": 3.831,
+   "score": 4.58,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": -28,
+   "time": 5.317,
+   "score": 2.52,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": -19,
+   "time": 21.873,
+   "score": 5.33,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 4,
+   "time": 62.663,
+   "score": 1.62,
+   "kind": "beat in"
+  },
+  {
+   "bar": 4,
+   "time": 62.81,
+   "score": 4.64,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 8,
+   "time": 70.041,
+   "score": 1.37,
+   "kind": "new texture"
+  },
+  {
+   "bar": 8,
+   "time": 70.194,
+   "score": 4.97,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 8,
+   "time": 70.612,
+   "score": 2.79,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 13,
+   "time": 80.991,
+   "score": 2.98,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 16,
+   "time": 84.795,
+   "score": 1.49,
+   "kind": "beat out"
+  },
+  {
+   "bar": 20,
+   "time": 93.925,
+   "score": 2.52,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 24,
+   "time": 99.55,
+   "score": 1.45,
+   "kind": "beat in"
+  },
+  {
+   "bar": 24,
+   "time": 99.706,
+   "score": 4.11,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 28,
+   "time": 107.114,
+   "score": 4.78,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 34,
+   "time": 119.49,
+   "score": 3.73,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 35,
+   "time": 120.906,
+   "score": 2.77,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 38,
+   "time": 125.597,
+   "score": 2.67,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 40,
+   "time": 129.06,
+   "score": 1.48,
+   "kind": "beat out"
+  },
+  {
+   "bar": 44,
+   "time": 136.437,
+   "score": 1.79,
+   "kind": "beat in, louder"
+  },
+  {
+   "bar": 48,
+   "time": 143.814,
+   "score": 1.45,
+   "kind": "beat in"
+  },
+  {
+   "bar": 48,
+   "time": 143.871,
+   "score": 3.9,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 52,
+   "time": 151.348,
+   "score": 4.92,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 52,
+   "time": 151.766,
+   "score": 2.98,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 57,
+   "time": 162.122,
+   "score": 2.72,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 59,
+   "time": 164.258,
+   "score": 2.61,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 70,
+   "time": 184.39,
+   "score": 2.58,
+   "kind": "new texture"
+  },
+  {
+   "bar": 71,
+   "time": 187.106,
+   "score": 3.88,
+   "kind": "stop",
+   "phrase": true
+  }
+ ]
+}

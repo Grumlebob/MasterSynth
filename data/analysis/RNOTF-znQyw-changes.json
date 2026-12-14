@@ -1,0 +1,227 @@
+{
+ "version": 2,
+ "audioSha256": "612ff02581d31b6bcf36938e2ccf4e900d81c24964d9aba50648048d18cd3621",
+ "bpm": 147.0,
+ "anchor": 0.9429,
+ "videoId": "RNOTF-znQyw",
+ "changes": [
+  {
+   "bar": 7,
+   "time": 13.351,
+   "score": 2.62,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 19,
+   "time": 32.74,
+   "score": 3.23,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 25,
+   "time": 42.841,
+   "score": 3.09,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 31,
+   "time": 52.733,
+   "score": 2.68,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 37,
+   "time": 62.508,
+   "score": 3.07,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 41,
+   "time": 67.882,
+   "score": 1.15,
+   "kind": "new texture"
+  },
+  {
+   "bar": 43,
+   "time": 72.493,
+   "score": 3.11,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 48,
+   "time": 80.527,
+   "score": 2.51,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 49,
+   "time": 82.106,
+   "score": 2.81,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 51,
+   "time": 84.497,
+   "score": 3.49,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 56,
+   "time": 93.6,
+   "score": 2.95,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 65,
+   "time": 107.741,
+   "score": 2.72,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 72,
+   "time": 119.583,
+   "score": 2.88,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 77,
+   "time": 126.735,
+   "score": 3.45,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 129.922,
+   "score": 1.05,
+   "kind": "new texture"
+  },
+  {
+   "bar": 79,
+   "time": 130.961,
+   "score": 2.71,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 79,
+   "time": 131.053,
+   "score": 4.02,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 83,
+   "time": 136.453,
+   "score": 1.32,
+   "kind": "new texture"
+  },
+  {
+   "bar": 83,
+   "time": 138.043,
+   "score": 3.75,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 84,
+   "time": 139.227,
+   "score": 2.77,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 87,
+   "time": 142.984,
+   "score": 1.27,
+   "kind": "new texture"
+  },
+  {
+   "bar": 87,
+   "time": 143.151,
+   "score": 4.79,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 90,
+   "time": 148.143,
+   "score": 3.4,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 91,
+   "time": 150.628,
+   "score": 3.69,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 91,
+   "time": 150.721,
+   "score": 3.87,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 92,
+   "time": 151.147,
+   "score": 2.15,
+   "kind": "midrange out, beat out"
+  },
+  {
+   "bar": 95,
+   "time": 157.524,
+   "score": 2.66,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 96,
+   "time": 157.896,
+   "score": 2.78,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 96,
+   "time": 158.128,
+   "score": 2.56,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 98,
+   "time": 161.448,
+   "score": 2.76,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 103,
+   "time": 169.413,
+   "score": 2.62,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 105,
+   "time": 172.371,
+   "score": 1.61,
+   "kind": "beat out"
+  }
+ ]
+}

@@ -1,9 +1,5 @@
 {
  "videoId": "bv-behb83H8",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 170,
  "anchor": 0.05,
  "feel": "straight",
@@ -768,8 +764,8 @@
   {
    "bar": 118,
    "beat": 1.061,
-   "move": "stack_and_glide",
-   "mirror": true
+   "move": "yellow_swing",
+   "why": "This return gets a yellow swing where the first verse had a stack and glide, so the copy builds instead of looping."
   },
   {
    "bar": 119,
@@ -903,8 +899,8 @@
   {
    "bar": 141,
    "beat": 1.061,
-   "move": "stack_and_glide",
-   "mirror": true
+   "move": "yellow_swing",
+   "why": "This return gets a yellow swing where the first verse had a stack and glide, so the copy builds instead of looping."
   },
   {
    "bar": 142,

@@ -1,0 +1,166 @@
+{
+ "version": 2,
+ "audioSha256": "3e89938c3a6bd77e344fc1aadc7eaef765120f111827d4991008ba6d039d9d7e",
+ "bpm": 124.1,
+ "anchor": 44.412,
+ "videoId": "mHodVJy4eXQ",
+ "changes": [
+  {
+   "bar": -18,
+   "time": 9.601,
+   "score": 1.29,
+   "kind": "new texture"
+  },
+  {
+   "bar": 0,
+   "time": 44.412,
+   "score": 1.6,
+   "kind": "beat in"
+  },
+  {
+   "bar": 0,
+   "time": 44.606,
+   "score": 2.67,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 1,
+   "time": 47.694,
+   "score": 2.9,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 1,
+   "time": 47.74,
+   "score": 2.7,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 3,
+   "time": 51.595,
+   "score": 2.61,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 5,
+   "time": 55.426,
+   "score": 2.56,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 5,
+   "time": 55.472,
+   "score": 2.64,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 9,
+   "time": 63.181,
+   "score": 2.78,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 15,
+   "time": 74.791,
+   "score": 2.56,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 17,
+   "time": 78.669,
+   "score": 2.75,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 24,
+   "time": 91.069,
+   "score": 4.91,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 25,
+   "time": 94.134,
+   "score": 2.85,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 27,
+   "time": 98.011,
+   "score": 2.84,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 29,
+   "time": 101.889,
+   "score": 2.78,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 31,
+   "time": 105.744,
+   "score": 2.86,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 33,
+   "time": 108.232,
+   "score": 1.49,
+   "kind": "beat out"
+  },
+  {
+   "bar": 41,
+   "time": 123.703,
+   "score": 1.5,
+   "kind": "beat in"
+  },
+  {
+   "bar": 41,
+   "time": 123.948,
+   "score": 3.27,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 42,
+   "time": 127.013,
+   "score": 2.83,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 44,
+   "time": 130.868,
+   "score": 2.77,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 44,
+   "time": 130.891,
+   "score": 2.96,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 48,
+   "time": 137.857,
+   "score": 2.91,
+   "kind": "midrange entry",
+   "phrase": true
+  }
+ ]
+}

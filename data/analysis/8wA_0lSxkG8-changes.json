@@ -1,0 +1,74 @@
+{
+ "version": 2,
+ "audioSha256": "1ae3f32b1c5ea4adb310c4fd1f6f8851cab5afcd24fb189064f2247b01a49bf3",
+ "bpm": 122.715,
+ "anchor": 0.374,
+ "videoId": "8wA_0lSxkG8",
+ "changes": [
+  {
+   "bar": 0,
+   "time": 1.695,
+   "score": 2.81,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 1,
+   "time": 2.33,
+   "score": 1.44,
+   "kind": "beat in"
+  },
+  {
+   "bar": 9,
+   "time": 17.976,
+   "score": 2.4,
+   "kind": "beat out"
+  },
+  {
+   "bar": 15,
+   "time": 29.71,
+   "score": 1.58,
+   "kind": "beat in"
+  },
+  {
+   "bar": 19,
+   "time": 38.638,
+   "score": 2.52,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 41,
+   "time": 80.56,
+   "score": 1.4,
+   "kind": "beat out"
+  },
+  {
+   "bar": 41,
+   "time": 81.99,
+   "score": 4.14,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 43,
+   "time": 85.914,
+   "score": 3.87,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 55,
+   "time": 109.273,
+   "score": 2.53,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 89,
+   "time": 174.436,
+   "score": 1.86,
+   "kind": "new texture"
+  }
+ ]
+}

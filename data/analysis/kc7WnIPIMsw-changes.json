@@ -1,0 +1,137 @@
+{
+ "version": 2,
+ "audioSha256": "5dbb8d054f4d71db31e33e1bca1a32fe47d4cd366f80d8403141e528b6f8d3e9",
+ "bpm": 145.0,
+ "anchor": 1.89,
+ "videoId": "kc7WnIPIMsw",
+ "changes": [
+  {
+   "bar": 0,
+   "time": 1.89,
+   "score": 1.67,
+   "kind": "midrange in, louder"
+  },
+  {
+   "bar": 2,
+   "time": 6.85,
+   "score": 3.25,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 6,
+   "time": 13.468,
+   "score": 3.08,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 15,
+   "time": 26.749,
+   "score": 5.35,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 31,
+   "time": 53.2,
+   "score": 1.28,
+   "kind": "quieter"
+  },
+  {
+   "bar": 31,
+   "time": 53.313,
+   "score": 4.69,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 33,
+   "time": 57.934,
+   "score": 3.2,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 36,
+   "time": 61.603,
+   "score": 2.58,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 36,
+   "time": 61.649,
+   "score": 2.53,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 39,
+   "time": 67.733,
+   "score": 4.16,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 48,
+   "time": 81.338,
+   "score": 1.37,
+   "kind": "beat out"
+  },
+  {
+   "bar": 53,
+   "time": 89.614,
+   "score": 1.18,
+   "kind": "new texture"
+  },
+  {
+   "bar": 56,
+   "time": 94.598,
+   "score": 3.13,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 57,
+   "time": 97.663,
+   "score": 3.86,
+   "kind": "drum fill",
+   "phrase": true
+  },
+  {
+   "bar": 60,
+   "time": 101.332,
+   "score": 2.69,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 60,
+   "time": 101.355,
+   "score": 2.61,
+   "kind": "midrange entry",
+   "phrase": true
+  },
+  {
+   "bar": 63,
+   "time": 107.462,
+   "score": 4.18,
+   "kind": "stop",
+   "phrase": true
+  },
+  {
+   "bar": 72,
+   "time": 121.062,
+   "score": 2.57,
+   "kind": "midrange out, beat out, quieter"
+  },
+  {
+   "bar": 72,
+   "time": 121.069,
+   "score": 4.32,
+   "kind": "stop",
+   "phrase": true
+  }
+ ]
+}
