@@ -55,7 +55,7 @@ choreographing the hook, building, previewing, publishing and playing it on the 
 | [Reference charts](docs/references.md) | study the community charts the moves and gates come from |
 | [Packages and the headset](docs/packaging.md) | install a chart on the headset, debug a package that won't start |
 | [Architecture](docs/architecture.md) | change the code: the slices, the data and how to add a move or a gate |
-| [Song corrections](songCorrections.md) | read every headset round's feedback, song by song |
+| [Song corrections](songCorrections.md) | each song's state, open feedback and the lessons behind the gates ([history](docs/history/song-corrections-2026-12.md)) |
 
 ## Repository layout
 

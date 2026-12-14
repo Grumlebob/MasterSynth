@@ -35,7 +35,7 @@ the grid lines. The packer verifies every package by reading it back before it r
 1. Copy the packages from `Songs/` to the headset over USB, next to the other custom songs. There are no A/B or test
    copies: the package in `Songs/` is the one to play.
 2. Write down the timestamp of every issue as `timestamp → what it felt like → one change to try`.
-3. Add the notes to the song's section in [songCorrections.md](../songCorrections.md). Only headset play confirms a
+3. Add the notes under the song in the [open notes](../songCorrections.md#open-notes). Only headset play confirms a
    change; offline checks passed on every package that failed to start.
 
 ## Reopening a package in the editor

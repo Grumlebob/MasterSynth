@@ -7,8 +7,9 @@ recognize a move when the music brings it back, and feel the big changes in the 
 
 - [README.md](README.md): setup, the commands and the repository layout.
 - [docs/crafting-a-song.md](docs/crafting-a-song.md): the loop for one song, from recording to headset.
-- [songCorrections.md](songCorrections.md): every headset round's feedback, song by song, and which songs are
-  final. Read a song's section before reworking it, and add new feedback there.
+- [songCorrections.md](songCorrections.md): each song's state, the open notes for reworked songs and the lessons
+  behind the gates. Add new feedback there. Rounds before 2026-12-14 are in
+  [docs/history/](docs/history/song-corrections-2026-12.md): read a song's old log there only when it helps.
 - [docs/](docs/): the timeline reference, the move library, the publish checks and gates, the reference charts,
   packages and the headset, and the architecture.
 

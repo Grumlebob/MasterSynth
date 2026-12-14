@@ -157,7 +157,7 @@ and the reason. Only `plain_pair_pct`, `figure_pct`, `yellow_pct`, `same_spot_pc
 
 Install the package on the headset ([packages](packaging.md)) and play it. Write feedback as
 **timestamp → what it felt like → one change to try**, for example `1:04 → hook felt planted → move both hands through
-a left-right step on the next chorus pass`. Add it to the song's section in [songCorrections.md](../songCorrections.md).
+a left-right step on the next chorus pass`. Add it under the song in the [open notes](../songCorrections.md#open-notes).
 After a change, replay the changed phrase and the moves just before and after it.
 
 When the feedback is about every song ("pair after pair is flow, not dance"), fix the system: a gate, a move or the
