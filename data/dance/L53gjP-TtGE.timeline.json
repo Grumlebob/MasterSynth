@@ -1,9 +1,5 @@
 {
  "videoId": "L53gjP-TtGE",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 77,
  "anchor": 0.181,
  "feel": "straight",
@@ -128,8 +124,9 @@
   {
    "bar": 3,
    "beat": 1,
-   "move": "chop_rotation",
-   "bounce": 2.75
+   "move": "side_throw",
+   "bounce": 2.75,
+   "why": "Throw to the side instead of a second chop, so the opening is not three rotations."
   },
   {
    "bar": 3,

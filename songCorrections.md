@@ -20,7 +20,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Yale Yale | `mHodVJy4eXQ` | **Final** (2026-12-14) | The bridge offbeats and opening chant |
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | The final brass slash |
 | GOOBA | `pPw_izFr5PA` | **Final** (2026-12-14) | The late crossing rail and earlier kick answers |
-| POWER | `L53gjP-TtGE` | **Final** (2026-12-14) | The opening leans, title return and late drop |
+| POWER | `L53gjP-TtGE` | **Reopened** (2026-12-14), published | The side throw at 0:09.5, plus the older unplayed opening leans, title return and late drop |
 | I Dare You | `tK1k3IYmlUE` | **Reopened** (2026-12-14), published | The overhead wave at 1:01, the twin loop at 3:25.8 and the closing sway with walls at 3:29–3:36 |
 | Under Control | `E2oArmXzPfo` | **Reopened** (2026-12-14), published | The instrumental's twin loop at 2:40 and the lead riff's disco point and butterflies at 3:30–3:40 |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
@@ -37,6 +37,10 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 ### Under Control
 
 - **Dec 14, reopened by the owner — Done offline, published.** For round 4's "repetitive, misses changes": the instrumental's beat-in at 2:40.48 now opens with a `twin_loop` (both hands on one looping rail, a shape no sung part uses) before the three free-hand step accents. The lead riff no longer runs four `yellow_swing`s: bar 84 (3:30.5) is a `disco_point` and bar 87 (3:38) two `butterfly`s; 10 tap accents on the old paths went. Strong hits 365/402 (90.8%), all 14 cues, peaks and the movement audit pass. `changes` still flags 0:37.5, 0:52.1 and the vocal return at 3:40.5. Not marked final; headset play pending.
+
+### POWER
+
+- **Dec 14, reopened by the owner — Done offline, published.** The opening ran three `chop_rotation`s in five bars; bar 3 (0:09.5) is now a `side_throw`. Strong hits 118/131 (90.1%), all gates pass. **Lesson:** POWER sits on the edge of its gates (published 1.31 travel against the 1.3 phrase-led floor, 12.7% one-beat gaps against 12, reach 28.4 against 28, rail bend 0.25 against 0.25). Every other swap tried for bars 3, 5 and 7 (`b_boy_cross`, `windmill_sway`, `pendulum_sway`, `swoop_rotation`, `power_cross_punch` and `power_slam_sync`, among others) failed one of them. More variety here needs a broader rework that adds travel and curved rails, not single swaps. Not marked final; headset play pending.
 
 ### I Dare You
 

@@ -44,7 +44,7 @@ Run everything from the repository root as `python -m mastersynth <command>` wit
 
 ## Current state (2026-12-14)
 
-- 34 packages in `Songs/`: 33 songs plus Too Easy V2, all final except Under Control and I Dare You, which the owner
+- 34 packages in `Songs/`: 33 songs plus Too Easy V2, all final except Under Control, I Dare You and POWER, which the owner
   reopened on 2026-12-14 and which wait for headset play before `mark-final`. All pass their publish checks and
   `check-packages`; the beat-led charts cover at least 90% of their strong hits. Unplayed checks for a song that is
   reopened are in the [status table](songCorrections.md#status).
