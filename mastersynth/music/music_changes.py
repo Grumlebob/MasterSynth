@@ -206,9 +206,11 @@ def answered(change, timeline, notes, walls=(), crouches=(), bars=None):
               for b in range(change['bar'] - 4, change['bar'] + 2)
               for offset, move, _ in bars.get(b, ())]
     radius = .5 if phrase else 1
+    # a beat more after the change: charts whose moves start on a pickup (Save Me at beat 2.56) change figure
+    # a beat and a half into the bar, and the player still meets the new move with the change
     recent = {family for pos, family in starts if -16 <= pos - boundary < -radius}
     for pos, family in starts:
-        if abs(pos - boundary) <= radius and family not in recent:
+        if -radius <= pos - boundary <= radius + 1 and family not in recent:
             return 'new move family ' + family
     return ''
 

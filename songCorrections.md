@@ -52,7 +52,7 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 
 ### Save Me
 
-- **Dec 14, reopened by the owner — Done offline, published.** Bars 32–38 played one chain twice (`double_cross`, `hip_sweep`, `offbeat_stride`) straight across the drum fill. Bar 34 (1:08) is now two `cross_punch`es on the fill, bar 36 a `seesaw_flap` pair and bar 37 a `pendulum_sway` with walls. Where the beat drops out (bar 88, 2:54), a `slow_wave` rail replaces the busy `compact_handoff`. A `vocal_ribbon` there straightened the rails below the 0.25 bend gate. Strong hits 296/328 (90.2%), the audit is clear. `changes` still flags 1:07.15 and 2:53.16, because the song's moves start on a pickup (beat 2.56) just after those times. Not marked final; headset play pending.
+- **Dec 14, reopened by the owner — Done offline, published.** Bars 32–38 played one chain twice (`double_cross`, `hip_sweep`, `offbeat_stride`) straight across the drum fill. Bar 34 (1:08) is now two `cross_punch`es on the fill, bar 36 a `seesaw_flap` pair and bar 37 a `pendulum_sway` with walls. Where the beat drops out (bar 88, 2:54), a `slow_wave` rail replaces the busy `compact_handoff`. A `vocal_ribbon` there straightened the rails below the 0.25 bend gate. Strong hits 296/328 (90.2%), the audit is clear. `changes` first missed both, because the song's moves start on a pickup (beat 2.56) just after those times; it now looks one beat further after a change and counts them. Not marked final; headset play pending.
 - **Dec 14, `swap`.** The second of two bars of `seesaw_flap` pairs (bar 74, 2:26.4) is now `butterfly`s. Strong hits unchanged at 296/328.
 
 ### Only Be Me

@@ -35,6 +35,16 @@ class MusicTests(unittest.TestCase):
         self.assertTrue(music_changes.answered(boundary, timeline, notes).startswith('height '))
 
 
+    def test_a_new_move_on_the_pickup_after_a_change_answers_it(self):
+        notes = [{'time': time, 'y': 0} for time in (0, .5, 1, 1.5, 2, 2.5, 3, 3.5)]
+        boundary = {'bar': 1, 'time': 2}
+        for offset, expected in ((1.5, 'new move family cross_punch'), (2.5, '')):
+            timeline = {'bpm': 120, 'anchor': 0, 'moves': [
+                recraft.at(0, move='pendulum', repeat=2), recraft.at(4 + offset, move='cross_punch')]}
+            with self.subTest(offset=offset):
+                self.assertEqual(music_changes.answered(boundary, timeline, notes), expected)
+
+
     def test_standout_peak_needs_a_distinct_shape(self):
         neighbours = [{'time': t / 4, 'hand': hand, 'x': x + (.1 if t % 2 else 0), 'y': 0}
                       for t in range(16) for hand, x in (('left', -.25), ('right', .14))]
