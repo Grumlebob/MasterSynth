@@ -22,7 +22,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Hustlin' Pirates | `HBr8N-MyU_w` | **Final** (2026-12-09) | The final brass slash |
 | GOOBA | `pPw_izFr5PA` | **Final** (2026-12-14) | The late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | **Final** (2026-12-14) | The opening leans, title return and late drop |
-| I Dare You | `tK1k3IYmlUE` | **Final** (2026-12-14) | A full review for musical fit and variety, including the two previously varied passages |
+| I Dare You | `tK1k3IYmlUE` | **Reopened** (2026-12-14), published | The overhead wave at 1:01, the twin loop at 3:25.8 and the closing sway with walls at 3:29–3:36 |
 | Under Control | `E2oArmXzPfo` | **Reopened** (2026-12-14), published | The instrumental's twin loop at 2:40 and the lead riff's disco point and butterflies at 3:30–3:40 |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
 | Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
@@ -216,6 +216,7 @@ The rounds are in the order the user played them. All dates are 2026.
 
 ## I Dare You (`tK1k3IYmlUE`), reopened
 
+- **Dec 14, reopened by the owner — Done offline, published.** Less repetition in the closing pulse, which ran four `bass_pocket`s, two `stack_and_glide`s and the calm `suspended_wave`: bar 109 (3:25.8) is now one `twin_loop`, bar 111 a `pendulum_sway` and bar 113 a `wall_sway`, the song's fourth wall passage. The bright texture at 1:01 gets a `hands_up_wave` in place of a `bass_pocket`, which `changes` now counts as answered. Strong hits 307/338 (90.8%, was 91.7%); cues, peaks and the movement audit pass. `changes` still flags 0:31.9, 1:03.8, 2:05.8, 2:18.1 and the stop at 3:28.75. Not marked final; headset play pending.
 - **Dec 11, catalog follow-up — Done offline.** The swing answers on opposite sides at 0:57.913 and 0:58.866. A right-left-right drum reply at 1:47.670–1:48.863 gives the quieter handoff a distinct shape. The existing vocal arcs, bridge and obstacles carry over. The export retains all 287 previously covered hits and adds 23 (91.72%). All 16 cues, 20 exported peaks, and movement checks pass. Headset play remains pending.
 - **Dec 10:** The user reopened I Dare You for the choreography review. The Dec 9 export is the comparison build.
 - **Dec 9, correction pass — Done.** Broke the two three-bar yellow runs with a scoop pendulum near 0:55.8 and a bow exchange near 2:53.9. Added two exposures of the backbeat at 0:16.970 and 0:52.430. Travel is 1.82 units/s versus 1.83 in round 4, and the variety scan finds no three-bar run of one gesture.

@@ -1,9 +1,5 @@
 {
  "videoId": "tK1k3IYmlUE",
- "final": {
-  "date": "2026-12-14",
-  "reason": "The owner settled the catalog on 2026-12-14: the package in Songs is this song's final version."
- },
  "bpm": 126.0,
  "anchor": 0.045,
  "feel": "straight",
@@ -275,7 +271,8 @@
   {
    "bar": 32,
    "beat": 2.0,
-   "move": "bass_pocket",
+   "move": "hands_up_wave",
+   "why": "The bright texture arrives: both hands wave overhead instead of another low pocket.",
    "skip": [
     3.0
    ]
@@ -707,7 +704,9 @@
   {
    "bar": 109,
    "beat": 1,
-   "move": "stack_and_glide"
+   "move": "twin_loop",
+   "repeat": 1,
+   "why": "The midrange entry gets a looping two-hand rail, new to this song."
   },
   {
    "bar": 110,
@@ -720,7 +719,8 @@
   {
    "bar": 111,
    "beat": 1,
-   "move": "bass_pocket"
+   "move": "pendulum_sway",
+   "why": "Swing the closing pulse side to side instead of a fourth bass pocket."
   },
   {
    "bar": 112,
@@ -734,7 +734,8 @@
   {
    "bar": 113,
    "beat": 1,
-   "move": "stack_and_glide"
+   "move": "wall_sway",
+   "why": "Walls from alternating sides make the body sway before the outro."
   },
   {
    "bar": 114,
