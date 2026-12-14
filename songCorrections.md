@@ -29,7 +29,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | Money For Nothing | `vHbnvS3Dxk8` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
 | Only Be Me | `DkWqeSZYl1c` | **Reopened** (2026-12-14), published | The swoop opening the second verse pass (bar 7, 1:21) and the double windmill opening the third (bar 14, 1:33) |
 | Be Alright | `bv-behb83H8` | **Reopened** (2026-12-14), published | The yellow swings at 2:46.7 and 3:19.2 in the verse returns |
-| Save Me | `JUwRVQsLnrU` | **Reopened** (2026-12-14), published | The drum-fill cross punches at 1:08, the seesaw flap and pendulum sway at 1:12–1:14, and the slow wave as the beat drops out at 2:54 |
+| Save Me | `JUwRVQsLnrU` | **Reopened** (2026-12-14), published | The drum-fill cross punches at 1:08, the seesaw flap and pendulum sway at 1:12–1:14, the butterflies at 2:26.4 and the slow wave as the beat drops out at 2:54 |
 | Dead Wrong Intro | `oofjc-hZni0` | **Reopened** (2026-12-14), published | The windmill sway at 1:06.8, the pendulum opening the thin break at 1:42 and the swoops at 2:31.6 |
 | Every other song in `Songs/` | | **Final** (2026-12-14) | None recorded |
 
@@ -53,6 +53,7 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 ### Save Me
 
 - **Dec 14, reopened by the owner — Done offline, published.** Bars 32–38 played one chain twice (`double_cross`, `hip_sweep`, `offbeat_stride`) straight across the drum fill. Bar 34 (1:08) is now two `cross_punch`es on the fill, bar 36 a `seesaw_flap` pair and bar 37 a `pendulum_sway` with walls. Where the beat drops out (bar 88, 2:54), a `slow_wave` rail replaces the busy `compact_handoff`. A `vocal_ribbon` there straightened the rails below the 0.25 bend gate. Strong hits 296/328 (90.2%), the audit is clear. `changes` still flags 1:07.15 and 2:53.16, because the song's moves start on a pickup (beat 2.56) just after those times. Not marked final; headset play pending.
+- **Dec 14, `swap`.** The second of two bars of `seesaw_flap` pairs (bar 74, 2:26.4) is now `butterfly`s. Strong hits unchanged at 296/328.
 
 ### Only Be Me
 

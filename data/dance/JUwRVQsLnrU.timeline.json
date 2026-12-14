@@ -628,8 +628,9 @@
   {
    "bar": 74,
    "beat": 2.5625,
-   "move": "seesaw_flap",
-   "repeat": 2
+   "move": "butterfly",
+   "repeat": 2,
+   "why": "A second bar of flaps becomes a new figure."
   },
   {
    "bar": 75,
