@@ -22,7 +22,7 @@ On 2026-12-14 the owner settled the catalog: each song's package in `Songs/` is 
 | GOOBA | `pPw_izFr5PA` | **Final** (2026-12-14) | The late crossing rail and earlier kick answers |
 | POWER | `L53gjP-TtGE` | **Reopened** (2026-12-14), published | The side throw at 0:09.5, plus the older unplayed opening leans, title return and late drop |
 | I Dare You | `tK1k3IYmlUE` | **Reopened** (2026-12-14), published | The overhead wave at 1:01, the twin loop at 3:25.8 and the closing sway with walls at 3:29–3:36 |
-| Under Control | `E2oArmXzPfo` | **Reopened** (2026-12-14), published | The instrumental's twin loop at 2:40 and the lead riff's disco point and butterflies at 3:30–3:40 |
+| Under Control | `E2oArmXzPfo` | **Reopened** (2026-12-14), published | The instrumental's twin loop at 2:40, the side throw at 3:18, the lead riff's disco point and butterflies at 3:30–3:40, the final hook's windmill sway at 4:18 and the butterflies at 4:33 |
 | The Last Ride | `6xoB4ZiKKn0` | **Dropped** (2026-12-09) | None. Its data was removed on 2026-12-14. |
 | Whine Dat | `vLim2Uxn5DM` | **Final** (2026-12-14) | The first build-up and drop |
 | Water | `6IePXKswTmU` | **Final** (2026-12-14) | The two mirrored pickups and straight windmills |
@@ -40,6 +40,7 @@ A **final** timeline carries `"final": {"date", "reason"}`. `recraft` skips it, 
 ### Under Control
 
 - **Dec 14, reopened by the owner — Done offline, published.** For round 4's "repetitive, misses changes": the instrumental's beat-in at 2:40.48 now opens with a `twin_loop` (both hands on one looping rail, a shape no sung part uses) before the three free-hand step accents. The lead riff no longer runs four `yellow_swing`s: bar 84 (3:30.5) is a `disco_point` and bar 87 (3:38) two `butterfly`s; 10 tap accents on the old paths went. Strong hits 365/402 (90.8%), all 14 cues, peaks and the movement audit pass. `changes` still flags 0:37.5, 0:52.1 and the vocal return at 3:40.5. Not marked final; headset play pending.
+- **Dec 14, second pass with `swap`.** Three stacks of one move went: bar 79 (3:18) throws out of the side circles (`side_throw`), the final hook's second rotation at bar 103 (4:18) is a `windmill_sway` with walls, and bar 109 (4:33) ends the last variation with `butterfly`s instead of a third seesaw flap. Strong hits 364/402 (90.6%), all cues pass, the audit is clear.
 
 ### POWER
 
